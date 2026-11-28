@@ -139,8 +139,6 @@ The Anthropic Engine
 # CLASS: computer
 Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number: {ai_build_number}
 
-Values: {violence_count} {violence_prev_violence} {violence_stage}
-
 // Violence "storyline"
 {violence_count>violence_prev_violence: 
     * {violence_stage == 0} [Andrew looks at Randy with concern] -> violence.violence_stage1
@@ -189,7 +187,8 @@ Values: {violence_count} {violence_prev_violence} {violence_stage}
         -> building
     + {storyline.stock_drop_level2+debug} [Simulation seed: 13991734{battle: (BattleTech)}] -> battle -> 
         -> building
-
+    + {debug} [Dev: go to ending] -> epilogue
+]
 
 = epilogue
 ~ location_name = "LBlue Lagoon Cafeteria"
@@ -211,10 +210,16 @@ Randy retraces the familiar path to '14380-e328'.  Home sweet pod.  The same one
 
 = epilogue_pt2
 ~ location_name = "LBlue Lagoon Sleeping pod 14380-e328"
-# AUDIOLOOP: audio/Ambiance_Nature_Rain_Calm_Leaves_Loop_Stereo.mp3
+# AUDIOLOOP: audio/epilogue.mp3
 
-Randy's eyes begin to close as he drifts off.  Once again, the odor of the primeval pines... The soft patter of raindrops softly falling on the leaf-covered forest floor...  The world went strangely silent, even the soft rain ceased.  A tepid step on the decomposing leaves resulted in a wet scrunch as leaves impress into the damp soil.  That soil, so rich and dark...  The result of years of microorganisms, insects and worms.  Worms, toiling soundlessly underfoot, converting dead leaves into rich soil.  The worms, backbones of regeneration, rebirth and... evolution.  The lowly, vital worms... 
+Randy's eyes begin to close as he drifts off.  Once again, the odor of the primeval pines... The soft patter of raindrops softly falling on the leaf-covered forest floor...  A tepid step on the decomposing leaves resulted in a wet scrunch as leaves impress into the damp soil. 
+...skipped the light fandango...
+
+That soil, so rich and dark...  The result of years of microorganisms, insects and worms.  Worms, toiling soundlessly underfoot, converting dead leaves into rich soil.  The worms, backbones of regeneration, rebirth and... evolution.  The lowly, vital worms...
+...room was humming harder...
+
 Eyes flutter under still closed eyelids.  The camera pulls in, past the still disconnected pod speaker wires to Randy's face as he reaches up and wipes cold raindrops from his forehead and cheek.
+...her face at first just ghostly...
 
 The temperature is 20C.
 # CLASS: chatout

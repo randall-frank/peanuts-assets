@@ -3,7 +3,8 @@
     -> start
 
 = start
-~ location_name = "VThe Unified Field Computation Laboratory (UFCL)"
+~ location_name = "VDane County Regional Airport: Truax Field"
+
 # CLEAR
 # AUDIOLOOP: audio/I5-WanderingDimensions.mp3
 # CLASS: head1
@@ -17,7 +18,7 @@ Scene cuts to the Westport Signaling Headquarters, a nondescript warehouse/call 
 
 Story from here is that all plane flights are “remote” these days, and the “pilots” are teenaged Indian immigrant hopefuls, practicing their English while slaving away in a “sweat shop”.  Items to include:
 They can get health care if they are willing to donate a kidney (and they move up the immigration line).
-They have a running scam with flight attendants to sell insurance on flights where they get a kickback and generate a little “turbulance” for the passengers to get them in the mood to buy.
+They have a running scam with flight attendants to sell insurance on flights where they get a kickback and generate a little “turbulence” for the passengers to get them in the mood to buy.
 One of the pilots blows out a tire on landing (his third strike) and is presented with the option of (a) being sent back to India to serve in the armed forces in the fight against Pakistan, (b) forced to teach grade school math to Houston high school dropouts, (c) West Virginia always needs coal miners
 Several of them have Engineering degrees, but from the “wrong” Indian schools and can’t get past the AI resume filters at US companies.
 

@@ -123,13 +123,13 @@ solitaire - one image (bubble) - 'end of the world'
 weight - ok
 ubermom - no pics
 
-WORKING:
-
-cruising altitude - Andrew
 
 TODO:
 
+cruising altitude - Andrew
 - individual audio levels like Heresy2
+- ubermom - no pics
+
 
 Story sound notes:
 

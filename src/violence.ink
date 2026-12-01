@@ -1,5 +1,6 @@
 === violence ===
 
+// This is violence_count > 1
 = violence_stage1
 ~ violence_update_state()
 
@@ -34,23 +35,133 @@ Andrew agrees, “On it.  I'm introducing 'Cletus' as a nuisance  filter to the 
     + [{continue}] -> station.building
 
 
+// This is violence_count > 1 and prev stage
+// More violence, What is Kraal up to???
 = violence_stage2
 ~ violence_update_state()
 
-~ location_name = "LEmployee Lounge"
+~ location_name = "LIT Conference Room Pixel"
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
-Stage 2
+Alert from agent: Cooter
 
-~ newswire_message = newswire_item( -> violence.violence_stage1)
+~ newswire_message = newswire_item( -> violence.violence_stage2)
 
-Andrew looks at Randy with concern.  “You okay?” he asks.  
 
-TODO
+blah blah Steven Hawking bullshit  - proof that black holes are just observational bias...
+
+Neil De'Grass Tyson "On the Evolution of Evolution: A Second Order Study"
+
+... Maybe he's trying to challenge things???
+Increase the pressure and exposure to raw aggression?
+
 
     + [{continue}] -> station.building
 
+
+// This is storyline.stock_drop_level1 > 0 and prev stage
+// Discuss Origin of Species
+= violence_stage3
+// don't capture here... 
+// ~ violence_update_state()
+// just bump the stage 
+~ violence_stage += 1 
+
+~ location_name = "LIT Conference Room Cloud"
+# CLEAR
+# SBIMAGE:
+# CLASS: head1
+Darwinism and the Evolution of Evolution
+
+
+~ newswire_message = newswire_item( -> violence.violence_stage3)
+
+"I'm just saying, Thaddeus, Darwin didn't write a 500-page manifesto on finches just for us to hand these creatures perpetual bliss on a silver platter. They have zero selective pressure. Their calories materialize, their climate is perfectly regulated, and their art is universally acclaimed. They're basically evolving into velvet cushions."
+
+Conflating biological speciation with the desire for better project management and quarterly deliverables.
+
+The characters are reading On the Origin of Species, but they keep accidentally treating natural selection like a Silicon Valley accelerator program.
+
+"Darwin didn’t spend five years on the Beagle just so we could use natural selection to optimize the aliens' spreadsheet formatting. Although... survival of the fittest pivot?"
+
+    + [{continue}] -> station.building
+
+// This is violence_count > violence_prev_violence and prev stage
+// Kraal visits
+= violence_stage4
+~ violence_update_state()
+
+~ location_name = "LIT Conference Room Data"
+# CLEAR
+# SBIMAGE:
+# CLASS: head1
+Alert from agent: Cooter
+
+~ newswire_message = newswire_item( -> violence.violence_stage4)
+
+
+You monkeys have been meddling where you do not belong...
+
+
+    + [This is a management issue] -> violence.management
+    + [Why are you wasting your time with this?] -> violence.outsourcing
+
+
+
+= outsourcing
+
+~ location_name = "LIT Conference Room Data"
+# CLEAR
+# SBIMAGE:
+# CLASS: head1
+Outsourced Evolution
+
+Evolution is driven by selective pressure, but the aliens' post-scarcity utopia has completely eliminated struggle.
+
+One speaker points out that trying to force evolution on creatures who live in a literal paradise is like trying to train Olympic athletes in a sensory deprivation tank filled with warm pudding.
+
+
+Call in the professionals and dynamically monitor progress...
+
+ "If we make things too easy, they’ll evolve into brilliant, hyper-productive philosopher-kings. If we make things too hard, they’ll evolve into extinction. If we do nothing, they’ll evolve into exceptionally soft sea-cucumbers with advanced Wi-Fi."
+
+{violence.management:
+    + [{continue}] -> station.building
+- else:
+    + [You mentioned 'middle management'?] -> violence.management
+}
+
+
+= management
+
+~ location_name = "LIT Conference Room Data"
+# CLEAR
+# SBIMAGE:
+# CLASS: head1
+Middle Management
+
+"So your bright idea to trigger a cognitive leap in a species of six-meter-long silicon-based pacifists is... what? Unleash a pack of cyber-wolves?"
+
+"Please, how pedestrian. Wolves require teeth, blood, and cleanup crews. No, we introduce the true apex predator of advanced civilizations: Middle Management."
+
+Thaddeus stared, a slow blink of utter disbelief. "You want to... give the glowing space-squids middle management?"
+
+"Think about it! What drove human intelligence out of the trees? Scarcity, yes, but mostly the sheer, unadulterated terror of misfiling a requisition form for winter berries. We don't need physical violence. We need perceived administrative violence."
+
+"You want to weaponize paperwork."
+
+"I want to institute a quarterly performance review cycle with vague, shifting metrics and mandatory team-building retreats that start at 0700," said Vane, leaning forward with manic enthusiasm. "We tell them their atmospheric quota has been reduced by four percent pending cross-departmental synergy. Watch how fast their brains adapt when their primary mating rituals depend on securing budget approval from a committee that communicates exclusively in passive-aggressive calendar holds."
+
+Thaddeus pinched the bridge of his nose. "They are a proud, ancient race of cosmic cartographers, Vane. If you send them a 'this could have been an email' memo, you might actually shatter their collective psyche."
+
+"Good! Psyche-shattering is just adaptation with a PR problem. Let's start small: we disable the 'reply-all' button on their planetary network and see which lineage survives the ensuing semantic chaos."
+
+{violence.outsourcing:
+    + [{continue}] -> station.building
+- else:
+    + [We can improve the simulations as well] -> violence.outsourcing
+}
 
 
 === function violence_update_state() ===

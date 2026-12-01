@@ -140,9 +140,17 @@ The Anthropic Engine
 Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number: {ai_build_number}
 
 // Violence "storyline"
-{violence_count>violence_prev_violence: 
-    * {violence_stage == 0} [Andrew looks at Randy with concern] -> violence.violence_stage1
-    * {(violence_stage == 1) and debug} [TODO stage2] -> violence.violence_stage2
+{violence_stage == 0:
+    * {violence_count > 0} [Andrew looks at Randy with concern] -> violence.violence_stage1
+}
+{violence_stage == 1:
+    * {violence_count > 1} [Cooter Alert: Meeting, conference room Pixel] -> violence.violence_stage2
+}
+{violence_stage == 2:
+    * {storyline.stock_drop_level1 > 0} [Notification: Darwin? Really? We need to talk ASAP] -> violence.violence_stage3
+}
+{violence_stage == 3:
+    * {violence_count > violence_prev_violence} [Cooter Alert: Meeting, conference room Data] -> violence.violence_stage4
 }
 
     // Storylines begin
@@ -172,11 +180,11 @@ Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number
         -> building
     +  [Simulation seed: 678d2c77{ubermom: (Uber-Mom)}] -> ubermom -> 
         -> building
-    + [Simulation seed: cd3cae13{symptoms: (Symptoms)}] -> symptoms -> 
+    + [Simulation seed: 13991734{battle: (BattleTech)}] -> battle -> 
         -> building
     + [Simulation seed: 07cd5541{weight: (The Weight of Gravity)}] -> weight -> 
         -> building
-    
+
     + {storyline.stock_drop_level2+debug} [Simulation seed: abdef192{zero: (Zero, my Hero)}] -> zero ->
         -> building
     + {storyline.stock_drop_level2+debug} [Simulation seed: 822b39fb{bad: (Bad to the Bone)}] -> bad ->
@@ -185,10 +193,10 @@ Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number
         -> building
     + {storyline.stock_drop_level2+debug} [Simulation seed: 8796d7bb{david: (David's Friend)}] -> david ->  
         -> building
-    + {storyline.stock_drop_level2+debug} [Simulation seed: 13991734{battle: (BattleTech)}] -> battle -> 
+    + {storyline.stock_drop_level2+debug} [Simulation seed: cd3cae13{symptoms: (Symptoms)}] -> symptoms -> 
         -> building
     + {debug} [Dev: go to ending] -> epilogue
-]
+
 
 = epilogue
 ~ location_name = "LBlue Lagoon Cafeteria"

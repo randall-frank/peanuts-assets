@@ -68,7 +68,7 @@ They are interrupted by an announcement regarding the firing of the collider in 
 = genetic_algorithms
 ~ location_name = "VLevel 8: Office of Dr Simon Drake"
 # CLEAR
-# IMAGEMAXHEIGHT: 480
+# IMAGEMAXHEIGHT: 400
 # IMAGE: locations/weight_office.png
 
 “Dr Drake, do you have a few minutes?  I think I have an idea for how we might simplify the equations,” James says, “but it will require some experimentation to see if it works.”
@@ -181,7 +181,7 @@ Simon exhales through pursed lips, “Ok James, I need some time to verify some 
 ~ location_name = "VDr Simon Drake's home office/lab"
 # CLEAR
 # SBIMAGE:
-# IMAGEMAXHEIGHT: 480
+# IMAGEMAXHEIGHT: 400
 # IMAGE: locations/weight_basement.png
 
 The text came eight days later.

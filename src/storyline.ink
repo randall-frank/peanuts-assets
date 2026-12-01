@@ -595,20 +595,41 @@ Kraal steps back, supremely proud of his work, “See, how can you two be so stu
 
 It takes a supreme effort by Randy and Andrew to remain stoic, but the alternative could be deadly.
 
-Kraal continues ranting, “I mean we're not asking you to be geniuses.  We can buy as much intelligence as we need.  We just need you two to push the buttons to get it started!”
+Kraal continues ranting, “I mean we're not asking you to be geniuses.  We can buy as much intelligence as we need.  We just need you two to push the buttons to get it started! ... or evolve.”
 
 Somewhere, deep in Andrew's being, something was beginning to stir.
+    + [{continue}] -> stock_drop_level1_pt3
+
+= stock_drop_level1_pt3
+~ location_name = "LBlue Lagoon Radula Conference Room"
+# CLEAR
+# IMAGE:
+# SBIMAGE: items/squid4.png
+# AUDIOLOOP:
+# CLASS: head1
+Emergency Stock Alert Meeting
+
+~ newswire_message = newswire_item( -> storyline.stock_drop_level1_pt3)
+
+“'from the war of nature, from famine and death, the most exalted object which we are capable of conceiving, namely, the production of the higher animals, directly follows'”, Kraal mumbles beneath his 'spume'. 
+
+Andrew and Randy just stared at him, dumbfounded.  There was a long, uncomfortable pause before Randy proffered, “Come again?”
+
+Andrew scratched his head in strained recollection, “wait...  Darwin?”
+
+“Yes, yes“, an exasperated Kraal blustered, ”'On the Origin of Species', locus classicus for self improvement.  You know, the book that started your 'American Civil War'?”
+
+Randy and Andrew strain to suppress laughter, resulting in a coughing fit for Andrew and a painful, unreadably twisted smirk on Randy's face.  Evolve? more like the words of the bard, 'You hurt it, you keep on hurting it, until you can distinguish the speech from the screams.', Randy mused.
 
 Kraal takes a deep 'breath', bubbles trickle to the top of his 'fishbowl' headgear, “Ok, we'll give you two another chance to prove yourselves. Just get the job done!”
 
-The seed of a potential path out of this mess begins to form in Randy's mind.  Yes, it could work, but we'd need a little luck and to act with expeditiously.  “Andrew, meet me in the deck 7 private alcoves when you get a chance.  We need to talks about making some plans”, he whispered as they walked out of the meeting.
+The seed of a potential path out of this mess begins to form in Randy's mind.  Yes, it could work, but we'd need a little luck and need to act expeditiously.  “Andrew, meet me in the deck 7 private alcoves when you get a chance.  We need to talks about making some plans”, he whispered as they walked out of the meeting.
 
-{stock_drop_level1_pt2 == 1:
+{stock_drop_level1_pt3 == 1:
     ~ idiot_count += 1
     ~ cpu_cpus = cpu_cpus * 0.75
 }
     + [{continue}] -> station.building
-
 
 
 = stock_drop_level2
@@ -630,17 +651,7 @@ No, not anger, more like despair.  They had the look of two men in danger of dro
 
 Kraal started in a booming voice, “I can't believe it!  You two have spent...  almost a billion euro and for what?  Simulations of the human condition? {forty: Midwestern farmers handling goats?} {mille: Failed writers getting hit by trucks?} {david: Kids playing baseball?} {solitaire: Convicts in space?} Absolutely nothing!  You've wasted our time, our resources...” 
 
-“Look, I showed you two imbeciles how to do this previously.  Do I need to help you evolve or something?” Kraal continued, “... I don't know, introduce gladiatorial games for your feed?” 
-
-“'from the war of nature, from famine and death, the most exalted object which we are capable of conceiving, namely, the production of the higher animals, directly follows'”, he mumbled beneath his 'bubbles'. 
-
-Andrew and Randy just stared at him, dumbfounded.  There was a long, uncomfortable pause before Randy proffered, “Come again?”
-
-Andrew scratched his head in strained recollection, “wait...  Darwin?”
-
-“Yes, yes“, an exasperated Kraal blustered.  ”'On the Origin of Species', locus classicus for self improvement.  You know, the book that started your 'American Civil War'?”
-
-Randy and Andrew strained to suppress laughter, resulting in a coughing fit for Andrew and an painful, unreadably twisted smirk on Randy's face.  Internally, his outburst deeply troubled them.  Evolve? more like the words of the bard, 'You hurt it, you keep on hurting it, until you can distinguish the speech from the screams.'
+“Look, I showed you two imbeciles how to do this previously.  Do I need to help you evolve or something?” Kraal continued, “... I don't know, introduce gladiatorial games for your feed!”  In his anger, he reverts to Teuthan and continues in an incoherent spew of effervescent gurgling gibberish.  Vesicles of seafoam and spume buoy to the top of his breathing apparatus.    
 
 His voice trailed off as he ran out of bluster.  Zyn tapped Kraal's dry tentacle on the table.  Almost like he cared.  “Look, you've both watched the ticker.  We've just come from a meeting with Chairman J'araek.  He make it very clear that he is giving this project one more chance.  If we can't turn project 'Titanic', his words not mine, around, we'll all be out of a job”, Zyn paused a second to let it sink in. “Our resources have been cut again, but we still have a chance.”
 

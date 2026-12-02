@@ -71,6 +71,7 @@ Radula
 Raguel
 ROAS
 SBIMAGE
+seafoam
 Shere
 shortink
 Skithrax
@@ -83,7 +84,9 @@ telepresence
 Teuthan
 Teuthans
 Thorogood
+Truax
 Tyrannus
+ubermom
 UFCL
 unreadably
 Vicodin

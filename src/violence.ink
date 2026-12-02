@@ -48,14 +48,23 @@ Alert from agent: Cooter
 
 ~ newswire_message = newswire_item( -> violence.violence_stage2)
 
+Andrew heads into conference room Pixel, finding Randy jacked into the wall display, browsing the commit logs.  He has a strained look that Andrew has seen many times before and is running some analysis on his data pad.
 
-blah blah Steven Hawking bullshit  - proof that black holes are just observational bias...
+"Hey man, did you see the agent message?", he asks, barely looking up.  "Kraal is at it again.  New commit.  It looks like he's attempting to adjust the neural network weights via an input processing agent.  See here...", he points at some code followed by a large collection of floating point numbers.  "Where did this array come from?  There's not a comment in sight.  He's putting his thumb on the AI and hoping no one will notice."
 
-Neil De'Grass Tyson "On the Evolution of Evolution: A Second Order Study"
+Andrew joins him, reviewing the numbers. "Let's see here.  Hmm...  wonderfully opaque."  He brings up the full branch log and points, "He can't hide everything.  Looks like some kind of preconditioning matrix.  The numbers look like they came from that old DoD adversaerial project... 'SEKHMET'?"
 
-... Maybe he's trying to challenge things???
-Increase the pressure and exposure to raw aggression?
+"Maybe he's trying to introduce contestation or direct confrontation into the AI?  To what end?", muses Randy.
 
+Andrew thinks for a moment, "... maybe he's been reading Neil De'Gress Tyson?  You know, that 'On the Evolution of Evolution: A Second Order Study' bullshit."
+
+Randy face palms, removes his glasses and rubs his face, "Great, just great.  What's next, Steven Hawking and 'Black Holes'?  All that crap was disproved years ago when 'XXX 9' proved black holes are just observational bias..." He composes himself, "Ok, he's tinking, what do we do?"
+
+"Well, we could reject the pull request, but that would be obvious.  We could commmit a countering filter? Something that converts that matrix to identity.", Andrew poses.
+
+Randy nods in agreement with that last notion, "I'm a fan of the identity solution.  I'll cook up an algorithm to generate the inverse and commit it as an obfuscated algorithm instead of raw wieghts.  Should be more difficult to detect.  Keep the agent running, that was a good catch!"
+
+They fist bump and spend the next half hour preparing the PR and pulling into the code.
 
     + [{continue}] -> station.building
 

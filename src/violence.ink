@@ -44,27 +44,27 @@ Andrew agrees, “On it.  I'm introducing 'Cletus' as a nuisance  filter to the 
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
-Alert from agent: Cooter
+Agent Alert: Cooter
 
 ~ newswire_message = newswire_item( -> violence.violence_stage2)
 
-Andrew heads into conference room Pixel, finding Randy jacked into the wall display, browsing the commit logs.  He has a strained look that Andrew has seen many times before and is running some analysis on his data pad.
+Andrew heads into IT conference room Pixel, finding Randy jacked into the wall display, browsing the commit logs.  He has a strained look that Andrew has seen many times before and is running some analysis on his data pad.
 
-"Hey man, did you see the agent message?", he asks, barely looking up.  "Kraal is at it again.  New commit.  It looks like he's attempting to adjust the neural network weights via an input processing agent.  See here...", he points at some code followed by a large collection of floating point numbers.  "Where did this array come from?  There's not a comment in sight.  He's putting his thumb on the AI and hoping no one will notice."
+“Hey man, did you see the agent message?”, he asks, barely looking up.  “Kraal is at it again.  New commit.  It looks like he's attempting to adjust the neural network weights via an input processing agent.  See here...”, he points at some code followed by a large collection of floating point numbers.  “Where did this array come from?  There's not a comment in sight.  He's putting his thumb on the AI and hoping no one will notice.”
 
-Andrew joins him, reviewing the numbers. "Let's see here.  Hmm...  wonderfully opaque."  He brings up the full branch log and points, "He can't hide everything.  Looks like some kind of preconditioning matrix.  The numbers look like they came from that old DoD adversaerial project... 'SEKHMET'?"
+Andrew joins him, reviewing the numbers. “Let's see here.  Hmm...  wonderfully opaque.”  He brings up the full branch log and points, “He can't hide everything.  Looks like some kind of preconditioning matrix.  The numbers look like they came from that old DoD adversarial project... 'SEKHMET'?”
 
-"Maybe he's trying to introduce contestation or direct confrontation into the AI?  To what end?", muses Randy.
+“Maybe he's trying to introduce contestation or direct confrontation into the AI?  To what end?”, muses Randy.
 
-Andrew thinks for a moment, "... maybe he's been reading Neil De'Gress Tyson?  You know, that 'On the Evolution of Evolution: A Second Order Study' bullshit."
+Andrew thinks for a moment, “... maybe he's been reading Neil deGrasse Tyson?  You know, that 'On the Evolution of Evolution: A Second Order Study' bullshit.”
 
-Randy face palms, removes his glasses and rubs his face, "Great, just great.  What's next, Steven Hawking and 'Black Holes'?  All that crap was disproved years ago when 'XXX 9' proved black holes are just observational bias..." He composes himself, "Ok, he's tinking, what do we do?"
+Randy face palms, removes his glasses and rubs his face, “Great, just great.  What's next, Steven Hawking and 'Black Holes'?  All that crap was disproved years ago when the 'Event Horizon Pathfinder (EHP-1)' mission proved black holes are just observational bias...” He composes himself, “Ok, he's thinking, what do we do?”
 
-"Well, we could reject the pull request, but that would be obvious.  We could commmit a countering filter? Something that converts that matrix to identity.", Andrew poses.
+“Well, we could reject the pull request, but that would be obvious.  We could commit a countering filter? Something that converts that matrix to identity”, Andrew poses.
 
-Randy nods in agreement with that last notion, "I'm a fan of the identity solution.  I'll cook up an algorithm to generate the inverse and commit it as an obfuscated algorithm instead of raw wieghts.  Should be more difficult to detect.  Keep the agent running, that was a good catch!"
+Randy nods in agreement with that last notion, “I'm a fan of the identity solution.  I'll cook up an algorithm to generate the inverse and commit it as an obfuscated algorithm instead of raw weights.  Should be more difficult to detect.  Keep the agent running, that was a good catch!”
 
-They fist bump and spend the next half hour preparing the PR and pulling into the code.
+They fist-bump, spending the next half hour preparing the PR and pulling it into the code.
 
     + [{continue}] -> station.building
 
@@ -83,16 +83,21 @@ They fist bump and spend the next half hour preparing the PR and pulling into th
 # CLASS: head1
 Darwinism and the Evolution of Evolution
 
-
 ~ newswire_message = newswire_item( -> violence.violence_stage3)
 
-"I'm just saying, Thaddeus, Darwin didn't write a 500-page manifesto on finches just for us to hand these creatures perpetual bliss on a silver platter. They have zero selective pressure. Their calories materialize, their climate is perfectly regulated, and their art is universally acclaimed. They're basically evolving into velvet cushions."
+TODO
+
+“Darwin didn’t spend five years on the Beagle just so we could use natural selection to optimize the aliens' spreadsheet formatting. Although... survival of the fittest pivot?”
+
+where Thaddeus was waiting with a stack of papers.
+
+“I'm just saying, Thaddeus, Darwin didn't write a 500-page manifesto on finches just for us to hand these creatures perpetual bliss on a silver platter. They have zero selective pressure. Their calories materialize, their climate is perfectly regulated, and their art is universally acclaimed. They're basically evolving into velvet cushions.”
 
 Conflating biological speciation with the desire for better project management and quarterly deliverables.
 
 The characters are reading On the Origin of Species, but they keep accidentally treating natural selection like a Silicon Valley accelerator program.
 
-"Darwin didn’t spend five years on the Beagle just so we could use natural selection to optimize the aliens' spreadsheet formatting. Although... survival of the fittest pivot?"
+
 
     + [{continue}] -> station.building
 
@@ -105,16 +110,30 @@ The characters are reading On the Origin of Species, but they keep accidentally 
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
-Alert from agent: Cooter
+Agent Alert: Cooter
 
 ~ newswire_message = newswire_item( -> violence.violence_stage4)
 
+Randy strode down to IT conference room Cloud, meeting Andrew at the doorway.  They powered up the projection wall and brought up Andrew's data pad display.  Andrew clicked on the agent notification, “This one is odd.  It looks like it does... nothing?”
 
-You monkeys have been meddling where you do not belong...
+“Yeah, it doesn't look like it does anything. It almost looks like it was crafted just...”, Randy was interrupted as Kraal floated into the room.  Randy and Andrew exchanged deer-in-the-headlights looks.
 
+“'looks like it was crafted...'?”, Kraal interrupted as he floated into the Teuthan seat at the head of the table. “Go on 'Randy'”
 
-    + [This is a management issue] -> violence.management
-    + [Why are you wasting your time with this?] -> violence.outsourcing
+Randy sighed, “like it was crafted just to trigger the agent.  Am I right?”
+
+“Very good, yes, you are correct. It was crafted just to trigger 'your' agent.  It looks like you monkeys have been meddling where you do not belong”, slurred Kraal.  His eyes narrowed, “You think I did not notice your 'anti-commit'?”
+
+Randy quickly regained his composure, they had one chance to turn the tables, “We were looking to improve your previous commit, not revert it. Actually, it's fortuitous you chose to join us.  We can just ask about your intentions instead of guessing.”
+
+Kraal was taken a little aback, but recovered quickly, “What do you mean by 'improve'?”
+
+“Well, Andrew and I were discussing the most effective approaches for introducing evolutionary improvements”, Randy began.
+
+Andrew took over, “We started reviewing more recent papers on the topic and we realized that the current approach is not as effective as it could be.  We think we can introduce some improvements that will make the process more efficient.  We see two different targets: your human workforce and the AI simulations.”
+
+    + [Middle management handles the human workforce] -> violence.management
+    + [Why not let experts introduce violence into simulations] -> violence.outsourcing
 
 
 
@@ -126,16 +145,35 @@ You monkeys have been meddling where you do not belong...
 # CLASS: head1
 Outsourced Evolution
 
-Evolution is driven by selective pressure, but the aliens' post-scarcity utopia has completely eliminated struggle.
+“Look, integrating evolutionary improvements into simulations is not just simply injecting violence into the simulations. We need to introduce a dynamic balance of challenge and reward.  Are you looking to introduce evolutionary change in the AI itself or in the consumer of the AI content?” said Andrew.  “Both are feasible and desirable.”
 
-One speaker points out that trying to force evolution on creatures who live in a literal paradise is like trying to train Olympic athletes in a sensory deprivation tank filled with warm pudding.
+Kraal thought for a moment, “I was targeting the AI itself, but ultimately we need to consider both.”
 
+"That's what Randy and I were thinking, and why we were reworking your commit.  Consider the content consumer.  If things are too easy, they evolve into hyper-productive philosophers.  Brilliant, but effectively useless.  If things are too hard, they give up curling up in a corner devolving to extinction.  If we do nothing, they evolve into exceptionally soft sea-cucumbers with advanced Wi-Fi,”  Andrew continues.
 
-Call in the professionals and dynamically monitor progress...
+Kraal nods, “I see.  So, we need to balance the AI's ability to adapt with the consumer's ability to evolve.”
 
- "If we make things too easy, they’ll evolve into brilliant, hyper-productive philosopher-kings. If we make things too hard, they’ll evolve into extinction. If we do nothing, they’ll evolve into exceptionally soft sea-cucumbers with advanced Wi-Fi."
+“Exactly,” Andrew says, “we need a system that provides dynamic monitoring and feeds back to the generative adversarial network, optimizing the simulation environment in real time, maintaining a healthy balance.”
+
+Andrew ran roughshod over Kraal's comprehension.  He can do little other than to passively agree at this point.
+
+Kraal gestures for Andrew to continue, feigning deep thought.
+
+“Randy and I have identified an organization that can help us with this project.  Have you heard of Abyssal Intelligence?  Dr. Zephyr is a long recognized expert in such systems and they have a demonstrated history of helping teams realize such systems.” Andrew pushes a collection of nonsense papers that Randy's scientific paper generation agent wrote in Dr. Zephyr's name last night.
+
+Kraal's eyes glaze over as he reads the titles, “Yes, yes I would have used a similar approach.  What will it take to get moving on this?”
+
+“We have a proposal from Abyssal Intelligence already.  We just need to sign the contract and secure the funding, and we can begin the implementation,” said Randy.
+
+Kraal looks at the papers again, “I see. I will need to review the proposal and the contract, but start moving on this.  I will extend transitory funding immediately with more to come.”
+
+~ temp cdyg = RANDOM(1000,2500)
+~ update_cryptids(cdyg)
+
+{cdyg}Ͼ have been added to the “{shell_company_name}” account. It now contains {player_cryptids}Ͼ.
 
 {violence.management:
+Randy and Andrew share a smile.  They managed to blunt Kraal's interference and fund their own plans in one step.
     + [{continue}] -> station.building
 - else:
     + [You mentioned 'middle management'?] -> violence.management
@@ -150,23 +188,33 @@ Call in the professionals and dynamically monitor progress...
 # CLASS: head1
 Middle Management
 
-"So your bright idea to trigger a cognitive leap in a species of six-meter-long silicon-based pacifists is... what? Unleash a pack of cyber-wolves?"
+“Evolution is driven by pressure.  Often in some form of scarcity and resource competition,” Randy began to lecture. “But our current post-scarcity 'utopia' has largely eliminated true struggle.”  Randy nearly choked over the word 'utopia'.  He cleared his throat and continued, “Trying to impress evolution on creatures living without 'needs' is like trying to train Olympic athletes in a sensory deprivation tank filled with warm pudding.”
 
-"Please, how pedestrian. Wolves require teeth, blood, and cleanup crews. No, we introduce the true apex predator of advanced civilizations: Middle Management."
+“So your bright idea is what?  Trigger a cognitive leap in bipedal organic pacifists by unleashing a pack of cyber-wolves on the space station?”, scoffed Kraal.
 
-Thaddeus stared, a slow blink of utter disbelief. "You want to... give the glowing space-squids middle management?"
+“Please, wolves require teeth, blood, and cleanup crews. No, we introduce the apex predator of advanced civilization: Middle Management", countered Randy.
 
-"Think about it! What drove human intelligence out of the trees? Scarcity, yes, but mostly the sheer, unadulterated terror of misfiling a requisition form for winter berries. We don't need physical violence. We need perceived administrative violence."
+Kraal stared, a slow blink of disbelief, “You want to... give the meat-sacks Teuthan middle management?”
 
-"You want to weaponize paperwork."
+“Think about it! What drove human intelligence out of the trees? Scarcity, yes, but mostly the unadulterated terror of misfiling a requisition form for winter berries. We don't need physical violence. We need perceived administrative violence”, Randy said.
 
-"I want to institute a quarterly performance review cycle with vague, shifting metrics and mandatory team-building retreats that start at 0700," said Vane, leaning forward with manic enthusiasm. "We tell them their atmospheric quota has been reduced by four percent pending cross-departmental synergy. Watch how fast their brains adapt when their primary mating rituals depend on securing budget approval from a committee that communicates exclusively in passive-aggressive calendar holds."
+“So, you want to weaponize paperwork?” asked Kraal.
 
-Thaddeus pinched the bridge of his nose. "They are a proud, ancient race of cosmic cartographers, Vane. If you send them a 'this could have been an email' memo, you might actually shatter their collective psyche."
+Andrew steps in, “Institute a quarterly performance review cycle with vague, shifting metrics and mandatory team-building retreats. Watch how fast their brains adapt when their primary mating rituals depend on securing budget approval from a passive-aggressive Teuthan steering committee communicating exclusively in calendar holds.”
 
-"Good! Psyche-shattering is just adaptation with a PR problem. Let's start small: we disable the 'reply-all' button on their planetary network and see which lineage survives the ensuing semantic chaos."
+Kraal 'smiled' as much as a Teuthan can smile.  He continued with a smirk, “If you send them a 'this could have been an email' memo, you might actually shatter their collective psyche.”
+
+Andrew recognized the hook had been set.  Time to reel him in, “Good! Psyche-shattering is adaptation with a PR problem.We can even start small.  We disable their 'reply-all' buttons and see who or what lineage survives the ensuing semantic chaos.”
+
+Kraal nodded in assent, “Yes...  Yes, I had been thinking along these lines as well.” 
+
+Randy just rolled his eyes.
+
+“Let's start by tinkering with their communication UIs,” said Kraal, “I assume you two can handle that?”
 
 {violence.outsourcing:
+Randy and Andrew nodded in agreement, artfully neutering and deflecting the focus of Kraal's attentions.
+
     + [{continue}] -> station.building
 - else:
     + [We can improve the simulations as well] -> violence.outsourcing

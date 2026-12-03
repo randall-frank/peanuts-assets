@@ -279,9 +279,9 @@ Kx'ari turned toward Xylok, took a deep breath, clearing their mind, “Yes, ple
 
 Xylok began with an overview of the Earth situation.  Earthlings were an unusually adaptive species.  They had moved from simple atmospheric flight to the edge of inter-system spaceflight in less than ten generations, a nearly unheard-of pace. They were however an unpredictable species, very nearly suffering self-extinction events several times and would likely have been successful if the council had not intervened.
 
-"As you have been briefed, the Earthlings have exploited several technologies seeded to them via the Exocatalyst Initiative in somewhat unexpected ways", began Xylok.
+“As you have been briefed, the Earthlings have exploited several technologies seeded to them via the Exocatalyst Initiative in somewhat unexpected ways”, began Xylok.
 
-"Yes, I have been briefed on the 'brute force' physics package and how it spurned their advance of and dependency on statistical prediction technologies.  I believe they refer to it as 'Artificial Intelligence'", Kx'ari interjected, snickering at these creatures' lack of originality.  "I have also been briefed on the 'predictive filtering' package, which they refer to as 'Machine Learning'."
+“Yes, I have been briefed on the 'brute force' physics package and how it spurned their advance of and dependency on statistical prediction technologies.  I believe they refer to it as 'Artificial Intelligence'”, Kx'ari interjected, snickering at these creatures' lack of originality.  “I have also been briefed on the 'predictive filtering' package, which they refer to as 'Machine Learning'.”
     <- common_options("-", -> ret_target, -> retrospect_pt1)
     -> DONE   // suppress compiler warning...
 
@@ -294,15 +294,15 @@ Xylok began with an overview of the Earth situation.  Earthlings were an unusual
 # STICKYCLASS: orangetext
 "Primitive as they might be, it provided us with the perfect vector for our initiatives.  During the deployment of one of these stabilization packages, humans at 'Luxon Propulsion Systems' theorized a semi-stable quantum drive", Xylok continued, “The problem was that they when ahead and built the system without taking the time to understand the implications."  Xylok paused.
 
-"Yes, the potential of their craft to randomly appear in populated space and causing general chaos", Kx'ari proffered.
+“Yes, the potential of their craft to randomly appear in populated space and causing general chaos”, Kx'ari proffered.
 
-"Exactly, so we developed the 'Heisenberg project' to allow us to assert control over the quantum entanglement.  Ensuring public safety and security", Xylok followed up.  "Unfortunately, the second quantum excursion they planned would have brought them directly to Proxima Centauri b.  And we had to act quickly to prevent that from happening."  
+“Exactly, so we developed the 'Heisenberg project' to allow us to assert control over the quantum entanglement.  Ensuring public safety and security”, Xylok followed up.  “Unfortunately, the second quantum excursion they planned would have brought them directly to Proxima Centauri b.  And we had to act quickly to prevent that from happening.”  
 
-"So we caused the failure of their flight on purpose, routing them into their own star?", asked Kx'ari.
+“So we caused the failure of their flight on purpose, routing them into their own star?”, asked Kx'ari.
 
-"Actually, we did nothing.  Somehow their crude statical 'co-pilot' turned sentient and before we could act to protect the humans and the newly sentient computer system it seems to have intentionally poisoned the entanglement, causing destruction of the ship and its crew as well as the loss of a newly sentient species.  At present, we are re-evaluating our handling of Earthlings.  We considering the possibility direct contact with humans as well as the XB/1EA protocol", finished Xylok.
+“Actually, we did nothing.  Somehow their crude statical 'co-pilot' turned sentient and before we could act to protect the humans and the newly sentient computer system it seems to have intentionally poisoned the entanglement, causing destruction of the ship and its crew as well as the loss of a newly sentient species.  At present, we are re-evaluating our handling of Earthlings.  We considering the possibility direct contact with humans as well as the XB/1EA protocol”, finished Xylok.
 
-Kx'ari turned to look out at the stars, contemplating the beauty of space and time before replying, "Very well, we agree with your actions and look forward to the council's decision. Thank-you for the briefing."
+Kx'ari turned to look out at the stars, contemplating the beauty of space and time before replying, “Very well, we agree with your actions and look forward to the council's decision. Thank-you for the briefing.”
 # STICKYCLASS:
 
 {retrospect_pt1 == 1:

@@ -26,11 +26,11 @@ Debbie pulled in and flashed her lights at Sylvia, Beth, and McKenzie as they sa
 
 “Good morning ladies!”
 
-“Good morning Debbie! Good mornin’ GOOD MORNING Deborah” they responded.
+“Good morning Debbie! Good mornin’ GOOD MORNING Deborah,” they responded.
 
 “Daily Grind, it’s the best am I right?”
 
-“Sure is! I live for it. YES.” came the replies.
+“Sure is! I live for it. YES,” came the replies.
 
 Before she could respond the delivery bot came to her window and passed off the kiddos’ caffeine and calories.
 
@@ -80,9 +80,9 @@ The children settled into their private glows. Debbie wove the neighborhood's gr
 ~ location_name = "VWhistle While We Work"
 # CLEAR
 
-She let the twins out first at the packing plant, then rolled the last block to Marcus and Belinda's office. Belinda distractedly pulled her work laptop and her ValueBucket lunch from her backpack while the Big Blue Doof said his farewell, “Uh-yukh!” and turned off the screen as closing a door.
+She let the twins out first at the packing plant, then rolled the last block to Marcus and Belinda's office. Belinda distractedly pulled her work laptop and her ValueBucket lunch from her backpack while the Big Blue Doof said his farewell, “Uh-yukh!” and turned off the screen as if closing a door.
 
-"You have a great day! And just a reminder like Rosie said, Dad's going to pick you up this afternoon.”
+“You have a great day! And just a reminder like Rosie said, Dad's going to pick you up this afternoon.”
 
 Belinda climbed down slowly. She turned back and ran a finger along the worn seam of the seat, the vinyl had gone pale and soft there. She stared at her coffee soaked backpack crumpled on the floor. She didn't look up as she closed the door.
 

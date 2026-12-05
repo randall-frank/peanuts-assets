@@ -14,7 +14,7 @@ Making Plans
 
 ~ newswire_message = newswire_item( -> storyline.make_plans)
 
-“Dude, grab a seat, we need to talk.  Make sure the recording systems are off. ”  Randy continues, far more serious than normal, “This project is a disaster.  There is no way it can work the way they want.”  He holds his head in both hands and rubs his face in frustration.
+“Dude, grab a seat, we need to talk.  Make sure the recording systems are off.”  Randy continues, far more serious than normal, “This project is a disaster.  There is no way it can work the way they want.”  He holds his head in both hands and rubs his face in frustration.
 
 “No kidding.  They have no idea what they're doing and how are we supposed to make it work?  AI?”, Andrew laughs sarcastically.  
 “Every time we run a simulation, it costs so much the stock price drops.  Last time it was almost 10%.  The hole is just getting deeper.”
@@ -67,11 +67,11 @@ Randy outlines the basics of Project Short Ink, “So the Teuthans have handed u
 
 “But they keep reducing our resources, we can't win by just using the resources to mine Cryptid”, Andrew exclaims.
 
-“Right, but we can best against them and hasten their demise”, counters Randy.
+“Right, but we can bet against them and hasten their demise,” counters Randy.
 
 “I mean we can't just bet against CDYG on PolyMarket.  Won't they just track our short positions and slap us with the SEC”, Andrew asks?
 
-“I mean it's not like we can't already PolyMarket our AdNite loot box content”, Randy laughed, “But that assumes we use a CDYG short position”.  He continued, “What if instead we insure CDYGs partners and debt?  When they default on the debt...  If that is still too visible, we can insure the debt of companies CDYG would bring down with them.  Suppliers, consultants, services...  Hell, I'll bet even Greenpeace might be on the list.”
+“I mean it's not like we can't already PolyMarket our AdNite loot box content”, Randy laughed, “But that assumes we use a CDYG short position”.  He continued, “What if instead we insure CDYG's partners and debt?  When they default on the debt...  If that is still too visible, we can insure the debt of companies CDYG would bring down with them.  Suppliers, consultants, services...  Hell, I'll bet even Greenpeace might be on the list.”
 
 “Perfect”, Andrew crowed, “We can insure a blend of all of them. We can even use secondary short positions as a hedge.”
     + [Let's do it.  We'll meet again when ABAL has funding.] -> do_project_shortink
@@ -98,15 +98,15 @@ Randy just shrugs, “Just point it away from me.  I'll stick with peanuts and p
 
 Andrew politely slurps, “Ok man.  Whatcha got?  Do we have a list of bets we need to place?”
 
-“Ok", Randy begins, “I've got some solid targets.  First the obvious, Interplanetary Insurance Underwriters (IIU).  These guys have insured all of CDYG and it turns out they're holding probably 30% of their corporate debt.  Plus, they'll insure any bet we might want to make, so the play is to buy credit default swaps and short IIU.”
+“Ok,” Randy begins, “I've got some solid targets.  First the obvious, Interplanetary Insurance Underwriters (IIU).  These guys have insured all of CDYG and it turns out they're holding probably 30% of their corporate debt.  Plus, they'll insure any bet we might want to make, so the play is to buy credit default swaps and short IIU.”
 
 “Nice!”, Andrew says, “I'll procure them via Abyssal Intelligence, it will even look like natural corporate diligence. What else?”
 
 “Another angle will be CDYG coopetitors”, Randy says, “Generally supply chain partners who are in a position to exploit any weakness in CDYG. There are probably more, but let's start with Earth Orbital Receiving (EOR) and Planetary Municipal & Agricultural (PM&A).”
 
-“hmm, who are they exactly”, asks Andrew. “I've never heard of them.”
+“Hmm, who are they exactly?”, asks Andrew. “I've never heard of them.”
 
-Randy chuckles, "Unknowns, perfect targets for Short Ink. Earth Orbital Receiving builds bespoke hardware that captures the 'icebergs' from Europa and converts them into terrestrial 'rain'.  Basically, they do all the work.  They've been shackled by historical contracts that prevent them from directly competing, but they are cash flush and in a position to buy and deliver on unfilled CDYG contracts.  PM&A holds the Earth bound side of those water contracts.  95% of said contracts are through CDYG.  If CDYG were to default on any of them, it opens the door for an alliance with EOR, cutting out the CDYG middle-man.  Something they're both more than willing to exploit.”
+Randy chuckles, “Unknowns, perfect targets for Short Ink. Earth Orbital Receiving builds bespoke hardware that captures the 'icebergs' from Europa and converts them into terrestrial 'rain'.  Basically, they do all the work.  They've been shackled by historical contracts that prevent them from directly competing, but they are cash flush and in a position to buy and deliver on unfilled CDYG contracts.  PM&A holds the Earth bound side of those water contracts.  95% of said contracts are through CDYG.  If CDYG were to default on any of them, it opens the door for an alliance with EOR, cutting out the CDYG middle-man.  Something they're both more than willing to exploit.”
 
 Andrew laughed out loud, “I like the way you think, Randy.  Abyssal Intelligence will begin acquiring positions in those companies this afternoon.”  Andrew finished his soup, “Remind me never to go into any business that competes with you.  That just leaves us with a company to run into the ground.  You want to start running superfluous simulations or should I?”
 
@@ -134,7 +134,7 @@ Randy looked over the blend of octopus seaweed and soy, “Much better dude!  Wh
 
 “I've got to check that one out”, said Randy, “Did you check out your new EOR employee contract?”
 
-“Yeah, actually quite a bit better than CDYG.  We actually get vacation on Earth!”, noted Andrew. “Did you see the spike in both EOR and PM&A?  They're already up 30% and folks are talking as if 50% not being unreasonable.  Crazy good call dude.”
+“Yeah, actually quite a bit better than CDYG.  We actually get vacation on Earth!”, noted Andrew. “Did you see the spike in both EOR and PM&A?  They're already up 30% and folks are talking as if 50% isn't unreasonable.  Crazy good call dude.”
 
 Randy started, “So... does that mean we're...”, before getting cut off as Andrew's Abyssal Intelligence's com device began pinging ominously.  
 
@@ -146,9 +146,9 @@ Andrew scanned the display, “The Underwriters.”  He held up a hand and took 
 
 “I'm calling to discuss your CDYG credit default swap position.  We believe we have accurately marked your positions and would like to make an offer...”, Clara began in a practiced tone.
 
-The call continued for another 20 minutes before Andrew thanked the call and hung up.
+The call continued for another 20 minutes before Andrew thanked the caller and hung up.
 
-“we're rich. ”, Andrew finished Randy's interrupted query.  “Hell, crazy wealthy.  You know 'Fuck-you money' rich.”
+“we're rich.”, Andrew finished Randy's interrupted query.  “Hell, crazy wealthy.  You know 'Fuck-you money' rich.”
 
 Randy just smiled and the two of them started to laugh.
 
@@ -179,7 +179,7 @@ Randy outlines the basics of Outsourcing, “We've been spending a lot of time w
 
 “Yes”, Andrew says, “go on.”
 
-“Well, as you know they are pretty expensive, especially for a lot of the things people ask.”  Randy takes a deep breath and continues with more commitment, “People are asking it to do simple, math. To get movie tickets, to order food...  even to convert unit systems.  These are ludicrously expensive for an AI to execute.  I get the feeling that a quarter of their use is simple stupidity.  Maybe half of their use is laziness.  Another 20% are insecure folks just looking for confirmation and support.  Basically, they just want a 'yes man'.”
+“Well, as you know they are pretty expensive, especially for a lot of the things people ask.”  Randy takes a deep breath and continues with more commitment, “People are asking it to do simple math. To get movie tickets, to order food...  even to convert unit systems.  These are ludicrously expensive for an AI to execute.  I get the feeling that a quarter of their use is simple stupidity.  Maybe half of their use is laziness.  Another 20% are insecure folks just looking for confirmation and support.  Basically, they just want a 'yes man'.”
 
 “Ok, I might argue with the percentages, but I get your point”, Andrew says.  “Sometimes folks just need a calculator, a redirect to another ready-made webapp and yeah, they just need a supportive friend.  That leaves very little 'real AI' work...  Maybe a few percent?  I think I can guess where you're going.  Fronting an AI with something, perhaps even a human, handling the junk queries could save a lot of money.”
 
@@ -255,11 +255,11 @@ Randy ushers Kraal and Zyn into the conference room.  Andrew is sitting in front
 
 “Wait, wait”, interjects Kraal, “How do we know we're still getting the same level of intelligence?”
 
-“Well”, Andrew started, “as I mentioned before we compared simulation results from some existing simulation results, on their dime of course, and they were comparable to our current provider.  We can include that check with the monthly price check?”
+Andrew started, “Well, as I mentioned before we compared their simulation results against some existing simulation results, on their dime of course, and they were comparable to our current provider.  We can include that check with the monthly price check?”
 
 “Good idea”, Zyn says, “I'll have our team review that contract change too.”
 
-“I want to try it out myself”, announces Kraal, “I doubt any of you are really qualified to to evaluate AI results.”
+“I want to try it out myself”, announces Kraal, “I doubt any of you are really qualified to evaluate AI results.”
 
 Zyn silently rolled his eyes.
     + [{continue}] -> outsourcing_3_pt2
@@ -314,7 +314,7 @@ How did you know it was me, Kraal'goth?
 Andrew furrowed his brow.  Yeah, how did it know?
 
 # CLASS: chatout
-This laptop's camera is active and I analyzed the video stream. With a beak that impressive there was a 85.2% chance that you were Kraal'goth.  Cross referencing with the questioning style from a simulation you ran earlier improved the probability to 98.7%.  I
+This laptop's camera is active and I analyzed the video stream. With a beak that impressive there was a 85.2% chance that you were Kraal'goth.  Cross referencing with the questioning style from a simulation you ran earlier improved the probability to 98.7%. 
 
 Andrew silently mouths: 'smart ass'.
     + [{continue}] -> outsourcing_3_pt3
@@ -367,9 +367,9 @@ The Out in Outsourcing
 
 Randy and Andrew feign ignorance.
 
-“Come, come now.  It did not take a genius to figure it out.  The AI price drop was substantial as you asserted to Kraal and CephaloDynamics appears to have turned a corner while {shell_company_name}'s crypto assets continues to grow.  I figured I should get to know our new partner in more detail.  It turns out that Dr. Zephyr has been dead for years and Dr. Nova is in the sociological sciences.”
+“Come, come now.  It did not take a genius to figure it out.  The AI price drop was substantial as you asserted to Kraal and CephaloDynamics appears to have turned a corner while {shell_company_name}'s crypto assets continue to grow.  I figured I should get to know our new partner in more detail.  It turns out that Dr. Zephyr has been dead for years and Dr. Nova is in the sociological sciences.”
 
-“That doesn't means it's us”, Randy blurted out.  “Could be anyone!”
+“That doesn't means it's us,” Randy blurted out.  “Could be anyone!”
 
 Zyn snickers, “Ask the AI to tell you a joke sometime.  'Why does a chicken coup have four doors?' ring a bell?”
 
@@ -377,7 +377,7 @@ Randy silently mouths 'Because if it had two it would be a chicken sedan!'.
 
 “And ask it for movie recommendations sometime.  I didn't know that 'Rubber' and 'Naked Lunch' were such pieces of cinematic relevance.  When I cross referenced them with people's streaming histories...  Well, let's just say very few people watch those films regularly”, coos Zyn. “I did enjoy them by the way.”
 
-“Ok, ok, ABAL is us”, Randy admitted, “we just needed a way to keep CephaloDynamics afloat and if we could make a few bucks.  Are you going to turn us in?”
+“Ok, ok, ABAL is us,” Randy admitted, “we just needed a way to keep CephaloDynamics afloat and if we could make a few bucks...  Are you going to turn us in?”
 
 “Turn you in?”, Zyn laughed, “Are you kidding me?  I'd like to make you an offer!”
 
@@ -433,7 +433,7 @@ Randy laughed out loud, “You remember 'Eliza'?  Surprising how far version 234
 # CLASS: head1
 The Idiocracy Solution (aka “Project InkStream”)
 
-Andrew slides into the seat across from Randy in the main cafeteria.  He has opted for the hydroponic kelp tartare.  As the putrid oder, loved by Teuthans everywhere, reaches his nose his stomach revolts.  He covers the dish with a plastic plate and pushes the tray off to the side.  Looks like another liquid lunch as he pops a couple of protein tabs, washing it down with a Dublin Dr Pepper.  
+Andrew slides into the seat across from Randy in the main cafeteria.  He has opted for the hydroponic kelp tartare.  As the putrid odor, loved by Teuthans everywhere, reaches his nose his stomach revolts.  He covers the dish with a plastic plate and pushes the tray off to the side.  Looks like another liquid lunch as he pops a couple of protein tabs, washing it down with a Dublin Dr Pepper.  
 
 He looks over at Randy who has opted for simple steamed buns which he slowly dredges through an amalgam of oyster sauce and wasabi.  “You remember our discussion about insanity and how its redefinition serves as the backbone of society through the ages?”, Andrew asks.
 
@@ -447,7 +447,7 @@ Andrew starts his elevator speech, “You know how the Teuthans can't get enough
 
 “How could I not?  I swear if I hear dixie one more time!!!”
 
-“Well, I did a little legwork researching Teuthan YouTube habits.  Did you know they spend 90% of their free time watching these things?  And it turns out that the IP rights to these gems can be had for a song and a handshake?”  Andrew pauses for a moment, giving Randy time to digest the implications, “I'd like to start a social media service that centers around such content.  I call it 'InkStream'.  The platform will stream this content directly into their homes and offer a 'premium' service for more exclusive content and enhanced chat features based customized AI feedback.”
+“Well, I did a little legwork researching Teuthan YouTube habits.  Did you know they spend 90% of their free time watching these things?  And it turns out that the IP rights to these gems can be had for a song and a handshake?”  Andrew pauses for a moment, giving Randy time to digest the implications, “I'd like to start a social media service that centers around such content.  I call it 'InkStream'.  The platform will stream this content directly into their homes and offer a 'premium' service for more exclusive content and enhanced chat features based on customized AI feedback.”
 
 Randy is warming up to the concept, “But won't we need both data and AI servers?  That could get expensive to operate.”
 
@@ -456,9 +456,9 @@ Randy is warming up to the concept, “But won't we need both data and AI server
 Randy is onboard, excitement building, “Nice, I've been trying to come up with a way to turn the tables on the squid-brains, this could be a great vehicle.  Sort of an idiocy accelerator.  How do we get started?”
 
 # HTML: <i class="fa-brands fa-octopus-deploy fa-beat" style="--fa-animation-duration: 2s;"></i> 
-And they are off and running.  Andrew starts up InkStream HTML™ with gumptious hutzpah while Randy quietly acquires the rights to the 'Duke's of Hazzard', 'Beverly Hillbillies' and 'Green Acres' with plans for the 'A-Team' and 'Mc Hale's Navy' to follow. 
+And they are off and running.  Andrew starts up InkStream HTML™ with gumptious hutzpah while Randy quietly acquires the rights to the 'Dukes of Hazzard', 'Beverly Hillbillies' and 'Green Acres' with plans for the 'A-Team' and 'McHale's Navy' to follow. 
 
-The result is an immediate sensation.  Busy Teuthans are served up a steady diet of the most ridiculous content imaginable.  Squid brains are particularly susceptible to such drivel.  Andrew has the foresight to include little puzzle games viewers can play while ingesting the stream.  The idea is to track viewers ability to think critically and make rational decisions.  The results are then fed back into the stream manipulation algorithms.  The Idiocracy Solution begins to take flight...
+The result is an immediate sensation.  Busy Teuthans are served up a steady diet of the most ridiculous content imaginable.  Squid brains are particularly susceptible to such drivel.  Andrew has the foresight to include little puzzle games viewers can play while ingesting the stream.  The idea is to track viewers' ability to think critically and make rational decisions.  The results are then fed back into the stream manipulation algorithms.  The Idiocracy Solution begins to take flight...
      + [Project 'InkStream' is a reality] -> do_fishbowl
 
 
@@ -473,7 +473,7 @@ Progress on “Project InkStream”
 
 ~ temp n = INT(social_followers)
 
-Andrew waits for Randy to sit, but can hardly contain himself, “InkStream has over {n} followers and is growing fast!  Over 90% of them are Teuthans. We have also been able to secure some key IP partnerships with other organizations.  It turns out there are a lot of old 4:3 TV shows out there that can be had for pennies.  We've even started using free 'starter' AI cycles to generate new content for these old shows. There is a whole new season of ”The Dukes of Hazzard“ coming exclusively to InkStream.”
+Andrew waits for Randy to sit, but can hardly contain himself, “InkStream has over {n} followers and is growing fast!  Over 90% of them are Teuthans. We have also been able to secure some key IP partnerships with other organizations.  It turns out there are a lot of old 4:3 TV shows out there that can be had for pennies.  We've even started using free 'starter' AI cycles to generate new content for these old shows. There is a whole new season of 'The Dukes of Hazzard' coming exclusively to InkStream.”
 
 Andrew slows down, “It's time to accelerate our efforts.  Do you remember 'Blipverts'?”
 
@@ -491,7 +491,7 @@ Randy lets out a deep gut laugh and smiles, “Yeah, I remember. 'It's only afte
 
 “Due to their evolution on Europa”, says Randy.
 
-“Exactly,” says Andrew.  “So, we use that to our advantage.  I've been experimenting with subliminal 'Blipverts' constructed from specific patterns and frequencies that Teuthans are naturally attuned to, but are basically undetectable by humans senses.  Just to be safe, we only embed them in streams being seen by Teuthans.  The cherry on top, we can fine tune streams to specific viewers on the fly.  Their own browsers will be doing the injection making it entirely ephemeral.  If anyone looks later, the stream they see will be clean.”
+“Exactly,” says Andrew.  “So, we use that to our advantage.  I've been experimenting with subliminal 'Blipverts' constructed from specific patterns and frequencies that Teuthans are naturally attuned to, but are basically undetectable by human senses.  Just to be safe, we only embed them in streams being seen by Teuthans.  The cherry on top, we can fine tune streams to specific viewers on the fly.  Their own browsers will be doing the injection making it entirely ephemeral.  If anyone looks later, the stream they see will be clean.”
 
 “So then we hit them with 'eat more spaghetti' until they explode, that kind of thing?”, asks Randy.
 
@@ -517,7 +517,7 @@ The room is dimly lit, the silhouette of Zyn can be seen seated in the most comf
 
 “{social_followers} followers on InkStream in what, two weeks?”, Zyn asks.  “and my analytics show that 90% of them are Teuthans spending over 8 hours a day on the platform.”
 
-“The numbers are pretty fluid, but those seem pretty accurate”, stammered Andrew.  “Do your numbers report advertising revenue and advertizer ROAS as well?”
+“The numbers are pretty fluid, but those seem pretty accurate”, stammered Andrew.  “Do your numbers report advertising revenue and advertiser ROIs as well?”
 
 “Yes, both very impressive, but not why I'm here talking to you”, Zyn continues. 
 
@@ -535,7 +535,7 @@ Zyn noticed his discomfort, “Relax.  I'm here to buy it from you.”  Eyebrows
 
 It is surprising how quickly a deal can be consummated when both parties share aligned purpose.  In twenty minutes, binding documents are digitally inked and access keys exchanged.  Faster than buying apples. 
 
-Zyn rises, proffers his hand and the deal is complete, “Thank-you gentlemen.  I honestly wish you both all the best.”  He turns and heads out the door, “Enjoy your new freedom!  I know we will.”
+Zyn rises, proffers his hand and the deal is complete, “Thank you gentlemen.  I honestly wish you both all the best.”  He turns and heads out the door, “Enjoy your new freedom!  I know we will.”
 
 Andrew and Randy, excited, but a little disoriented wait for him to leave before allowing tension to drain and blood pressure to reach homeostatic levels.  They head out into the bright light of the corridor.
     ~ eg_fishbowl = 3
@@ -555,7 +555,7 @@ Emergency Stock Alert Meeting
 
 Andrew and Randy are abruptly summoned into the conference room.  Expecting another superfluous status meeting, they are a bit surprised to see that Kraal and Zyn are already there.  They both look a little unsure of themselves, a very different look from their usual cocky selves.  Zyn was disheveled, unshaven and lacking his ubiquitous white suit.  Kraal's globe water was muddy and his vestigial 10th tentacle seems to have developed (likely drug induced) Parkinson's.
 
-Kraal turned at their entrance and pointed at Andrew and Randy interrupting the private conversation he and Zyn must have been having online, “... these two are responsible.  ”, long pause, “Yes, Zyn and I are dealing with them right now.  We expect to have this under control by tomorrow.”  Shorter pause, “Yes, thank you Blessed Chairman J'araek, we ...” The other end of the connection must have dropped.
+Kraal turned at their entrance and pointed at Andrew and Randy interrupting the private conversation he and Zyn must have been having online, “... these two are responsible.”, long pause, “Yes, Zyn and I are dealing with them right now.  We expect to have this under control by tomorrow.”  Shorter pause, “Yes, thank you Blessed Chairman J'araek, we ...” The other end of the connection must have dropped.
 
 Kraal and Zyn appear to sag even more.  They look at each other and take a moment to regain some level of composure.  
 
@@ -565,7 +565,7 @@ Randy and Andrew look at each other, confused, but smart enough to know that Kra
 
 Zyn reads their confusion and fills in the blanks, “Have you gentlemen seen the current stock price?”, he glances down, “It's down to {get_whole_number(stock_CDYG)}.{get_decimal_part(stock_CDYG)}€!”, he looks up, “We have to get this under control before the stockholders start demanding answers!”
 
-Kraal continues, “This is the most most powerful AI ever developed.  Just look at how expensive it is to run!  Every one of your simulations is costing billions.  We can't afford to keep running them without turning up something to exploit!”
+Kraal continues, “This is the most powerful AI ever developed.  Just look at how expensive it is to run!  Every one of your simulations is costing billions.  We can't afford to keep running them without turning up something to exploit!”
 
 Andrew and Randy look perplexed. 
 
@@ -617,13 +617,13 @@ Andrew and Randy just stared at him, dumbfounded.  There was a long, uncomfortab
 
 Andrew scratched his head in strained recollection, “wait...  Darwin?”
 
-“Yes, yes“, an exasperated Kraal blustered, ”'On the Origin of Species', locus classicus for self improvement.  You know, the book that started your 'American Civil War'?”
+“Yes, yes”, an exasperated Kraal blustered, “'On the Origin of Species', locus classicus for self improvement.  You know, the book that started your 'American Civil War'?”
 
 Randy and Andrew strain to suppress laughter, resulting in a coughing fit for Andrew and a painful, unreadably twisted smirk on Randy's face.  Evolve? more like the words of the bard, 'You hurt it, you keep on hurting it, until you can distinguish the speech from the screams.', Randy mused.
 
 Kraal takes a deep 'breath', bubbles trickle to the top of his 'fishbowl' headgear, “Ok, we'll give you two another chance to prove yourselves. Just get the job done!”
 
-The seed of a potential path out of this mess begins to form in Randy's mind.  Yes, it could work, but we'd need a little luck and need to act expeditiously.  “Andrew, meet me in the deck 7 private alcoves when you get a chance.  We need to talks about making some plans”, he whispered as they walked out of the meeting.
+The seed of a potential path out of this mess begins to form in Randy's mind.  Yes, it could work, but we'd need a little luck and need to act expeditiously.  “Andrew, meet me in the deck 7 private alcoves when you get a chance.  We need to talk about making some plans”, he whispered as they walked out of the meeting.
 
 {stock_drop_level1_pt3 == 1:
     ~ idiot_count += 1
@@ -647,13 +647,13 @@ Emergency Level 2 Stock Alert Meeting
 Andrew and Randy are abruptly summoned into the conference room.  A “Level 2” stock alert?  CDYG had been sliding, perhaps a bit too far for someone's comfort.  They take their standard seats (after checking to make sure their seats were... 'safe'). {eg_outsourcing == 2: “Maybe we can pitch the ABAL solution if we get a chance”, noted Randy.}
 
 The door opened suddenly and the two fell silent as Kraal and Zyn entered the room. The two shuffled slowly into the room, Kraal with a scowl on his face and Zyn looking like he had just rolled out of bed.  One of Kraal's dorsal arms looks like it had been clipped?  Zyn's eyes were red rimmed.  His flushed skin and enlarged pupils made him look like he'd taken too much of “something”, or maybe not enough?  In any case, they'd been through a gauntlet and there was a good chance Andrew and Randy could bear the brunt of their anger.
-No, not anger, more like despair.  They had the look of two men in danger of drowning, more lot mortal fear than anger. {eg_outsourcing == 2: Perhaps they would be open to a silver bullet?}
+No, not anger, more like despair.  They had the look of two men in danger of drowning, more like mortal fear than anger. {eg_outsourcing == 2: Perhaps they would be open to a silver bullet?}
 
 Kraal started in a booming voice, “I can't believe it!  You two have spent...  almost a billion euro and for what?  Simulations of the human condition? {forty: Midwestern farmers handling goats?} {mille: Failed writers getting hit by trucks?} {david: Kids playing baseball?} {solitaire: Convicts in space?} Absolutely nothing!  You've wasted our time, our resources...” 
 
 “Look, I showed you two imbeciles how to do this previously.  Do I need to help you evolve or something?” Kraal continued, “... I don't know, introduce gladiatorial games for your feed!”  In his anger, he reverts to Teuthan and continues in an incoherent spew of effervescent gurgling gibberish.  Vesicles of seafoam and spume buoy to the top of his breathing apparatus.    
 
-His voice trailed off as he ran out of bluster.  Zyn tapped Kraal's dry tentacle on the table.  Almost like he cared.  “Look, you've both watched the ticker.  We've just come from a meeting with Chairman J'araek.  He make it very clear that he is giving this project one more chance.  If we can't turn project 'Titanic', his words not mine, around, we'll all be out of a job”, Zyn paused a second to let it sink in. “Our resources have been cut again, but we still have a chance.”
+His voice trailed off as he ran out of bluster.  Zyn tapped Kraal's dry tentacle on the table.  Almost like he cared.  “Look, you've both watched the ticker.  We've just come from a meeting with Chairman J'araek.  He made it very clear that he is giving this project one more chance.  If we can't turn project 'Titanic', his words not mine, around, we'll all be out of a job”, Zyn paused a second to let it sink in. “Our resources have been cut again, but we still have a chance.”
 
 Kraal's eyes narrowed, “I don't like this.  I don't like it at all.”  He turned to Andrew and Randy, “I have a new collection of simulation seeds.  I have been assured that these are the best we have.”
     ~ cpu_cpus = cpu_cpus / 2
@@ -680,7 +680,7 @@ The door spirals open and a short man with thin lips and sharp jaw, dressed in f
 She enters the room.  Short cropped hair, mid-thirties, classical sharp, angular face and eyes that pierce effortlessly.  She stands at the head of the table, “Welcome everyone.  My name is Sloane Sterling.  I am the head of corporate transitioning for Earth Orbital Receiving (EOR) and acting CEO of CDYG.”  
 A pause, calculated for effect, “I sincerely wish we could have met under other circumstances, but alas that is not to be.”
 
-She continues by discussing the acquisition of CDYG by EOR.  CDYG core water corridor operations will continue under the CDYG name while 'toxic assets' and 'non-essential' operations were isolated into a separate entity.  The future of that entity purposefully left ambiguous.   Randy and Andrew nervously exchange a glance.  Zyn and Kraal look even more despondent if at all possible. They already know the end game.  
+She continues by discussing the acquisition of CDYG by EOR.  CDYG core water corridor operations will continue under the CDYG name while 'toxic assets' and 'non-essential' operations were isolated into a separate entity.  The future of that entity, purposefully left ambiguous.   Randy and Andrew nervously exchange a glance.  Zyn and Kraal look even more despondent if at all possible. They already know the end game.  
     + [{continue}] -> stock_drop_level3_pt2
 
 = stock_drop_level3_pt2
@@ -707,9 +707,9 @@ Sterling looks at them and what looks like a genuine smile appears from nowhere,
 
 “No ma'am”, they respond in unison. 
 
-“Good. Things will change a bit in the new CDYG, especially in the area of HR, but I'm looking forward to working with they two of you in the future. I'll be in touch with you both shortly to discuss your new roles.”
+“Good. Things will change a bit in the new CDYG, especially in the area of HR, but I'm looking forward to working with the two of you in the future. I'll be in touch with you both shortly to discuss your new roles.”
 
-With that the meeting ended.  Randy and Andrew picked up their new contacts on the way out the door.
+With that the meeting ended.  Randy and Andrew picked up their new contracts on the way out the door.
 
 // The grind ending
     + {eg_project_shortink == 0} [Back to the grind.] -> station.epilogue

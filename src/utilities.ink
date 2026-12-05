@@ -44,7 +44,7 @@
     ~ temp cdyg = INT(c*0.9)
 
     The simulation has completed. 
-    {c}Ͼ have been mined.  {cdyg}Ͼ has been returned to CDYG and the remainder transferred to "{shell_company_name}".
+    {c}Ͼ has been mined.  {cdyg}Ͼ has been returned to CDYG and the remainder transferred to "{shell_company_name}".
     ~ update_cryptids(c - cdyg)
     The “{shell_company_name}” account now contains {player_cryptids}Ͼ.
 

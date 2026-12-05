@@ -35,7 +35,7 @@ Grant pulled at the binding in an effort to remove it from the shelf.  It seemed
 
 The cover was plain.  The blatantly French title emblazoned the upper third in set gold print, and Laronde's name appeared under it.
 
-“Hum.” smirked Grant, as he ran his fingers once more over the grainy surface.
+“Hum,” smirked Grant, as he ran his fingers once more over the grainy surface.
 
 “Les Dynamiques et Histoires d'Exorcisme Catholiste.”
 
@@ -43,7 +43,7 @@ Grant's futile pronunciation attempt did not falter his etymology skills: he pic
 
 He opened the book.
 
-The binding board creaked in protest, but the front cover swung open, revealing an elaborate cloth engraving which coated the other side of the cover as well as the first page.  It was old, and smelled faintly of sulphur. Grant flipped the first cloth-backed page and entered the paper bulk of the material, a yellowing, fragile collection of printed sheaths.  The title was repeated, and the text began.
+The binding board creaked in protest, but the front cover swung open, revealing an elaborate cloth engraving which coated the other side of the cover as well as the first page.  It was old, and smelled faintly of sulphur. Grant flipped the first cloth-backed page and entered the paper bulk of the material, a yellowing, fragile collection of printed sheaves.  The title was repeated, and the text began.
 
 Grant's memory was getting almost as old as the French instruction he had almost completely ignored in high school, and the text was, to him, illegible.  He did notice that it was a very peculiar dialect, and dismissed this as a side effect of the volume's age.  He continued to flip through the amber pages.
     <- common_options("!", -> ret_target, -> picture)
@@ -55,7 +55,7 @@ Grant's memory was getting almost as old as the French instruction he had almost
 # IMAGE: items/demon_page.png
 # SBIMAGE: items/demon_head.png
 
-The thrill of exploration was about to become boredom when he came across the first picture.  Before making a closer scrutiny of it's contents, he was struck with a curious sense of anachronism.
+The thrill of exploration was about to become boredom when he came across the first picture.  Before making a closer scrutiny of its contents, he was struck with a curious sense of anachronism.
 
 Pictures? he thought to himself.  The book was far too old to include illustrations of any kind.  It didn't make sense.  He quickly flipped back to the title page, hoping to find a publishing or copyright date.  He found none.  No publishing house was listed either.
 
@@ -63,15 +63,15 @@ He flipped back to the spot held by his right ring finger, and glared (intensely
 
 It was a charcoal print of a demon.
 
-Grant recoiled slightly.  The drawing was done by hand, and had the odd appearance of an interpretation drawing. It's intent did not appear to be that of typical medieval terror hell-scapes, or twisted, flamboyant Bosch paintings, whose intent was to invoke fear and respect for religion as a whole.  It struck Grant to be the sort of instructional illustration one would find in a college textbook.
+Grant recoiled slightly.  The drawing was done by hand, and had the odd appearance of an interpretation drawing.  Its intent did not appear to be that of typical medieval terror hell-scapes, or twisted, flamboyant Bosch paintings, whose intent was to invoke fear and respect for religion as a whole.  It struck Grant to be the sort of instructional illustration one would find in a college textbook.
 
-The drawing was not without it's horror aspects; the demon's face glared with wild abandon, and its black eyes seemed to see everything at once.  Its head was traditionally horned, and its body looked physically powerful, but structurally inconsistent.  Its legs were attached at an unbelievable angle, and its clawed talons sprouted from mid-chest.  Its head was hairless and smooth, and it had a large quantity of teeth.
+The drawing was not without its horror aspects; the demon's face glared with wild abandon, and its black eyes seemed to see everything at once.  Its head was traditionally horned, and its body looked physically powerful, but structurally inconsistent.  Its legs were attached at an unbelievable angle, and its clawed talons sprouted from mid-chest.  Its head was hairless and smooth, and it had a large quantity of teeth.
 
-Grant swallowed uncomfortably.  The drawing was hand signed and dated (with month and day only) and the caption read “Conception d'artiste sur la deamon qui a excorcisee de Charlotte D'Haloresse”
+Grant swallowed uncomfortably.  The drawing was hand signed and dated (with month and day only) and the caption read “Conception d'artiste sur la deamon qui a excorcisee de Charlotte D'Haloresse.”
 
-“Deamon qui a excorcisee.” said Grant aloud.  The demon who was exorcised.  From Charlotte D'Haloresse.  The signed name under the drawing was 'Mnsgnr. M. Gastron.'
+“Deamon qui a excorcisee,” said Grant aloud.  The demon who was exorcised.  From Charlotte D'Haloresse.  The signed name under the drawing was 'Mnsgnr. M. Gastron.'
 
-“Monsingor.” said Grant.  M. Gastron was an early French priest.  Drawing from memory.
+“Monsingor,” said Grant.  M. Gastron was an early French priest.  Drawing from memory.
 
 Grant shivered in the warm basement air.
     + [{simcomplete}] -> ret_target

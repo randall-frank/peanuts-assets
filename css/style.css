@@ -373,6 +373,10 @@ img {
   font-size: 0.95rem;
 }
 
+.ticker-link {
+  color: #00ffcc; 
+}
+
 .price, .change, .pct-change {
   font-family: monospace; /* Keeps numbers aligned perfectly */
   font-size: 0.95rem;

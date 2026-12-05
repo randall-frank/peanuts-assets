@@ -62,8 +62,8 @@ From Whence the Name
 ~ location_name = "EThe End"
 # CLEAR
 # AUDIOLOOP: audio/endgame.mp3
-And so ends our little tale.  We certainly hope you enjoyed spending some time with us.  We've enjoyed bringing to you!
-If you would like to leave some feedback, Itch.io is a good place to do so.
+And so ends our little tale.  We certainly hope you enjoyed spending some time with us.  We've enjoyed bringing it to you!
+If you would like to leave some feedback, github is a good place to do so.
 Thanks again,
 Andrew and Randy.
     + [Thank you] -> restart

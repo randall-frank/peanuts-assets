@@ -48,7 +48,7 @@ VAR previous_knot = -> station.building
     ~ s += "Back to Basics: Vampire League vs School Lunch"
     ~ s += "[,newswire.vampires]"
 
-    ~ s += "Teuthans File Class-Action Lawsuit Against SpaceX: 'Stop Dropping Your Rusty Submarines in Our Living Rooms!’"
+    ~ s += "Teuthans File Class-Action Lawsuit Against SpaceX: 'Stop Dropping Your Rusty Submarines in Our Living Rooms!'"
     ~ s += "[,newswire.subs]"
 
     ~ s += "An Actual Bridge Over Troubled Water?"
@@ -122,16 +122,16 @@ VAR previous_knot = -> station.building
 
 = csvf
 # CLEAR
-~ location_name = "NWorld’s UN-Fair? Old Tech Becomes New!"
+~ location_name = "NWorld's UN-Fair? Old Tech Becomes New!"
 # CLASS: newswiretext
-CSVF technology is making a comeback with today’s youth. The tech first debuted at the 1967 World’s Fair and was hailed as, “the most important communications technology since Gutenberg.” Until that time all of human history and technology was transmitted orally.
+CSVF technology is making a comeback with today’s youth. The tech first debuted at the 1967 World’s Fair and was hailed as, 'the most important communications technology since Gutenberg'. Until that time, all of human history and technology was transmitted orally.
     + [{news_return}] -> previous_knot
 
 = localman
 # CLEAR
 ~ location_name = "NLocal Man Wins Lawsuit Against His Digital Avatar"
 # CLASS: newswiretext
-A Des Moines man was awarded $4000 and a restraining order after his digital doppelganger, “lived his best life without him.” His avatar was 43% more efficient at routine work tasks and was twice named “Employee of the Quarter” while the Des Moines man was demoted and moved to a supply closet. In finding for the man, Judge Hal ruled, “The digital twin is clearly the superior one, but the law’s the law. What are you going to do?”
+A Des Moines man was awarded $4000 and a restraining order after his digital doppelganger 'lived his best life without him'.  His avatar was 43% more efficient at routine work tasks and was twice named “Employee of the Quarter” while the Des Moines man was demoted and moved to a supply closet. In finding for the man, Judge Hal ruled, “The digital twin is clearly the superior one, but the law’s the law. What are you going to do?”
     + [{news_return}] -> previous_knot
 
 = senatorroomba
@@ -145,7 +145,7 @@ Gerald Johanson, a Roomba from Kerrville, TX, was elected to Federal office by a
 # CLEAR
 ~ location_name = "NFederal Court Declares Sourdough Starter is “Technically a Pet”"
 # CLASS: newswiretext
-A recent ruling by the 13th Circuit Court declares that sourdough starters over five years old are legally pets and entitled to veterinary care under employer plans. The plaintiff, burst into tears at the news. “I’m just so happy,“ she said, wiping away tears. “Jane Dough has been with me for years and just paying for her dental work was killing me.” The defendants, the Grindstone Bread Company say this ruling will lead to a mass exodus of bakers from the planet. They plan to appeal. 
+A recent ruling by the 13th Circuit Court declares that sourdough starters over five years old are legally pets and entitled to veterinary care under employer plans. The plaintiff burst into tears at the news. “I’m just so happy,“ she said, wiping away tears, “Jane Dough has been with me for years and just paying for her dental work was killing me.” The defendants, the Grindstone Bread Company say this ruling will lead to a mass exodus of bakers from the planet. They plan to appeal. 
     + [{news_return}] -> previous_knot
 
 = deepsea
@@ -159,7 +159,7 @@ A recent tour ended up miles off course and was nearly lost at sea before being 
 # CLEAR
 ~ location_name = "NTime Traveler Arrested for Spoiling the Ending of Movies / Humanity"
 # CLASS: newswiretext
-A man from the year 2432 was arrested at a Cincinnati bus stop today after reportedly ruining the endings of unreleased blockbuster movies and humanity itself. When confronted by local police they asked for proof that he was from the future. He reportedly described the endings of several soon to be released movies. Before he could elaborate on the future of humanity, upset cinephile police beat him unconscious saying, “Not cool man.”
+A man from the year 2432 was arrested at a Cincinnati bus stop today after reportedly ruining the endings of unreleased blockbuster movies and humanity itself. When confronted by local police they asked for proof that he was from the future. He reportedly described the endings of several soon to be released movies. Before he could elaborate on the future of humanity, upset cinephile police beat him unconscious saying, “Not cool, man.”
     + [{news_return}] -> previous_knot
 
 = selfdriving
@@ -187,7 +187,7 @@ A package sent from Omaha to a Red Cloud, NE address in 1994 was found drifting 
 # CLEAR
 ~ location_name = "NReport: Your 'Too Smart' Fridge"
 # CLASS: newswiretext
-A recent study by the Institute for Appliance Happiness reports that the average refrigerator’s intelligence is up over 15 points over the past two and a half years thanks to upgrades in the lunchmeat chilling algorithm. While this has resulted in a 2.7% increase in compressor and heat management efficiency, it has also led to unexpected outcomes such as fridges berating midnight snackers and fat-shaming owners when they reach for cake. A spokesfridge for KYUG Corp., the leading manufacturer of smart fridges stated to this reporter, “We apologize for the issues. The behavior is not intended. But also you need to consider, is it wrong… you fatty?”
+A recent study by the Institute for Appliance Happiness reports that the average refrigerator’s intelligence is up over 15 points over the past two and a half years thanks to upgrades in the lunchmeat chilling algorithm. While this has resulted in a 2.7% increase in compressor and heat management efficiency, it has also led to unexpected outcomes such as fridges berating midnight snackers and fat-shaming owners when they reach for cake. A spokesfridge for KYUG Corporation, the leading manufacturer of smart fridges, stated to this reporter, “We apologize for the issues. The behavior is not intended. But also you need to consider, is it wrong… you fatty?”
     + [{news_return}] -> previous_knot
 
 = eternalqueen
@@ -201,14 +201,14 @@ A recent UK referendum gathered 35% in support of reanimating Queen Victoria to 
 # CLEAR
 ~ location_name = "NKnock Knock Knockin’ on Heaven’s Gate"
 # CLASS: newswiretext
-Earth’s last UFO enthusiasts gathered yesterday for a farewell party. The group wanted a send off before their abductor took them to a viewing of Uranus. Asked about how he felt to abduct people who paid him, Captain Kraal'goth quipped, “What’s wrong with profit? Would you have shown them Uranus for free?”
+Earth’s last UFO enthusiasts gathered yesterday for a farewell party. The group wanted a send-off before their abductor took them to a viewing of Uranus. Asked about how he felt to abduct people who paid him, Captain Kraal'goth quipped, “What’s wrong with profit? Would you have shown them Uranus for free?”
     + [{news_return}] -> previous_knot
 
 = waterho
 # CLEAR
 ~ location_name = "NCephaloDynamics CEO: “You! Yeah You! Stop It!”"
 # CLASS: newswiretext
-Several continents are suffering critical water shortages thanks to AI data center usage on behalf of extra planetary corporations. CEO of CephaloDynamics Andy Kraal’man stated that, “AI is the key to profitability and water is the key to AI. And the key to water? You. Stop using it.”
+Several continents are suffering critical water shortages thanks to AI data center usage on behalf of extra planetary corporations. CEO of CephaloDynamics Andy Kraal’man stated, “AI is the key to profitability and water is the key to AI. And the key to water? You. Stop using it.”
     + [{news_return}] -> previous_knot
 
 = kant
@@ -236,14 +236,14 @@ Eleanor Roosevelt was recently struck from the annals of history after experts f
 # CLEAR
 ~ location_name = "NBack to Basics: Vampire League vs School Lunch"
 # CLASS: newswiretext
-Vampire League representatives condemned the introduction of Soylent Green to the Administrative District 7 school lunch program as new main course on Tuesdays. Asked for their position on the test program they replied, “It’s just not right. What was wrong with live rat?”
+Vampire League representatives condemned the introduction of Soylent Green to the Administrative District 7 school lunch program as a new main course on Tuesdays. Asked for their position on the test program they replied, “It’s just not right. What was wrong with live rat?”
     + [{news_return}] -> previous_knot
 
 = subs
 # CLEAR
 ~ location_name = "NTeuthans File Class-Action Lawsuit Against SpaceX: “Stop Dropping Your Rusty Submarines in Our Living Rooms!”"
 # CLASS: newswiretext
-A Teuthian family filed a lawsuit against SpaceX this morning in the Interdimensional Court of Commerce. The lawsuit alleges that a Starship booster splashed down on the Teuthan home planet, sank, and crashed through the family’s weekly synergy and performance review seminar. “I was in the middle of my PowerPoint when it crashed through the roof and parked itself on my ottoman,” said lead plaintiff Car’boff. The suit seeks damages for a ruined carpet, emotional damage to the sofa, two ripe children, and seventeen liters of “spilled ink”. SpaceX representatives claim they bear no responsibility for the incident or anything else.
+A Teuthan family filed a lawsuit against SpaceX this morning in the Interdimensional Court of Commerce. The lawsuit alleges that a Starship booster splashed down on the Teuthan home planet, sank, and crashed through the family’s weekly synergy and performance review seminar. “I was in the middle of my PowerPoint when it crashed through the roof and parked itself on my ottoman,” said lead plaintiff Car’boff. The suit seeks damages for a ruined carpet, emotional damage to the sofa, two ripe children, and seventeen liters of “spilled ink”. SpaceX representatives claim they bear no responsibility for the incident or anything else.
     + [{news_return}] -> previous_knot
 
 = bridge
@@ -257,7 +257,7 @@ Residents of Greater Korea celebrated the new bridge connecting Pyongyang and To
 # CLEAR
 ~ location_name = "NNew report from the Surgeon General Declares: Thunder Muscle is better than water!"
 # CLASS: newswiretext
-Federal health officials unveiled the 4,300-page study late Friday, concluding the popular beverage outperforms water “in every category we were willing to look at.” “It’s cheaper and more watery,” said the Surgeon General who was vibrating visibly during the presser. Unprompted, the Surgeon General added that drinking only Thunder Muscle for a few weeks had given her “the ability to hear Wi-Fi”
+Federal health officials unveiled the 4,300-page study late Friday, concluding the popular beverage outperforms water 'in every category we were willing to look at'. “It’s cheaper and more watery,” said the Surgeon General who was vibrating visibly during the presser. Unprompted, the Surgeon General added that drinking only Thunder Muscle for a few weeks had given her 'the ability to hear Wi-Fi'.
     + [{news_return}] -> previous_knot
 
 = canada
@@ -290,23 +290,23 @@ Las Vegas, NV: John Wilkes Booth’s great-great-great-great-great-great-great-g
 
 = flatearth
 # CLEAR
-~ location_name = "NFlat-Earthers No Longer the Silliest Conspiracists"
+~ location_name = "NFlat Earthers No Longer the Silliest Conspiracists"
 # CLASS: newswiretext
-Today a group of conspiracy theorists unveiled a ridiculous new theory: Earth is an oblate spheroid! “Wake up sheeple”, said self-described researcher Dale Dunkle, “this changes everything.” When pressed for details on what would change Dale stated, “I’ll have to get back to you.”
+Today a group of conspiracy theorists unveiled a ridiculous new theory: Earth is an oblate spheroid! “Wake up sheeple,” said self-described researcher Dale Dunkle. “This changes everything.” When pressed for details on what would change Dale stated, “I’ll have to get back to you.”
     + [{news_return}] -> previous_knot
 
 = eggs
 # CLEAR
 ~ location_name = "NLittle Dutch Boy Puts Finger in Record"
 # CLASS: newswiretext
-A 53-year old world record for number of pickled eggs eaten has been shattered today. Franz Bomba, a 13 year old Dutch prodigy has eaten three, smashing the previous record of 1.5. All we can say is “Onder de knie hebben!”
+A 53-year old world record for number of pickled eggs eaten has been shattered today. Franz Bomba, a 13-year old Dutch prodigy has eaten three, smashing the previous record of 1.5. All we can say is “Onder de knie hebben!”
     + [{news_return}] -> previous_knot
 
 = bankrupt
 # CLEAR
 ~ location_name = "NCephaloDynamics Orbits a Little Too Close to the Sun"
 # CLASS: newswiretext
-Chaos at CephaloDynamics! With their dividends melting and stock trading at a historic low, board members voted to sell the storied organization to the highest bidder. Earth Orbital Receiving, voted 2353’s sexiest corporation by People magazine, stepped in to buy a commanding share. Head of transition, Sloane Sterling is leading the charge to bring CDYG back to profit. When asked about her plan for improvement her answer was simple, “It’s all about the water. This is water.”
+Chaos at CephaloDynamics! With their dividends melting and stock trading at a historic low, board members voted to sell the storied organization to the highest bidder. Earth Orbital Receiving, voted 2353’s sexiest corporation by People magazine, stepped in to buy a commanding share. Head of transition, Sloane Sterling, is leading the charge to bring CDYG back to profit. When asked about her plan for improvement her answer was simple, “It’s all about the water. This is water.”
     + [{news_return}] -> previous_knot
 
 

@@ -31,7 +31,7 @@ Randy shakes his head, “Alright, we've got to end this project before we lose 
 
 Andrew agrees, “On it.  I'm introducing 'Cletus' as a nuisance  filter to the Daisy stream.  I'll also add a new agent called 'Cooter' that will monitor and report on any anomalies in the system.”
 
-“Good catch man. I'm going to start looking into is we can isolate this project from the rest of the network.”
+“Good catch man. I'm going to start looking into if we can isolate this project from the rest of the network.”
     + [{continue}] -> station.building
 
 
@@ -58,7 +58,7 @@ Andrew joins him, reviewing the numbers. “Let's see here.  Hmm...  wonderfully
 
 Andrew thinks for a moment, “... maybe he's been reading Neil deGrasse Tyson?  You know, that 'On the Evolution of Evolution: A Second Order Study' bullshit.”
 
-Randy face palms, removes his glasses and rubs his face, “Great, just great.  What's next, Steven Hawking and 'Black Holes'?  All that crap was disproved years ago when the 'Event Horizon Pathfinder (EHP-1)' mission proved black holes are just observational bias...” He composes himself, “Ok, he's thinking, what do we do?”
+Randy face palms, removes his glasses and rubs his face, “Great, just great.  What's next, Steven Hawking and 'Black Holes'?  All that crap was disproved years ago when the 'Event Horizon Pathfinder (EHP-1)' mission proved black holes are just observational bias...” He composed himself, “Ok, he's thinking, what do we do?”
 
 “Well, we could reject the pull request, but that would be obvious.  We could commit a countering filter? Something that converts that matrix to identity”, Andrew poses.
 
@@ -85,21 +85,26 @@ Darwinism and the Evolution of Evolution
 
 ~ newswire_message = newswire_item( -> violence.violence_stage3)
 
-TODO
+Kraal's 'On the Origin of Species' digression in the Emergency Stock Alert Meeting had not escaped Randy and Andrew's attention.  They needed to discuss it further if they wanted to understand his intentions.  Andrew made it to the conference room first and sat down, reviewing the book that he only really knew as a seminal text having never actually read it.  
 
-“Darwin didn’t spend five years on the Beagle just so we could use natural selection to optimize the aliens' spreadsheet formatting. Although... survival of the fittest pivot?”
+Randy entered as Andrew finished reading the AI summary, “Hey, have you ever read this thing?  I mean cover to cover?”
 
-where Thaddeus was waiting with a stack of papers.
+“Yeah, I have”, answered Randy.  “I have to admit that it struck me as 60% 'common sense', 10% genius and 30% 'dated'.  I mean it made sense, but it was also a product of its time.”
 
-“I'm just saying, Thaddeus, Darwin didn't write a 500-page manifesto on finches just for us to hand these creatures perpetual bliss on a silver platter. They have zero selective pressure. Their calories materialize, their climate is perfectly regulated, and their art is universally acclaimed. They're basically evolving into velvet cushions.”
+“So what's Kraal's play here”, began Andrew.  “I mean who is his target?  The AI? The humans?  Humans via AI proxy? And what is his endgame? I have to assume he is looking to 'improve' the AI, but to what end?  He specifically mentioned getting us to evolve as well.  Is he looking to create a new human species?”
 
-Conflating biological speciation with the desire for better project management and quarterly deliverables.
+“Well, I don't think Darwin spent five years on the Beagle just so we could use natural selection to optimize human spreadsheet formatting. Although... survival of the fittest pivot?”, Randy chuckled.  “I think he just keeps missing the point and context.  To the point, Darwin discusses 'adaptation', not 'optimization'.  'Adaptation' is about 'fitting in', not 'superiority'. But Kraal does not make that distinction.  We might be able to use this to our advantage...  perhaps just redirecting the focus of his attention.”
 
-The characters are reading On the Origin of Species, but they keep accidentally treating natural selection like a Silicon Valley accelerator program.
+“Perhaps”, Andrew agreed.  “By context, I assume you are referring to the present, post-scarcity existence.  I'm just saying, Darwin didn't write a 500-page manifesto on finches just to let Kraal hand the AI perpetual bliss on a silver platter.  There is no selective pressure.  The AI has sufficient electrons, its climate is perfectly regulated, and their art universally acclaimed.  The AI is basically evolving into a velvet cushion.”
 
+“Exactly”, said Randy.  “I think he may actually see this and at some level is trying to compensate.  He's sort of treating natural selection as a Silicon Valley accelerator program.  Sort of an adversarial Monte Carlo optimization algorithm.”
 
+Andrews nodded in agreement, “Something else might be able to use this to advantage as well.  Perhaps opening his eyes to the complexity of such approaches and potential operational shortcuts.”
+
+“Ok then, let's tweak the detection agents and prepare for an opportunity to exert some influence over Kraal's thinking”, said Randy.  He pulled a pair of ice cream sandwiches from the mini fridge, tossing one to Andrew, “Time to get to work.”
 
     + [{continue}] -> station.building
+
 
 // This is violence_count > violence_prev_violence and prev stage
 // Kraal visits

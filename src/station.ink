@@ -184,9 +184,9 @@ Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number
         -> building
     + [Simulation seed: 07cd5541{weight: (The Weight of Gravity)}] -> weight -> 
         -> building
-
-    + {storyline.stock_drop_level2+debug} [Simulation seed: abdef192{zero: (Zero, my Hero)}] -> zero ->
+    + [Simulation seed: abdef192{zero: (Zero, my Hero)}] -> zero ->
         -> building
+
     + {storyline.stock_drop_level2+debug} [Simulation seed: 822b39fb{bad: (Bad to the Bone)}] -> bad ->
         -> building
     + {storyline.stock_drop_level2+debug} [Simulation seed: 99587d72{cruising: (Cruising Altitude)}] -> cruising -> 

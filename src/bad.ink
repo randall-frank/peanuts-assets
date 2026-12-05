@@ -23,7 +23,7 @@ She caught a glimpse of the corrections facility van coming up the drive, as it 
 
 Oh Arthur, she could see him there, standing there in his parade uniform.  So fit.  So handsome.  The war machine had 'borrowed' him from her, pressing him into service for the European campaign. He'd been gone for what?  Three, maybe four very lonely years for Mrs Gundershot.  Her Arthur was lucky.  After chasing the Germans back to Berlin, he was one of the tragically few to return.  But he was back and they could start the family existing previously only in their letters...
 
-A blast from the horn brought her rapidly back to the present. The day's 'pupils' (as she put it) have arrived. She donned her Chore Coat and stuffed leather gauntlets into the pockets.  Finally, she stepped into a worn set of Wellies and headed out the door. 
+A blast from the horn brought her rapidly back to the present. The day's 'pupils' (as she put it) had arrived. She donned her Chore Coat and stuffed leather gauntlets into the pockets.  Finally, she stepped into a worn set of Wellies and headed out the door. 
     <- common_options("Hmm, copping a music video?", -> ret_target, ->drake)
     -> DONE   // suppress compiler warning...
 
@@ -36,7 +36,7 @@ As always, constable Brable was escorting the young men out of the van, lining t
 
 “Sully was out sick this morning Mrs G”, noted officer Brable.  “Mr James Drake will be filling in for him today.”  
 
-James Drake steps out of the van last.  Six foot even, longer than legal black hair, chin chiseled from Italian marble.  He takes three, measured steps to his spot in the line of men.  He's one of those people whose very presence announces himself even before he arrives.  One can almost hear George Thorogood background music as he enters.
+James Drake steps out of the van last.  Six foot even, longer than legal black hair, chin chiseled from Italian marble.  He takes three measured steps to his spot in the line of men.  He's one of those people whose very presence announces itself even before he arrives.  One can almost hear George Thorogood background music as he enters.
 
 Turning to Drake, Brable threatens (as much as he can threaten), “and you had better be on your best behavior!  If I catch one whiff of any disrespect from you, you know what you will have coming when you get back.  If you get back.”  Gaz and Ste share a private eye roll.  Turning back to Mrs Gundershot, “You know I can always stay ma'am. Just say the word and I'll make sure you get an honest day's work out of all these degenerates.”
 
@@ -46,7 +46,7 @@ Turning to Drake, Brable threatens (as much as he can threaten), “and you had 
 
 Drake mumbles something incoherent and immediately gets reprimanding glances from the other three.
 
-“Ok, your call Mrs G.”, quipped Karl Brable.  “I'll be back around four to collect them as always.   If you have any problems, just call the station and we'll be here in a few minutes.”   He gives the group one more condescending gaze and heads back to the van.  He stops as he passes Mrs Gundershot, making eye contact and whispering, “Watch Drake closely.  He seems like a runner to me.”  He discretely slides a piece of paper into her pocket before heading back to the van with a wink and thin smile.  
+“Ok, your call Mrs G”, quips Karl Brable.  “I'll be back around four to collect them as always.   If you have any problems, just call the station and we'll be here in a few minutes.”   He gives the group one more condescending gaze and heads back to the van.  He stops as he passes Mrs Gundershot, making eye contact and whispering, “Watch Drake closely.  He seems like a runner to me.”  He discreetly slides a piece of paper into her pocket before heading back to the van with a wink and thin smile.  
 
 As the van pulls away, Mrs Gundershot addresses her pupils,  “All right, we've got some work to do in the garden today.  I have gloves and boots for all of you in the shed.”  Pausing to talk directly to Drake, “James, you are new here.  I only ask that you put in an honest day's work.  And please call me 'Mrs G', it saves time.”  Turning back, “Gaz, Fran, Ste, you know the drill, get James here suited up and I'll meet you at the shed.”
 
@@ -59,19 +59,19 @@ As the van pulls away, Mrs Gundershot addresses her pupils,  “All right, we've
 ~ location_name = "VGarden Shed"
 # CLEAR
 
-The little shed at the edge of the garden was perhaps a bit larger than others in the neighborhood.  The five walked to the door, led by Mrs Gundershot.  The door and indeed the entire shed were of exceedingly sturdy construction for a simple garden shed.  The door opened with a creak and Mrs Gundershot stepped in, motioning the rest of them follow her.  The interior was surprisingly large.
+The little shed at the edge of the garden was perhaps a bit larger than others in the neighborhood.  The five walked to the door, led by Mrs Gundershot.  The door and indeed the entire shed were of exceedingly sturdy construction for a simple garden shed.  The door opened with a creak and Mrs Gundershot stepped in, motioning for the rest to follow her.  The interior was surprisingly large.
 
-The floor was covered with a heavy tarp and the walls lined with shelves of tools and work garments.  The air was filled with the musky scent of soil and aging cut grass.  The five of them stepped into the shed. Mrs Gundershot motioned to Fran, who pulled the light chain and closed the door behind them.  The door locked with a soft click as as the glowing filaments of the bare bulb flickered into existence.  She then flipped up the tarp, exposing a locked door in the floor. 
+The floor was covered with a heavy tarp and the walls lined with shelves of tools and work garments.  The air was filled with the musky scent of soil and aging cut grass.  The five of them stepped into the shed. Mrs Gundershot motioned to Fran, who pulled the light chain and closed the door behind them.  The door locked with a soft click as the glowing filaments of the bare bulb flickered into existence.  She then flipped up the tarp, exposing a locked door in the floor. 
 
-Mrs Gundershot reached for the chain around her neck, pulling it over her head.  The lock key dangled from the end of the chain as she handed it to Gaz.  He took the chain and unlocked the door.  He handed the chain back as he swung the door open, revealing stairs leading into a unexpected underground room.
+Mrs Gundershot reached for the chain around her neck, pulling it over her head.  The lock key dangled from the end of the chain as she handed it to Gaz.  He took the chain and unlocked the door.  He handed the chain back as he swung the door open, revealing stairs leading into an unexpected underground room.
 
 “Whoa!”, breathed James.  “What's going on here?”
 
-“This is the 'herbary' James. ”, answered Mrs Gundershot, leading them all down into the cellar.
+“This is the 'herbary' James”, answered Mrs Gundershot, leading them all down into the cellar.
 
 The room is filled with a half dozen planter boxes, each growing a dozen or so mature cannabis plants.  Hanging above each box, a red-blue growing lamp leaving the room bathed in glowing violet. The scent of damp earth and skunky cannabis permeates the moist, thick air.   James just stared, open mouthed.
 
-“Yes, James, the finest in Shere, maybe in Surrey.”, Mrs Gundershot continued.  “We're getting close to a harvest and we need to start collecting the leaves to dry.  That's today's main task, start the harvest.”
+“Yes, James, the finest in Shere, maybe in Surrey”, Mrs Gundershot continued.  “We're getting close to a harvest and we need to start collecting the leaves to dry.  That's today's main task, start the harvest.”
 
 Gaz, Fran and Ste all knew the drill, “Got it Mrs G.”  They produced their shears and started taking cuttings.  They were all experienced at this, and worked efficiently.   
 
@@ -97,7 +97,7 @@ James continued, “You guys can't see it?  This setup might produce a few bags 
 
 “Mrs G is happy with the scale of this operation.  No need to expand”, blandly noted Fran.
 
-“Still, that old biddy must be getting rich.  How much of a cut do we getting?  I'm not a charity case”, James asked.
+“Still, that old biddy must be getting rich.  How much of a cut are we getting?  I'm not a charity case”, James asked.
 
 “Mrs G does not sell any of the product”, said Gaz.  
 
@@ -107,11 +107,11 @@ James continued, “You guys can't see it?  This setup might produce a few bags 
 
 Fran and Gaz looked horrified.  Gaz stopped cutting and stepped up to James, Fran at his side, “James, you will not speak about Mrs G like that.  That woman is a saint.  If you only knew...” 
 
-Fran cut him off, “James, this operation will not be expanding and, like Gaz, I will not tolerate you speaking ill of Mrs Gundershot!  Motivation and history is at play that you do not comprehend.  Just shut up and get back to work.”
+Fran cut him off, “James, this operation will not be expanding and, like Gaz, I will not tolerate you speaking ill of Mrs Gundershot!  Motivation and history are at play that you do not comprehend.  Just shut up and get back to work.”
 
-“Ok, ok, I get it”, James backpedaled. “But I do think there is a golden goose here.  Even if we just smuggled a bit past the Brable idiot, it would take the edge of long nights in the nick.”
+“Ok, ok, I get it”, James backpedaled. “But I do think there is a golden goose here.  Even if we just smuggled a bit past the Brable idiot, it would take the edge off long nights in the nick.”
 
-“Not going to happen James.  Just forget about it”, snapped Gaz, his thoughts drifting to his mother's chemotherapy treatments, before locking eyes with Fran. Mrs G had always there for his mum.
+“Not going to happen James.  Just forget about it”, snapped Gaz, his thoughts drifting to his mother's chemotherapy treatments, before locking eyes with Fran. Mrs G had always been there for his mum.
 
 Fran read his gaze, recognizing the threat Mr Drake represented.  The glance reminded Fran of his uncle Robert's multiple sclerosis diagnosis. He had shared with Mrs G, she was sympathetic and had become good friends with Robert, visiting him often. 
 
@@ -126,9 +126,9 @@ Fran read his gaze, recognizing the threat Mr Drake represented.  The glance rem
 
 # IMAGE: locations/garden.jpg
 
-The garden has has been worked daily for decades.  Mostly vegetables with some table flowers along the house, it is immaculate.  Healthy carrots, onions and tomatoes fill most of the rows.  Mrs Gundershot certainly has a green thumb.  Ste and Mrs Gundershot begin to stake up the row of tomatoes.  She and Ste discuss the latest prison goings on and the latest town gossip as they work.  She is a no-nonsense woman, but has a soft spot for Ste and he would do anything she asked.
+The garden has been worked daily for decades.  Mostly vegetables with some table flowers along the house, it is immaculate.  Healthy carrots, onions and tomatoes fill most of the rows.  Mrs Gundershot certainly has a green thumb.  Ste and Mrs Gundershot begin to stake up the row of tomatoes.  She and Ste discuss the latest prison goings on and the latest town gossip as they work.  She is a no-nonsense woman, but has a soft spot for Ste and he would do anything she asked.
 
-As the finished the row, Mrs G stood up to stretch her back a bit, wiping her hands on her work apron.  A break in the clouds exposes a few rays of sunlight.  She smiles, letting the sunlight warm her face.  Her hand finds the piece of paper Karl had slipped her earlier.  She unfolds the page and begins to read.
+As they finished the row, Mrs G stood up to stretch her back a bit, wiping her hands on her work apron.  A break in the clouds exposes a few rays of sunlight.  She smiles, letting the sunlight warm her face.  Her hand finds the piece of paper Karl had slipped her earlier.  She unfolds the page and begins to read.
 
 James Drake's rap sheet.  She scans it in silence. The life of a troubled young man, outlined in simple black ink on off-white vegetable fiber mat.  Running with the bad crowd from a young age.  Petty theft and bar fights lead to a series of bad choices.  A life spiraling out of control.  She sighs, shaking her head.  In and out of institutions from his late teens, he developed a serious drinking addiction and graduated to more serious crimes.  She shakes her head again, wondering how he could have ended up here.
     <- common_options("", -> ret_target, ->garden_2)
@@ -148,11 +148,11 @@ Gravity dragged a tear along a grimy path on Mrs G's well worn face.  She imagin
 
 “Mrs G!?” A concerned Ste stops working, “Are you alright?”
 
-Mrs Gundershot looks up, her trance broken.  She sniffed and wiped her face, leaving her eyes, red and puffy.  “I'm fine Ste, just a bit shaken up.”
+Mrs Gundershot looks up, her trance broken.  She sniffed and wiped her face, leaving her eyes red and puffy.  “I'm fine Ste, just a bit shaken up.”
 
 “You should take a break ma'am.  I can finish this work.  Do you need me to call someone for you?”
 
-For a second, she considered several courses of action.  After a long pause, she straightens, “Yes Ste.  I think I will take a tea break. ”  Another second, she reluctantly added, “Ste, I need to ask for your help...”
+For a second, she considered several courses of action.  After a long pause, she straightens, “Yes Ste, I think I will take a tea break.”  Another second, she reluctantly added, “Ste, I need to ask for your help...”
 
 “Yes, ma'am of course.  What do you need?”
 
@@ -178,7 +178,7 @@ Mrs Gundershot's feet had swollen uncomfortably and it was time for tea.  She pu
 
 Margaret and Arthur Gundershot welcomed their first and only child, Anne.  It was like living in a fairy tale.  They doted over little Anne and watched her grow into a beautiful, successful young woman.   
 
-It is shocking how quickly things change.  The day is forever etched into Margret's being.  A quiet, sunny day.  Margaret had some new plants she wanted to get in the garden and was spending the morning working the rich soil she had worked tirelessly to realize.  Arthur and Anne had planned to spend the morning at the lake.  Margaret planned a picnic lunch at the park after they came back... But they never came back.  
+It is shocking how quickly things change.  The day is forever etched into Margaret's being.  A quiet, sunny day.  Margaret had some new plants she wanted to get in the garden and was spending the morning working the rich soil she had worked tirelessly to realize.  Arthur and Anne had planned to spend the morning at the lake.  Margaret planned a picnic lunch at the park after they came back... But they never came back.  
 
 She still remembers the Wolseley 6/80 rolling slowly into the driveway.  Two officers and Vicar Thomas nervously emerged from the car.  They started with apologies... they always do when shepherding bad news.  The rest, a blur. 
 
@@ -194,7 +194,7 @@ The kettle screamed, snapping Mrs Gundershot from her trance.  She poured hersel
 # CLEAR
 # SBIMAGE: locations/garden_clip.jpg
 
-Mrs Gundershot rushed from the house and headed toward the back of the shed at the sound of commotion before being Gaz stepped out from behind the shed and stepped toward her.  He put a hand out, stopping her, “James took an unfortunate spill Mrs G. Tripped over some rock we were moving and accidentally face-planted onto an up-turned rake.  We'll break the news of his escape to Brable, I'm sure he'll be heartbroken.”  
+Mrs Gundershot rushed from the house and headed toward the back of the shed at the sound of commotion, before Gaz stepped out from behind the shed and stepped toward her.  He put a hand out, stopping her, “James took an unfortunate spill Mrs G. Tripped over some rock we were moving and accidentally face-planted onto an up-turned rake.  We'll break the news of his escape to Brable, I'm sure he'll be heartbroken.”  
 
 She put a hand on his shoulder, “Thank you Gary.  You know what to do.  I think the soil around the Begonias in the southwest corner could use a little attention.”
 
@@ -216,11 +216,11 @@ It took constable Brable and deputy Evans almost forty-five minutes to arrive.  
 
 Questions followed rapid fire, “You knew he was planning this?”, “Did you help him?”, “Why didn't you stop him?”, etc.  While Evans asked the questions, Brable 'searched' the garden and shed, returning having found nothing.
 
-“Looks like he just jumped the back fence, grabbed new garb from local clotheslines and ran off”, Brable mused.  “Nothing here to suggest he had any help.”  Glancing at his watch, “He's probably halfway to London by now.”  Turning to Mrs Gundershot, “I believe you are safe Margret.  I can't see him coming back here for you.  This isn't the first time he's tried to escape you know.  Almost got away with it back a year or so ago, on another work-release gig.  We caught him them, we'll get him now.”  
+“Looks like he just jumped the back fence, grabbed new garb from local clotheslines and ran off”, Brable mused.  “Nothing here to suggest he had any help.”  Glancing at his watch, “He's probably halfway to London by now.”  Turning to Mrs Gundershot, “I believe you are safe Margaret.  I can't see him coming back here for you.  This isn't the first time he's tried to escape you know.  Almost got away with it back a year or so ago, on another work-release gig.  We caught him then, we'll get him now.”  
 
 “I hope so Karl”, sighed Mrs Gundershot.  “I just hope he doesn't hurt anyone else.”
 
-Karl nodded and turned back to Evans, “Gather up the boys and we'll head back.  I'll call the station and let them know we're on our way.”  “A lot of paperwork, a lot of paperwork...”, he mumbled as the others left, leaving he and Margret alone.
+Karl nodded and turned back to Evans, “Gather up the boys and we'll head back.  I'll call the station and let them know we're on our way.”  “A lot of paperwork, a lot of paperwork...”, he mumbled as the others left, leaving him and Margaret alone.
 
 Margaret looked accusingly at Karl, “You passed me his sheet on purpose.”
 

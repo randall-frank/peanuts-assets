@@ -58,11 +58,11 @@ Andrew joins him, reviewing the numbers. “Let's see here.  Hmm...  wonderfully
 
 Andrew thinks for a moment, “... maybe he's been reading Neil deGrasse Tyson?  You know, that 'On the Evolution of Evolution: A Second Order Study' bullshit.”
 
-Randy face palms, removes his glasses and rubs his face, “Great, just great.  What's next, Steven Hawking and 'Black Holes'?  All that crap was disproved years ago when the 'Event Horizon Pathfinder (EHP-1)' mission proved black holes are just observational bias...” He composed himself, “Ok, he's thinking, what do we do?”
+Randy face palmed, removed his glasses and rubbed his face, “Great, just great.  What's next, Steven Hawking's 'Black Holes'?  Most of 'speak-n-spell's singularity conjectures were disproved years ago when the 'Event Horizon Pathfinder (EHP-1)' mission proved they were just observational bias...” He paused, put his glasses on and composed himself, “Ok, ok, Kraal's a 'thinking squid', what do we do?”
 
 “Well, we could reject the pull request, but that would be obvious.  We could commit a countering filter? Something that converts that matrix to identity”, Andrew poses.
 
-Randy nods in agreement with that last notion, “I'm a fan of the identity solution.  I'll cook up an algorithm to generate the inverse and commit it as an obfuscated algorithm instead of raw weights.  Should be more difficult to detect.  Keep the agent running, that was a good catch!”
+Randy nods in agreement with that last notion, “I'm a fan of the identity solution.  Would make a good '80s band name by the way.  I'll cook up an algorithm to generate a pseudo-inverse and commit it as an obfuscated algorithm instead of raw weights.  Should be more difficult to detect.  Keep the agent running, that was a good catch!”
 
 They fist-bump, spending the next half hour preparing the PR and pulling it into the code.
 
@@ -138,8 +138,7 @@ Kraal was taken a little aback, but recovered quickly, “What do you mean by 'i
 Andrew took over, “We started reviewing more recent papers on the topic and we realized that the current approach is not as effective as it could be.  We think we can introduce some improvements that will make the process more efficient.  We see two different targets: your human workforce and the AI simulations.”
 
     + [Middle management handles the human workforce] -> violence.management
-    + [Why not let experts introduce violence into simulations] -> violence.outsourcing
-
+    + {ABAL_running > 0} [Why not let experts introduce violence into simulations] -> violence.outsourcing
 
 
 = outsourcing
@@ -164,7 +163,8 @@ Andrew ran roughshod over Kraal's comprehension.  He can do little other than to
 
 Kraal gestures for Andrew to continue, feigning deep thought.
 
-“Randy and I have identified an organization that can help us with this project.  Have you heard of Abyssal Intelligence?  Dr. Zephyr is a long recognized expert in such systems and they have a demonstrated history of helping teams realize such systems.” Andrew pushes a collection of nonsense papers that Randy's scientific paper generation agent wrote in Dr. Zephyr's name last night.
+# HTML: <a href="./abyssal.html" class="simple-a" target="_blank" rel="noopener noreferrer">Abyssal Intelligence</a>
+“Randy and I have identified an organization that can help us with this project.  Have you heard of HTML?  Dr. Zephyr is a long recognized expert in such systems and they have a demonstrated history of helping teams realize such systems.” Andrew pushes a collection of nonsense papers that Randy's scientific paper generation agent wrote in Dr. Zephyr's name last night.
 
 Kraal's eyes glaze over as he reads the titles, “Yes, yes I would have used a similar approach.  What will it take to get moving on this?”
 
@@ -217,9 +217,9 @@ Randy just rolled his eyes.
 
 “Let's start by tinkering with their communication UIs,” said Kraal, “I assume you two can handle that?”
 
-{violence.outsourcing:
+// if we have not seen outsourcing or ABAL is not running, then present the 'return' option.
+{violence.outsourcing or (ABAL_running == 0):
 Randy and Andrew nodded in agreement, artfully neutering and deflecting the focus of Kraal's attentions.
-
     + [{continue}] -> station.building
 - else:
     + [We can improve the simulations as well] -> violence.outsourcing

@@ -11,7 +11,7 @@ The Weight of Gravity (aka Monkeys and Shakespeare)
 
 James watched as the code tests finished...  Success!  James sighed deeply and finally relaxed.  The new simulation launch code was working at least.  The day had been a slog, first trying to reproduce the issue and fixing it soaked up the entire rest of the day.  Yeah, there was the lunch hour at the cafeteria and a half-hour mandatory training course where he learned to lift with his legs.  To tell the truth, James had never lifted a heavy box in the last 10 years at UFCL and he could not even remember what he had for lunch, much less the conversation.  At least he had a commit to show for the day.
 
-James submitted the code pull request and went to get some coffee before heading back to his desk.  Dr Simon Drake had been pushing him to get this code out so that they could start running simulations on the new hardware and he happened to be getting a coffee as well. The two had worked together on this project and James had been working under Dr Drake's direction for several months now.  Simon was a grizzled old physicist, and James had always admired his work ethic and dedication to science.  Simon seems a bit down today however.
+James submitted the code pull request and went to get some coffee before heading back to his desk.  Dr Simon Drake had been pushing him to get this code out so that they could start running simulations on the new hardware and he happened to be getting a coffee as well. The two had worked together on this project and James had been working under Dr Drake's direction for several months now.  Simon was a grizzled old physicist, and James had always admired his work ethic and dedication to science.  Simon seemed a bit down today, however.
 
 “Simon, what's up?” James asked as he joined Simon at the coffee machine.
 
@@ -21,11 +21,11 @@ James nodded thoughtfully. “It's frustrating when you feel like you're missing
 
 “I mean we have quantum encrypted communication, but we're still routing them in the electromagnetic spectrum, broadcasting through satellites.  Quantum breakthroughs have otherwise had almost no impact outside of niche mass power generation or mutually assured destruction scenarios”, Simon lamented. “We know that there are some strange things happening with the neutrinos.  They seem to be interacting with matter in ways that don't quite fit our models.  And then there's dark matter and dark energy.  We still can't even provide concrete proof that they even exist.”
 
-James ponders this a bit, “Ok, I'll bite.  What kind of effects might we be missing?”
+James pondered this a bit, “Ok, I'll bite.  What kind of effects might we be missing?”
 
 Simon had never been asked that question directly, “Great question.  Hmm, let's start with something simple.  We have fancy equations we can't prove about the relationship between gravity and electromagnetism.  We know that they're related, but none of the proposed models can be easily exploited without building the 'world's largest' machine of some type or another.  Big enough to bankrupt all but the top two or three economies!”
 
-James has seen Simon run off the rails before, but he's also seen him come back with something useful.  “So what do you think?  Is there any way we could exploit these relationships?”
+James had seen Simon run off the rails before, but he's also seen him come back with something useful.  “So what do you think?  Is there any way we could exploit these relationships?”
     <- common_options("-", -> ret_target, -> conference_room)
     -> DONE   // suppress compiler warning...
 
@@ -42,7 +42,7 @@ James has seen Simon run off the rails before, but he's also seen him come back 
 ~ location_name = "VLevel 5: East End Conference Room"
 # CLEAR
 
-Simon and James are getting some looks.  As the conversation begins to intrude on the practical, they duck into a nearby conference room.  For the next hour or so, They discuss the lack of usable equations for gravity at a distance, particularly in the context of electromagnetic interactions. 
+Simon and James are getting some looks.  As the conversation begins to intrude on the practical, they duck into a nearby conference room.  For the next hour or so, they discuss the lack of usable equations for gravity at a distance, particularly in the context of electromagnetic interactions. 
 
 “We have collections of valid equations,” Simon says, “but there are two obstacles we must overcome.”
 James nods, taking notes.
@@ -54,9 +54,9 @@ James looks up from his notes, “And we run experiments to see if the model sim
 
 “Hmm”, James says thoughtfully, “So you are looking for a simplified, exploitable model that integrates gravity and electromagnetic forces?”
 
-“Sure, that would be revolutionary, if it did exist.”, Simon smiles.  “But these last couple of days of review have left me wondering if it might be possible in my lifetime, or ever.”
+“Sure, that would be revolutionary, if it did exist”, Simon smiles.  “But these last couple of days of review have left me wondering if it might be possible in my lifetime, or ever.”
 
-They are interrupted by an announcement regarding the firing of the collider in the next fifteen minutes.  All active personal are to be at their stations.
+They are interrupted by an announcement regarding the firing of the collider in the next fifteen minutes.  All active personnel are to be at their stations.
 
 “Well, business calls.  Thanks for the patches James.  I'll get them reviewed tonight and hopefully be able to use the new hyper-scalar code launch system sometime tomorrow. Thanks for listening to the ravings of a frustrated old physicist!”  Simon stands up and heads towards the door.
 
@@ -73,14 +73,14 @@ They are interrupted by an announcement regarding the firing of the collider in 
 
 “Dr Drake, do you have a few minutes?  I think I have an idea for how we might simplify the equations,” James says, “but it will require some experimentation to see if it works.”
 
-Dr Drake nods, “One second James. ”   He finishes typing an email, clicks 'send' and turns back to James.  “Ok, come on in and have a seat”, he gestures at an empty chair at the table behind him.  “Please close the door behind you, thanks!”
+Dr Drake nods, “One second James.”   He finishes typing an email, clicks 'send' and turns back to James.  “Ok, come on in and have a seat”, he gestures at an empty chair at the table behind him.  “Please close the door behind you, thanks!”
 
 The door closes with a soft click and James takes a seat.  Simon's chair rotates to the table and the conversation begins.  James starts by outlining the general nature of the types of equations they desire.  Simon nods in general agreement. He then begins to discuss genetic algorithms and constrained re-randomization techniques.  James continues with evolutionary genetic algorithms leveraging principles such as mutation and crossover to generate new solutions from existing ones.
 
 Simon follows exactly where James is going, noting naïve randomization techniques lead to a lot of wasted computation time, considering the literally quadrillions of potential equations that would need to be considered.  James discusses how constrained, informed re-randomization can be used to limit the search space to only those solutions that are likely to be useful, based on some prior knowledge or constraints.
 
 While the basic technique proposed is basically brute force, it would leverage established relationships and simplifications that would make the search sparse enough to be practical.  
-The final filter would be the evaluation of proposed solutions against collected observations from astrophysics, electromagnetism, quantum mechanics, optics and nuclear testing to evaluate the predictive nature of the solution.  This would be followed by verification that the working domain of the proposed solution correspond to 'earthbound' conditions.   Nothing at 10,000,000 C or 500000 Pa or 0.99% of the speed of light, the equation must be 'useful' (and by useful 'exploitable' was implied).
+The final filter would be the evaluation of proposed solutions against collected observations from astrophysics, electromagnetism, quantum mechanics, optics and nuclear testing to evaluate the predictive nature of the solution.  This would be followed by verification that the working domain of the proposed solution corresponds to 'earthbound' conditions.  Nothing at 10,000,000 C or 500000 Pa or 0.99% of the speed of light, the equation must be 'useful' (and by useful 'exploitable' was implied).
     <- common_options("-", -> ret_target, -> compute)
     -> DONE   // suppress compiler warning...
 
@@ -92,13 +92,13 @@ The final filter would be the evaluation of proposed solutions against collected
 
 Dr Drake stands up from his desk and walks over to the window.  He looks out at the rain falling on the forest in the distance.  “I've been thinking about our conversation for some time now as well,” he says, “and I think you might be onto something.”  “I can outline the parameterization of the function along with a collection of constraints that can be used to inform the re-randomization.  We have tables of observations that can easily be adapted for this use and the 'useful' domain ranges are trivial.”  He turns back to James, “You will need to write the code, but I doubt anyone is going to be willing to let us run the algorithm at the necessary scale.  I mean we could run it on our laptops, but it would still take literal eons to complete.”
 
-“Leave that last one up to me”, said James.  “This task footprint is small, even a single CPU.  It's more like crypto mining than a large simulation.  It just has a lot of states that can be independently tested.”
+“Leave that last one up to me”, James responds.  “This task footprint is small, even a single CPU.  It's more like crypto mining than a large simulation.  It just has a lot of states that can be independently tested.”
 
-“Yes, it can be a series of small computational packets, but there are a lot of packets,” said Dr Drake.  
+“Yes, it can be a series of small computational packets, but there are a lot of packets,” says Dr Drake.  
 
 “And the packets can be sequenced from a packet ID and a fast invalidation check that applies pre-determined re-randomization skips. The 'sparsity filter'”, counters James.
 
-“Ok, so you are proposing something closer to Folding@home”, asks Simon?
+“Ok, so you are proposing something closer to Folding@home?” asks Simon.
 
 “For the problem partitioning, yes,” says James.  “But instead of using people's computers all over the world, I'm planning to include a packet processor in the job launching code for the simulation itself. There are countless unused CPU cycles available as a large scale simulation starts up on 1000s of nodes.”
 
@@ -143,7 +143,7 @@ Hmm, James had no idea what that meant.  He hit the print screen button, grabbed
 # CLEAR
 # SBIMAGE: locations/weight_office_clip.png
 
-James, thinks twice, stops just short of barging into Simon's office and quietly knocks on the door frame.
+James thinks twice, stops just short of barging into Simon's office and quietly knocks on the door frame.
 
 Dr Drake looks up from his desk, “James, come on in.  I'm just finishing the writeup of the latest optocoupling simulations.  We can probably get this published in Physical Review.  What's up?”
 
@@ -157,13 +157,13 @@ James hands the two equations to Simon.  Dr Drake takes the page and examines it
 
 “Yes Dr Drake.”
 
-Simon take a deep breath, turning to the equation, “This is... I don't know what to say.  I mean, we've been working on this for years and would have never have come up with this.  If this equation holds...”  Lost in thought he murmurs, nearly in-audibly, to himself, “ten thousand monkeys and a couple months...”  Interrupting himself, he looks back at James, “Have you shared this with anyone else?”
+Simon takes a deep breath, turning to the equation, “This is... I don't know what to say.  I mean, we've been working on this for years and would never come up with this.  If this equation holds...”  Lost in thought he murmurs to himself, “ten thousand monkeys and a couple months...”  Interrupting himself, he looks back at James, “Have you shared this with anyone else?”
 
 “No, just you Dr Drake.  Is the equation important?”
 
 Simon exhales through pursed lips, “Ok James, I need some time to verify some things, but I think we may have something here. Potentially something big if my rough math is right.  Here's what we are going to do.  I'm going to do a little more analysis and set up a physical test.  We should probably continue this conversation outside of UFCL.”
 
-“Outside of the lab?”, asked James.
+“Outside of the lab?” asks James.
 
 “Yes, James.  We need to be able to discuss this more openly, in a private setting.  Give me about a week and I'll get back to you with my findings.  In the meantime, do you have an LLC?”
 
@@ -191,13 +191,13 @@ I've come to some conclusions.  Please meet me at my house on Saturday around 10
 
 James pulls up at 9:55 and heads to the door.  A haggard, but excited Dr Drake beckons him in.  They head to the basement which serves as his office and home laboratory.  He hands James a wire-wrapped device.  It looks like a 'communications' device?  It is little more than an earbud wired to a breadboard, but there is an odd looking transducer that James does not recognize.  It looks to be hand milled, but he cannot identify the material.  Simon gestures for him to put it on, which he does slowly, taking care not to touch any bare wires or break press-fit connections.
 
-“Mr Ward, come here, I want to see you.” crackles in Jame's ear as Simon speaks into an identical device smiling ear to ear.  James looks up in surprise. 
+“Mr Ward, come here, I want to see you.” crackles in James' ear as Simon speaks into an identical device smiling ear to ear.  James looks up in surprise. 
 
-“It was that or 'one small step'... ”, laughs Simon.  
+“It was that or 'one small step'...”, laughs Simon.  
 
-“So this is...”, began James.
+“So this is...”, begins James.
 
-“A 'gravitational telephone'.”, Simon interrupts.  “It needs a better name, I liked 'Aetherdrop' or 'Barycentric Intercom', but I'm sure they'll call it the 'Gravitophone'. ”
+“A 'gravitational telephone',” Simon interrupts.  “It needs a better name, I liked 'Aetherdrop' or 'Barycentric Intercom', but I'm sure they'll call it the 'Gravitophone'.”
 
 “So the equation works?” James asks.
 
@@ -226,13 +226,13 @@ Simon nods in agreement, “You missed what might be the biggest danger.”
 
 “Oh?”
 
-“Economic collapse.” Simon paused for effect, “Think of it James.  Overnight, tens of thousands of business models are obsolete.  Trillions of dollars of assets become worthless overnight.  The world economy could crash and burn in a matter of months.  And that's assuming the governments don't start fighting over control of this technology.  On top of that, we don't even understand the physics behind this equation.”
+“Economic collapse.” Simon pauses for effect, “Think of it James.  Overnight, tens of thousands of business models are obsolete.  Trillions of dollars of assets become worthless overnight.  The world economy could crash and burn in a matter of months.  And that's assuming the governments don't start fighting over control of this technology.  On top of that, we don't even understand the physics behind this equation.”
 
 James sighs, “I guess I never thought about it like that before.  We're just a small team here and could easily be brushed aside...  But we do have the equation and it is not going away.”
 
 Simon smiles, “That's right.  I think we should approach this slowly.  Work up some prototypes with an eye toward getting more resources and going public.  We'll need some folks with deep pockets to build devices at scale and to protect our interests, but that is for another day.”
 
-They discussed options and potential for several hours before hunger interrupts.  
+They discuss options and potential for several hours before hunger interrupts.  
 
     <- common_options("-", -> ret_target, -> the_test3)
     -> DONE   // suppress compiler warning...
@@ -253,19 +253,19 @@ James was taken a little aback, “Uh, yeah.  Yes it is still running.”
 
 “I guess so.  The parameters have not changed.  It would be interesting to see if it comes up with variations of the same equations or something new.”, James replied.
 
-“We need to get it working on a new problem.  Are you familiar with 'Perturbative Quantum Chromodynamics' and 'Effective Field Theory'? ”, Simon begins.
+“We need to get it working on a new problem.  Are you familiar with 'Perturbative Quantum Chromodynamics' and 'Effective Field Theory'? ”, Simon began.
 
 Way over James' head, “Sorry, I have no idea what you are talking about.  I'm not a physicist.”
 
-“Basically, we're looking for a shortcut mapping αₛ between frameworks.  This would allow us to calculate quark-gluon interactions directly at low energies and”, Simon continues.
+“Basically, we're looking for a shortcut mapping αₛ between frameworks.  This would allow us to calculate quark-gluon interactions directly at low energies and”, Simon continued.
 
 “Not following you doc...”, interjected James, “please simplify for me.”
 
-Simon realizes he is rambling, “Uh, yeah.  Ok, chrysopoeia!”  A confused look and shaking head from James.  Simon tries again, “Alchemy, transmutation of lead into gold.  If we can link these two frameworks via a simple equation, we can begin talk about changing atomic numbers without the help of a big bang.”
+Simon realized he was rambling, “Uh, yeah.  Ok, chrysopoeia!”  A confused look and shaking head from James.  Simon tried again, “Alchemy, transmutation of lead into gold.  If we can link these two frameworks via a simple equation, we can begin to talk about changing atomic numbers without the help of a big bang.”
 
-“... Ok ...”, James concedes.  “I'm not following, but if you have equation fragments, data examples the desired operational limits, I can set LamarckPhysics to it.   I have no idea if it will come up with anything, but I can start it looking.” 
+“... Ok ...”, James conceded.  “I'm not following, but if you have equation fragments, data examples and the desired operational limits, I can run LamarckPhysics on it.   I have no idea if it will come up with anything, but I can start it looking.” 
 
-“That's all I can ask”, Simon says.  He hands James a USB stick. “I've already written down the details.”
+“That's all I can ask”, Simon said.  He handed James a USB stick. “I've already written down the details.”
 
 “I can probably get it started tonight. Top of my action list”, James instinctively yawned.
 
@@ -306,9 +306,9 @@ Xylok detaches and acknowledges Kx'ari, “Earth ... Earth ...  We remember, fir
 
 “Earth has been seeded with the first few information payloads.  Biological and atomic payloads have been sent.  These were exploited almost immediately by Earthlings.  The next payload in the series is communication.  It was sent and nearly instantly exploited”, noted Kx'ari.
 
-“Excellent Kx'ari!  We are prepared to receive their first communication”?, asked Xylok.
+“Excellent Kx'ari!  We are prepared to receive their first communication?” asked Xylok.
 
-“Of course, but we are prepared for first contact.  But there is a concern.”
+“Of course. We are prepared for first contact, but there is a concern.”
 
 “The nature of that concern?” asked Xylok.
 

@@ -681,7 +681,9 @@ We would like to acknowledge them here and thank them all for their contribution
     <td>Andrew Florance</td>
 </tr>
 </tbody></table>
-<p></p>
+<h2>Notes</h2>
+<p>The simulation stories 'Solitaire', 'BattleTech', 'David's Friend' and 'Symptoms' are short stories written in the 1980's by Gary Frank.  Used by permission.</p>
+<p>AI systems were used to generate many of the images and faux web pages in the project.  AI tools were not used to write story content outside of common text editor functions like spell and grammar checking.</p>
 <h2>Beta Testers/Proof Readers</h2>
 <ul>
 <li>Marina Galvagni</li>

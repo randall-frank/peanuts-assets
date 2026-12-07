@@ -12,7 +12,7 @@ Learning to Fly
 
 “Let's go, honey, we still have to get through security,” Jessica called over her shoulder. Jason grumbled as a wheel caught a groove in the concrete and nearly came off. He gave up somewhere past the parking shuttle and carried the bag the last hundred yards against his chest like a sleeping child.
 Dane County Regional Airport opened its glass doors to them with a sigh. It was barely fifty degrees, November in Madison, gray as a filing cabinet. The two of them strode in: shorts, sandals, and sun hats that still wore their tags. Midwestern hopeful. They had been planning this trip for two years, and they had dressed to impress all the neighbors who watched them load their car.
-At the counter they couldn’t help themselves. The agent was a woman of no particular age with a lanyard and a name tag that meant nothing at all, and to her they gave everything. They told their story, each one picking up exactly where the other left off
+At the counter they couldn’t help themselves. The agent was a woman of no particular age with a lanyard and a name tag that meant nothing at all, and to her they gave everything. They told their story, each one picking up exactly where the other left off.
 “We're going to the Twin Cities,” Jessica said, sliding both IDs across the counter. “It's kind of a honeymoon. It's kind of an anniversary. It's kind of both.”
 “We met at her cousin's graduation party,” Jason said. “Five years ago this June.”
 “He sat down in a lawn chair and it folded right up on him.”
@@ -52,13 +52,13 @@ Jessica reached over and squeezed Jason's bare knee. “See? I was right about s
 ~ location_name = "VGround Control"
 # CLEAR
 
-Five hundred miles to the southwest, in a warehouse off a frontage road in Kansas City, Missouri, under a flaking, painted sign that read WESTPORT SIGNALING, Nirav Shah set down his headset and let go of the push-to-talk.
-He had read the announcement exactly as written and the voice filter did the rest. Nirav clicked twice, watched a small white airplane slide onto a runway on his left monitor, and waited for clearance. It rolled past a yellow sticky note that was taped to the edge of the monitor, curled and faded. It rolled past the empty coffee cups and soda cans. It rolled right off the edge of the screen but Nirav wasn’t worried. Nirav couldn’t see it but he could see the numbers and the numbers were good. Within a moment, another screen lit up with a live feed of the passengers lit up as they settled into their seats.
+Five hundred miles to the southwest, in a warehouse off a frontage road in Kansas City, Missouri, under a flaking, painted sign that read <span class='orangetext'>Westport Signaling</span>, Nirav Shah set down his headset and let go of the push-to-talk.
+He had read the announcement exactly as written and the voice filter did the rest. Nirav clicked twice, watched a small white airplane slide onto a runway on his left monitor, and waited for clearance. It rolled past a yellow sticky note that was taped to the edge of the monitor, curled and faded. It rolled past the empty coffee cups and soda cans. It rolled right off the edge of the screen but Nirav wasn’t worried. Nirav couldn’t see it but he could see the numbers and the numbers were good. Within a moment, another screen lit up with a live feed of the passengers as they settled into their seats.
 Everyone at Westport knew the flights were simulations. That was the job, or the start of it: two thousand hours in the simulator, certification, and then the real thing, remote, live passengers, and somewhere at the end of it that beautiful paperwork that could make lifelong dreams a reality.
 At least that was what was supposed to happen. But mistakes could happen during training so you always had to watch out. Of course it was all part of the plan. Orientation called the training program a novel process of scaled-ramping with emotional reaction control in stressful situations. It was known as the Occasionally Operant Passenger Simulation and trainees hung on every word of the program’s documentation, especially the word “occasionally”. Every so often, without warning once you mastered the basics a flight would be live, and nobody would tell you which one until it was over. It kept everybody careful.
 At the next desk nearby, Krish had his mic cupped close and his eyes shut. “...appreciate you flying with us today. This is Captain Zhang, and I am very excited, because this is my first passenger flight! Do not worry. I have flown many, many hundreds of hours of cargo.” His English was Indian at the vowels, Mandarin at the edges, with just a few Norwegian loan words sprinkled in for culture and pizzazz. On his screen, a planeload of strangers bound for Denver shifted in their seats.
 “Dude.” Nirav swiveled toward him. “Why do you keep doing the first-flight thing? That's your twelfth flight today. Somebody's going to freak out.”
-Krish let go of the push to talk button, grinning. “I know. It's going to be amazing.”
+Krish let go of the push-to-talk button, grinning. “I know. It's going to be amazing.”
 Nirav didn't grin back.
 “Fine, fine. I'll tell them the truth.” Krish dropped his voice into something low and smooth. “Ladies and gentlemen, your pilot today is seventeen-year-old Krish Piedmont. He has been at work for ten hours straight, but we believe one Dexedrine tablet and a very thick coffee will see him through the remaining two. Sit back, relax, and let us do all the work for you.”
 Nirav punched him in the arm. The supervisor appeared above them out of nowhere and without a sound, like weather.
@@ -79,8 +79,8 @@ A sister on dialysis three days a week. The cost of supporting parents. He was s
 Krish had a mother who sold phone cards and an uncle who had once seen Boise. He was here because the college recruiter felt that Krish was a poor fit for the classroom and a much better fit at a warehouse in a far-off country.
 They told it to each other the way they always did, each one picking up exactly where the other left off, no one interrupting, no one circling back.
 At the end of the row, a woman from HR was taping a new notice to the wall beside the vending machine. She was the only person at Westport who wore a cardigan. It made her look distinguished.
-ENHANCED WELLNESS PROGRAM, it said. Comprehensive health coverage and award templates to attach to your online profiles, beginning next quarter, for any trainee who completed the voluntary organ-sharing form. Participants would also enjoy priority placement in the immigration queue.
-The form was on the company portal. It was a drop-down menu. You could choose Kidney, Cornea, or Other Organ (Consult Supervisor). Most of the time the portal worked but at times like this you would need a bit of luck for it to work given the number of sign-ups.
+<span class='orangetext'>Enhanced Wellness Program</span>, it said. Comprehensive health coverage and award templates to attach to your online profiles, beginning next quarter, for any trainee who completed the voluntary organ-sharing form. Participants would also enjoy priority placement in the immigration queue.
+The form was on the company portal. It was a drop-down menu. You could choose Kidney, Cornea or Other Organ (Consult Supervisor). Most of the time the portal worked but at times like this you would need a bit of luck for it to work given the number of sign-ups.
 Half the row had selected their option within the hour. Nirav chose Kidney, because his sister had needed one and it seemed like a decent thing to keep the family’s kidney allocations in balance. It seemed like a family thing to do. Krish also chose Kidney and asked the supervisor if he could donate both for extra points.
 Nobody asked where the surgeries would happen. Nobody at Westport had a scar, or a surgery date, or a cousin who'd had the surgery and could tell you how it went. The coverage was always beginning next quarter. No one could remember a quarter beginning.
     <- common_options("-", -> ret_target, -> shake)
@@ -92,7 +92,7 @@ Nobody asked where the surgeries would happen. Nobody at Westport had a scar, or
 # CLEAR
 
 Krish's other hustle was with Brenda.
-Brenda was a flight attendant, or a voice that came through a side channel as a flight attendant, on whichever routes Krish was flying that day. She sold Piece of Mind Plus, a premium in-flight insurance product, and the arrangement was simple. When she gave the signal, Krish put a little shimmy into the controls (nothing frightening, just enough to rattle the ice in the cups), and Brenda came down the aisle with her tablet and her calming smile. Krish got eleven percent for any new sign-ups. He wasn’t sure how selling fake insurance to simulations made him money but it did, and the miniscule trickle showed up in his bank account every month like clockwork.
+Brenda was a flight attendant, or a voice that came through a side channel as a flight attendant, on whichever routes Krish was flying that day. She sold 'Piece of Mind Plus', a premium in-flight insurance product, and the arrangement was simple. When she gave the signal, Krish put a little shimmy into the controls (nothing frightening, just enough to rattle the ice in the cups), and Brenda came down the aisle with her tablet and her calming smile. Krish got eleven percent for any new sign-ups. He wasn’t sure how selling fake insurance to simulations made him money, but it did, and the minuscule trickle showed up in his bank account every month like clockwork.
 It worked better than it had any right to. The conversion rate climbed every week he improved, cleanly, like a staircase. Krish had a chart of it taped beside his monitor.
 “Lend me twenty-three fifty-four for five minutes,” he said. “Brenda says 14C and 14D are buyers. Anniversary trip. Sentimental.”
 “No.”
@@ -112,7 +112,7 @@ On flight 2354, somewhere over Eau Claire, in perfectly smooth air, a flight att
 Two rows over, Trang put a 737 down hard in Omaha and blew a tire.
 It wasn't a crash. Nobody on board was hurt, or would have been if anybody had been on board, which, everyone agreed, there almost certainly hadn't. Not that anyone really knew. But it was Trang’s third strike. The floor went quiet as the supervisor walked over with his tablet, and the building, which was always a little cold, got colder.
 The supervisor read the options off the screen without inflection, the way a waiter reads the specials.
-“Option A. Return to your country of origin, with the honor of serving in the armed forces on the border. Option B. Relocation to Houston, Texas, teaching grade-school math to high school dropouts. Option C.” He scrolled. “Coal is coming back in a big way. Lots of opportunity for a man in the mines....”
+“Option A. Return to your country of origin, with the honor of serving in the armed forces on the border. Option B. Relocation to Houston, Texas, teaching grade-school math to high school dropouts. Option C.” He scrolled. “Coal is coming back in a big way. Lots of opportunity for a man in the mines...”
 Trang didn't argue. Nobody ever argued. He looked at the tablet for a while, then touched it. The supervisor said, “Great,” and walked him to the door at the far end of the floor that nobody else ever used.
 No one at Westport had ever gotten a postcard from West Virginia. There were stories (someone's cousin was doing very well in Houston, someone's roommate had made sergeant), but they were always about somebody else's somebody, and they always ended well.
 By the time Nirav looked over again, someone named Trung was sitting at the desk. He had the same haircut. When Nirav walked past a little later, Trung was sipping on a steaming coffee. Nirav could have sworn it was the same one that was poured that morning. 
@@ -129,9 +129,9 @@ A little later, the woman in the cardigan came back and taped a strip of paper o
 “Deprecated,” the supervisor said, when someone asked about the old form, and that settled it.
 Shortly after, the cardigan woman returned and posted another sign, “Piece of Mind Plus is now offered on every SkyWay flight, and turbulence will be handled centrally.”
 Krish had gone quiet. He flew his next three legs without once being Captain Zhang. He announced the weather. He thanked them for choosing SkyWay. Nirav kept waiting for the bit. It didn't come, and Krish didn't seem to notice it was gone.
-A mosquito was sitting on Nirav’s left monitor, directly on the little white airplane that was flight 2354, its legs folded over the icon as if it were keeping it warm. It was November- he hadn’t seen one in the facility before. It didn't move when he breathed on it.
+A mosquito was sitting on Nirav’s left monitor, directly on the little white airplane that was flight 2354, its legs folded over the icon as if it were keeping it warm. It was November, he hadn’t seen one in the facility before. It didn't move when he breathed on it.
 He swatted. His palm hit the glass with a flat smack, and when he lifted it, the mosquito was sitting exactly where it had been.
-The supervisor was standing behind him. Nirav hadn't heard him come. The man looked at the screen hen he turned and climbed the metal stairs to the mezzanine; to the office with the tinted glass. For the first time the floor of workers saw him go in.
+The supervisor was standing behind him. Nirav hadn't heard him come. The man looked at the screen then he turned and climbed the metal stairs to the mezzanine, to the office with the tinted glass. For the first time the floor of workers saw him go in.
     <- common_options("-", -> ret_target, -> fault)
     -> DONE   // suppress compiler warning...
 
@@ -145,7 +145,7 @@ Nirav watched Krish, he had been blank all afternoon. What was going on? Was Kri
 The can went over in a slow, glittering arc, crossed the gap between the desks, bounced on its corner, and vomited itself across Nirav's mousepad.
 For a moment nothing happened. Then the cursor began to drift. Nirav moved the mouse left across the puddle, and the cursor went right. He moved it up, and the cursor kept turning, gently, patiently, to the right, in a long slow circle. On the left monitor, the small white airplane that was flight 2354 began to turn with it.
 “No no no no!” Nirav flipped the mouse over. The optical sensor was coated with sticky syrup. He grabbed a paperclip from the cup on his desk and scraped at it, and the circle of the cursor widened, while the number beside the plane began to fall in a way that was not good.
-Krish rushed over with a fistful of napkins. “Use these, use these—”
+Krish rushed over with a fistful of napkins. “Use these, use these-”
 On flight 2354, somewhere above the St. Croix, the right wing dipped and the sun swung slowly across the windows.
 “Jess,” Jason said, his face against the glass. “I think we're going around for another look at the airport.”
 Jessica laced her fingers through his. Her new policy was in her purse. Her shorts had been the right call.

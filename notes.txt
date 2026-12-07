@@ -122,13 +122,13 @@ david - one image - ok
 solitaire - one image (bubble) - 'end of the world'
 weight - ok
 ubermom - no pics
-
+learningtofly - no pics
 
 TODO:
 
-- cruising altitude - Andrew
 - individual audio levels like Heresy2
 - ubermom - no pics
+- learningtofly - no pics
 
 
 Story sound notes:
@@ -151,7 +151,7 @@ AmbientVol10FrozenOrbitIntensity1.mp3
 badtothebone.Ink
 VillainsVol2TwilightPactMain.mp3
 
-cruising.ink
+learningtofly.ink
 I5-WanderingDimensions.mp3
 
 symptoms.ink

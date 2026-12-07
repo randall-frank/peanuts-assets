@@ -28,10 +28,6 @@ INCLUDE utilities.ink
 # AUDIOLOOP: audio/I5-SilenceAmongtheStars.mp3
 # CLASS: head1
 Peanuts, Pickles and Propaganda
-# CLASS: head2
-Warning: This build is a work in progress.  
-# CLASS: head2
-While playable, the story is not yet complete.
 # IMAGEMAXHEIGHT: 600
 # IMAGE: locations/splash.png
 # CLASS: head2

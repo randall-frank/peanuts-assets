@@ -3,15 +3,12 @@
     -> start
 
 = start
-~ location_name = "VDane County Regional Airport: Truax Field"
+~ location_name = "VLearning to Fly"
 
 # CLEAR
 # AUDIOLOOP: audio/I5-WanderingDimensions.mp3
 # CLASS: head1
 Learning to Fly
-
-# CLASS: head2
-Simulation: Learning to Fly
 
 “Let's go, honey, we still have to get through security,” Jessica called over her shoulder. Jason grumbled as a wheel caught a groove in the concrete and nearly came off. He gave up somewhere past the parking shuttle and carried the bag the last hundred yards against his chest like a sleeping child.
 Dane County Regional Airport opened its glass doors to them with a sigh. It was barely fifty degrees, November in Madison, gray as a filing cabinet. The two of them strode in: shorts, sandals, and sun hats that still wore their tags. Midwestern hopeful. They had been planning this trip for two years, and they had dressed to impress all the neighbors who watched them load their car.
@@ -32,9 +29,13 @@ At the counter they couldn’t help themselves. The agent was a woman of no part
 “Ever,” Jason said.
 The agent nodded through all of it and checked the bag in a single fluid motion. Jessica had moved on to the itinerary. Mall of America. A Twins game. Minnehaha Falls. Como Zoo, for the penguins. Jason dropped his arms to his sides and waddled. Jessica laughed. The agent ignored them.
 “You're all set,” the agent said, with the finality of someone gently closing a drawer. “Follow the blue line to security. And happy anniversary.”
+    <- common_options("-", -> ret_target, -> flywithme)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Come Fly With Me
+
+= flywithme
+~ location_name = "VCome Fly With Me"
+# CLEAR
 
 It took half an hour and the kindness of nearly half a dozen airport employees, but they found their seats. Jason took the window and pressed his forehead to it.
 “Jess, look. That guy's waving us out to the runway.”
@@ -43,9 +44,13 @@ The intercom clicked, and the captain came on in that great unhurried sprawl: th
 “Good afternoon, folks, and welcome aboard SkyWay flight... twenty-three fifty-four, nonstop to Minneapolis–Saint Paul. I am your captain, Captain Carver, and I'll be your captain today. Flight time's looking like about… uh… an hour fifteen, but I think we can sneak in a little early. Smooth air at twenty-five thousand. Sunny skies in the Twin Cities this afternoon, a balmy fifty-five degrees...”
 Jessica reached over and squeezed Jason's bare knee. “See? I was right about shorts.”
 “...so sit back, relax, and enjoy your scenic tour over the rainbow and the Gopher State.”
+    <- common_options("-", -> ret_target, -> groundcontrol)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Ground Control
+
+= groundcontrol
+~ location_name = "VGround Control"
+# CLEAR
 
 Five hundred miles to the southwest, in a warehouse off a frontage road in Kansas City, Missouri, under a flaking, painted sign that read WESTPORT SIGNALING, Nirav Shah set down his headset and let go of the push-to-talk.
 He had read the announcement exactly as written and the voice filter did the rest. Nirav clicked twice, watched a small white airplane slide onto a runway on his left monitor, and waited for clearance. It rolled past a yellow sticky note that was taped to the edge of the monitor, curled and faded. It rolled past the empty coffee cups and soda cans. It rolled right off the edge of the screen but Nirav wasn’t worried. Nirav couldn’t see it but he could see the numbers and the numbers were good. Within a moment, another screen lit up with a live feed of the passengers lit up as they settled into their seats.
@@ -59,9 +64,13 @@ Nirav didn't grin back.
 Nirav punched him in the arm. The supervisor appeared above them out of nowhere and without a sound, like weather.
 “Stop screwing around. Get back to work.”
 The clock over the break room door said 3:58. Only a few more hours until they could go home...
+    <- common_options("-", -> ret_target, -> bitsnpieces)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Bits and Pieces
+
+= bitsnpieces
+~ location_name = "VBits and Pieces"
+# CLEAR
 
 Between clearances they talked in turns.
 Nirav had a bachelor's in mechanical engineering from a college in Gujarat whose name the American resume filters did not recognize. He had a mind that did long division the way other boys did cartwheels, and he had been told more than once that he was the family's best idea. But sometimes even the best idea isn’t enough.
@@ -74,9 +83,13 @@ ENHANCED WELLNESS PROGRAM, it said. Comprehensive health coverage and award temp
 The form was on the company portal. It was a drop-down menu. You could choose Kidney, Cornea, or Other Organ (Consult Supervisor). Most of the time the portal worked but at times like this you would need a bit of luck for it to work given the number of sign-ups.
 Half the row had selected their option within the hour. Nirav chose Kidney, because his sister had needed one and it seemed like a decent thing to keep the family’s kidney allocations in balance. It seemed like a family thing to do. Krish also chose Kidney and asked the supervisor if he could donate both for extra points.
 Nobody asked where the surgeries would happen. Nobody at Westport had a scar, or a surgery date, or a cousin who'd had the surgery and could tell you how it went. The coverage was always beginning next quarter. No one could remember a quarter beginning.
+    <- common_options("-", -> ret_target, -> shake)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Shake, Rattle and Roll
+
+= shake
+~ location_name = "VShake, Rattle and Roll"
+# CLEAR
 
 Krish's other hustle was with Brenda.
 Brenda was a flight attendant, or a voice that came through a side channel as a flight attendant, on whichever routes Krish was flying that day. She sold Piece of Mind Plus, a premium in-flight insurance product, and the arrangement was simple. When she gave the signal, Krish put a little shimmy into the controls (nothing frightening, just enough to rattle the ice in the cups), and Brenda came down the aisle with her tablet and her calming smile. Krish got eleven percent for any new sign-ups. He wasn’t sure how selling fake insurance to simulations made him money but it did, and the miniscule trickle showed up in his bank account every month like clockwork.
@@ -88,9 +101,13 @@ It worked better than it had any right to. The conversion rate climbed every wee
 The supervisor, passing behind them, stopped and looked at the chart. He studied it for a long moment, and the whole row held its breath.
 Then he moved on.
 On flight 2354, somewhere over Eau Claire, in perfectly smooth air, a flight attendant knelt in the aisle beside row 14 and spoke softly about the importance of family and community. Jessica bought the premium package. It was their anniversary, after all, and it seemed like a family thing to do.
+    <- common_options("-", -> ret_target, -> sixteen)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Sixteen Tons
+
+= sixteen
+~ location_name = "VSixteen Tons"
+# CLEAR
 
 Two rows over, Trang put a 737 down hard in Omaha and blew a tire.
 It wasn't a crash. Nobody on board was hurt, or would have been if anybody had been on board, which, everyone agreed, there almost certainly hadn't. Not that anyone really knew. But it was Trang’s third strike. The floor went quiet as the supervisor walked over with his tablet, and the building, which was always a little cold, got colder.
@@ -100,9 +117,13 @@ Trang didn't argue. Nobody ever argued. He looked at the tablet for a while, the
 No one at Westport had ever gotten a postcard from West Virginia. There were stories (someone's cousin was doing very well in Houston, someone's roommate had made sergeant), but they were always about somebody else's somebody, and they always ended well.
 By the time Nirav looked over again, someone named Trung was sitting at the desk. He had the same haircut. When Nirav walked past a little later, Trung was sipping on a steaming coffee. Nirav could have sworn it was the same one that was poured that morning. 
 Nirav went to the breakroom and opened the fridge. Three old yogurt cups stared blankly at him from the bleak fluorescent interior. No one claimed them. Nirav closed the fridge door and walked back to his desk. He checked his watch, it read 3:58.
+    <- common_options("-", -> ret_target, -> changes)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Changes
+
+= changes
+~ location_name = "VChanges"
+# CLEAR
 
 A little later, the woman in the cardigan came back and taped a strip of paper over part of the wellness notice. Due to interest, the program now required a cornea as well as a kidney. Everyone read it, nodded, and went back to work. By the end of the hour, no one could quite remember it ever having been just the kidney.
 “Deprecated,” the supervisor said, when someone asked about the old form, and that settled it.
@@ -111,9 +132,13 @@ Krish had gone quiet. He flew his next three legs without once being Captain Zha
 A mosquito was sitting on Nirav’s left monitor, directly on the little white airplane that was flight 2354, its legs folded over the icon as if it were keeping it warm. It was November- he hadn’t seen one in the facility before. It didn't move when he breathed on it.
 He swatted. His palm hit the glass with a flat smack, and when he lifted it, the mosquito was sitting exactly where it had been.
 The supervisor was standing behind him. Nirav hadn't heard him come. The man looked at the screen hen he turned and climbed the metal stairs to the mezzanine; to the office with the tinted glass. For the first time the floor of workers saw him go in.
+    <- common_options("-", -> ret_target, -> fault)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Fault Injection #2354 0012
+
+= fault
+~ location_name = "VFault Injection Number: 2354 0012"
+# CLEAR
 
 Krish's soda was a ValueBucket Cola, the big size, open and sweating on a coaster at the corner of his desk. It was always there and it wasn’t clear how he’d gotten it since the vending machines only sold Daily Grind Energy Espressos.
 Nirav watched Krish, he had been blank all afternoon. What was going on? Was Krish okay? As if he heard, Krish blinked and looked at Nirav. “Okay,” Krish said, stretching, coming back to himself a little. “Okay. I'm doing it. I'm telling Denver the truth. All of it.” He clenched his fists, released them and swung his arms in a grand gesture to his side. His right hand slapped the cola and sent it flying.
@@ -125,9 +150,13 @@ On flight 2354, somewhere above the St. Croix, the right wing dipped and the sun
 “Jess,” Jason said, his face against the glass. “I think we're going around for another look at the airport.”
 Jessica laced her fingers through his. Her new policy was in her purse. Her shorts had been the right call.
 “Then we'll get to see it twice.”
+    <- common_options("-", -> ret_target, -> free)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Free Fallin'
+
+= free
+~ location_name = "VFree Fallin'"
+# CLEAR
 
 The little white airplane went gray, and then it was gone.
 Where it had been, the monitor showed the soft blue-green wash of the map, and a box, and in the box a single word: OOPS.
@@ -143,15 +172,18 @@ The note on Krish's monitor was the same yellow, in the same immaculate hand.
 You are Krish Piedmont, 17. You are funny. You are not afraid.
 Upstairs, behind the tinted glass, a scenario was marked complete.
 The clock over the break room door said 3:58. On the corner of Krish's desk, on a coaster that had been empty a moment ago, a ValueBucket Cola stood sweating, cold and full.
+    <- common_options("-", -> ret_target, -> learn)
+    -> DONE   // suppress compiler warning...
 
-# CLASS: head2
-Simulation: Learning to Fly
+
+= learn
+~ location_name = "VLearning to Fly'"
+# CLEAR
 
 “Let's go, honey, we still have to get through security,” Jessica called over her shoulder. It was barely fifty degrees in Madison. She was wearing jeans this time, and a good warm sweater, and Jason was the one in shorts.
 At the counter, the agent with the blank name tag checked both bags in a single practiced motion and told them to follow the blue line.
 
 
-TODO
 {start == 1:
     ~ idiot_count += 1
 }

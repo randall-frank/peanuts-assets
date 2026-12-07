@@ -371,7 +371,7 @@ Randy and Andrew feign ignorance.
 
 “That doesn't means it's us,” Randy blurted out.  “Could be anyone!”
 
-Zyn snickers, “Ask the AI to tell you a joke sometime.  'Why does a chicken coup have four doors?' ring a bell?”
+Zyn snickers, “Ask the AI to tell you a joke sometime.  'Why does a chicken coupe have four doors?' ring a bell?”
 
 Randy silently mouths 'Because if it had two it would be a chicken sedan!'.
 

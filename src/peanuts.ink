@@ -33,7 +33,7 @@ Peanuts, Pickles and Propaganda
 # CLASS: head2
 Copyright © STORY_YEAR Randall Frank & Andrew Florance
 # CLASS: head2
-Version: STORY_VERSION (STORY_BUILD_DATE)
+Version: STORY_VERSION (Built: STORY_BUILD_DATE)
 
 Peanuts, Pickles and Propaganda is a work of fiction. Names, characters, businesses, places, events, and incidents are either the products of the author's imagination or used in a fictitious manner. Any resemblance to actual persons, living or dead, or actual events is purely coincidental.
     + [Let's begin our story...] -> station.wake_up

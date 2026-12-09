@@ -28,17 +28,19 @@ It is written using a modified copy of the `Ink <https://www.inklestudios.com/in
 How this came about
 ~~~~~~~~~~~~~~~~~~~
 
-This story had been sloshing around in various forms for several years. Having finished the Heresy games, we started looking for a new interactive fiction project that was not so closely tied to the T.I.M.E Stories structure.  Peanuts started as a varied collection of semi-humorous short story ideas. Gradually, an overarching story emerged, and this is the result.
+This story had been sloshing around in various forms for several years. Having finished the Heresy games, we started looking for a new interactive fiction project that was not so closely tied to the T.I.M.E Stories structure.  Peanuts started as a varied collection of semi-humorous short story ideas. Gradually, a semi-coherent overarching story emerged and this is the result.
 
 What is it exactly?
 ~~~~~~~~~~~~~~~~~~~
 
-There are four distinct endings to the story, depending on paths one chooses to take.  Unlike games like Heresy, there are no "fetch quests" or "puzzles" to solve. Peanuts is, at its core, a collection of short stories and we encourage readers to dabble a bit in all of them.
+The story centers around the notion of AI simulations.  Our intrepid IT professionals are in charge of building and managing the AI under the watchful eye of their alien boss who does not share their perspectives on things. You help make critical IT decisions, helping our IT heroes navigate the waters of AI ethics and corporate politics. You can start your own AI company or develop a social media platform while running "simulations".  The simulations themselves are the semi-humorous short stories alluded to previously.  We hope the reader finds them... interesting.
+
+There are four distinct endings to the overarching story, depending on paths one chooses to take.  Unlike games like Heresy, there are no "fetch quests" or "puzzles" to solve. Peanuts is, at its core, a collection of short stories and we encourage readers to dabble a bit in all of them.  Your progress can be saved at any point so there is no need to commit to reading the story in a single sitting.
 
 General Comments
 ~~~~~~~~~~~~~~~~
 
-Please note that Peanuts is largely a work of satire, and we hope one reads it in that light. While still being entirely fictional, there is not an insignificant amount autobiographical material here, so if one were looking to see what makes us tick (e.g. if you don't know my favorite joke by the end, you might want to try a different ending).  Finally, we do enjoy a good non-sequitur and obscure references to people and things. We assure you that all of them are safe to look up.
+Please note that Peanuts is largely a work of satire, and we hope one reads it in that light. While still being entirely fictional, there is not an insignificant amount autobiographical material here, so if one were looking to see what makes us tick (e.g. if you don't know my favorite joke by the end, you might want to try a different ending).  Finally, we do enjoy a good non-sequitur and obscure references to music, movies, people and things. We assure you that all of them are safe to look up.
 
 Building
 --------
@@ -47,8 +49,8 @@ Requirements
 ~~~~~~~~~~~~
 
 - Python 3.10 or higher for organizing the build and acting as a local web server.
-- Inklecate CLI tool for building the story JSON representation.
-- (Optional) Inky GUI tool for editing the story.  One can use Visual Studio Code as well.
+- (Optional) Inklecate CLI tool for building the story JSON representation.  The Python build script will download the tool if it is not installed locally.
+- (Optional) Inky GUI tool for editing the story.  One can use Visual Studio Code with ink extensions as well.
 
 
 Building
@@ -81,7 +83,7 @@ A Powershell example if you downloaded the CLI tools yourself:
     & $Env:PEANUTS_INKLECATE
     Usage: inklecate <options> <ink file> ...
 
-In most cases you can just run the command `python build.py build`
+In most cases you can just run the command: **python build.py build**
 and the tools will be downloaded into the directory `ink_tools`.
 
 *build.py* has several options:

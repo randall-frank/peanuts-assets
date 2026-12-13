@@ -188,19 +188,21 @@ Jessica laced her fingers through his. Her new policy was in her purse. Her shor
 # SBIMAGE:
 
 The little white airplane went gray, and then it was gone.
-Where it had been, the monitor showed the soft blue-green wash of the map, and a box, and in the box a single word: OOPS.
-The mosquito was gone just like the plane. Nobody saw it go.
+Where it had been, the monitor showed the soft blue-green wash of the map, and a box. And in the box a single word: OOPS. A moment later a pop-up window appeared, <span class='orangetext'>“RATE THIS CRASH 👍 👎”</span>
+Krish reached over and clicked the thumbs up. He wasn’t sure why.
 Nirav sat with his hands in his lap. The fans in the rack behind them hummed. Somewhere down the row, someone else's passengers were hearing about the weather in Phoenix. Nirav looked up at the tinted windows of the second floor. Nothing moved.
-Krish put a sticky hand on his shoulder. He did not know what else to do with it.
+Krish put a sticky hand on Nirav’s shoulder.
 “Hey,” he said. “They weren't real. I think.”
-“I know.” Nirav looked at the gray place where the plane had been.
+“I know.” Nirav looked at the gray box where the plane had been.
 “This time.”
 The yellow sticky note was still on the edge of Nirav's monitor, where it had always been. In the flat warehouse light it was, for the first time, perfectly legible.
-You are Nirav Shah, 19. Your sister needs dialysis. You are tired. You care about your passengers.
+You are Nirav Shah, 19. Your sister needs dialysis. You are tired. You care about your passengers. Revision v77: Due to interest your sister now needs a cornea too.
 The note on Krish's monitor was the same yellow, in the same immaculate hand.
 You are Krish Piedmont, 17. You are funny. You are not afraid.
-Upstairs, behind the tinted glass, a scenario was marked complete.
-The clock over the break room door said 3:58. On the corner of Krish's desk, on a coaster that had been empty a moment ago, a ValueBucket Cola stood sweating, cold and full.
+The clock over the break room door clicked 3:59. The rows went silent. A passenger in Phoenix felt uneasy about the weather report stopping halfway through. There were a few coughs, a nervous fart, then work resumed.
+On the corner of Krish's desk, on a coaster that had been empty a moment ago, a ValueBucket Cola stood sweating, cold and full.
+Upstairs, behind the tinted glass, a scenario was marked complete. On the desk a mosquito reclined on a post-it note. The note read, “You are a mosquito. Revision v3: You are doing great.”
+
     <- common_options("-", -> ret_target, -> learn)
     -> DONE   // suppress compiler warning...
 
@@ -211,9 +213,9 @@ The clock over the break room door said 3:58. On the corner of Krish's desk, on 
 # IMAGE: locations/learning_start.png
 # SBIMAGE:
 
-“Let's go, honey, we still have to get through security,” Jessica called over her shoulder. It was barely fifty degrees in Madison. She was wearing jeans this time, and a good warm sweater, and Jason was the one in shorts.
-At the counter, the agent with the blank name tag checked both bags in a single practiced motion and told them to follow the blue line.
-
+“Let's go, honey, we still have to get through security,” Jessica called over her shoulder. It was barely fifty degrees in Madison. The two of them strode in: shorts, sandals, and sun hats that still wore their tags. Midwestern hopeful. 
+A man passed by, covered in coal dust and walked out of the airport, Kansas City bound.
+At the counter, the agent with the blank name tag held up her hand and said, “Lawn chair. Taco. Got it.” when Jessica tried to speak. The agent checked both bags in a single practiced motion and told them to follow the blue line.
 
 {start == 1:
     ~ idiot_count += 1

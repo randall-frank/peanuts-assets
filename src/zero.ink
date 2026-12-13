@@ -23,7 +23,7 @@ But in reality, this was a radical, first of its kind engine design.  And, while
 # CLEAR
 # SBIMAGE: locations/esf_ship_only.jpg
 
-Chen licked his fingers, wiped them inside of his pockets and clicked on the status window.  Everything was in the green, except for elevated power consumption by the PRNG-86 system.  He had to look that one up. The PRNG-86 was the random number generator for the quantum drive.  Almost 2% over power allocation, interesting, but easily within their reserve.  Chen was about to edit the warning threshold when Commander Valerie Cruz walked into the control room.
+Chen licked his fingers, wiped them inside of his pockets and clicked on the status window.  Everything was in the green, except for elevated power consumption by the PRNG-86 system.  He had to look that one up. The PRNG-86 was the random number generator for the quantum drive.  Almost 2% over power allocation, interesting, but easily within their reserve.  Chen was about to edit the warning threshold when Captain Valerie Cruz walked into the control room.
 
 “Status report, all stations”, Cruz commanded.
 
@@ -219,7 +219,7 @@ There was a subtle hiccup in the ship's path.  Hazard lights flashed.
 
 “Seems like a quantum deviation in the flight path, Captain.  We're still within the envelope, but the engine entanglement seems to have shifted”, reported Ensign Kincaid.  
 
-There was a tinge of concern in his voice (and noted lack of sarcasm).  Captain Cruz noticed it immediately. “Quantum deviation?  Can you be more specific Mr Kincaid?", Cruz asked.
+There was a tinge of concern in his voice (and noted lack of sarcasm).  Captain Cruz noticed it immediately. “Quantum deviation?  Can you be more specific Mr Kincaid?”, Cruz asked.
 
 “Almost like we encountered sub-molecular particulate matter Ma'am.  We're still on a valid trajectory and might even arrive a little faster...”, Kincaid trailed off.
 

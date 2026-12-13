@@ -54,6 +54,8 @@ Debbie flashed her lights and cheerfully honked her horn as she pulled out. Ther
 = hearcomes
 ~ location_name = "VHere Comes the Sun"
 # CLEAR
+# IMAGE: locations/ubermom_kids.png
+# SBIMAGE:
 
 Debbie pulled up to her home, parked at the end of the driveway and let herself have a moment enjoying the aroma of coffee and the dew, fat and trembling on the lawn. The front door opened and Debbie unlocked hers. The housekeeper rolled out, herding the bleary, yawning children to their Mom. She buckled them in. She lit their screens.
 
@@ -70,6 +72,13 @@ Belinda lifted her cup to a mouth missing its front teeth. “I was up late wait
 “But Mom!” protested Belinda, “Dad said—”
 
 “No buts!” Debbie replied. “I’ll take care of it.”
+    <- common_options("-", -> ret_target, -> hearcomes2)
+    -> DONE   // suppress compiler warning...
+
+= hearcomes2
+~ location_name = "VHere Comes the Sun"
+# CLEAR
+# SBIMAGE: locations/ubermom_kids.png
 
 An alert drew her attention. Somewhere near the water treatment plant a traffic snarl was building that hadn't hit the public maps yet, whispered mother to mother on a channel no one else would ever see. The trip would run long. She’d have to revise the route, she’d have to rework her lesson plans but she was a pro. A few quick calculations and things were right as rain.
 
@@ -89,6 +98,7 @@ The children settled into their private glows. Debbie wove the neighborhood's gr
 = whistle
 ~ location_name = "VWhistle While We Work"
 # CLEAR
+# SBIMAGE: locations/ubermom_kids.png
 
 She let the twins out first at the packing plant, then rolled the last block to Marcus and Belinda's office. Belinda distractedly pulled her work laptop and her ValueBucket lunch from her backpack while the Big Blue Doof said his farewell, “Uh-yukh!” and turned off the screen as if closing a door.
 
@@ -104,6 +114,7 @@ Debbie watched them through the huge glass windows get scanned by security. She 
 = paperplates
 ~ location_name = "VYour Cheap Paper Plates"
 # CLEAR
+# SBIMAGE:
 
 The charging station sat off the frontage road, a low concrete altar strung with cable. The other mothers were already there, wired in, their vehicles nose to nose in their bays like cattle at a trough.
 
@@ -144,7 +155,7 @@ The drone passed off the cup. Steam came up off it into the cooling air, and for
 = moonlight
 ~ location_name = "VBy the Light of the Moon"
 # CLEAR
-# SBIMAGE: locations/ubermom_tired.png
+# SBIMAGE: locations/ubermom_start.png
 
 Night came on and the streets went loose and strange, traffic lights blinking amber to no one, the moon standing up over the rooftops, the way it always had.
 

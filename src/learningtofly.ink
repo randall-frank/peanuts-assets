@@ -210,7 +210,7 @@ Upstairs, behind the tinted glass, a scenario was marked complete. On the desk a
 
 
 = learn
-~ location_name = "VLearning to Fly'"
+~ location_name = "VLearning to Fly"
 # CLEAR
 # AUDIOLOOP: audio/UnpluggedVol3FeetUpMain.mp3
 # IMAGE: locations/learning_start.png
@@ -223,7 +223,7 @@ At the counter, the agent with the blank name tag held up her hand and said, “
 {start == 1:
     ~ idiot_count += 1
 }
-    + [Terminate Simulation] -> ret_target
+    + [{simcomplete}] -> ret_target
 
 // End the simulation...
 = ret_target

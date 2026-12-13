@@ -241,5 +241,5 @@ An 'angel' thought Margaret, not hardly.  Angels share the duality of burdens, b
 {constable == 1:
     ~ violence_count += 1
 }
-    + [Terminate Simulation] -> ret_target
+    + [{simcomplete}] -> ret_target
 

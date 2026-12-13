@@ -325,7 +325,7 @@ No sooner had Billings touched it than the control unit erupted in sparks, sendi
 
 “Affirmative, we have it on camera and on track.  We're cutting the power.”
 
-The sparking died and the flame started as the security unit powered down and all of the status lights winked out.
+The sparking died and the flame diminished as the security unit powered down and all of the status lights winked out.
 
 “Deck five, we are coming down with a replacement unit, confirm.”
 
@@ -339,7 +339,7 @@ The sparking died and the flame started as the security unit powered down and al
 ~ location_name = "VFriendly Neighbors"
 # CLEAR
 
-Billing slid open the door and stepped in.  He never remembered his stateroom smelling this bad.  Billings closed the door and stepped into the bathroom long enough to start the shower.  He went back into his room to strip off his clothes and his sidearm.  His right shoulder was very stiff.  He swung it around for a while, then stepped over the pile of clothes and into the shower.
+Billings slid open the door and stepped in.  He never remembered his stateroom smelling this bad.  Billings closed the door and stepped into the bathroom long enough to start the shower.  He went back into his room to strip off his clothes and his sidearm.  His right shoulder was very stiff.  He swung it around for a while, then stepped over the pile of clothes and into the shower.
 
 The water ran slowly over his body, reviving it from the hole it had been in that morning.  He closed his eyes and ran his head underneath the spray.  His ears were still in very good condition, considering, and they heard something over the noise of the water spray that most ears would not have caught.
 

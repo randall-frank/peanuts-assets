@@ -214,7 +214,7 @@ Randy snickered under his breath as he read the numbers, “They say a farting h
 
 “Dude, I don't think we share the same definition of 'they'”, rejoined Andrew.
 
-“So, a bit more than half the queries could be handled by code, another 30% by a mechanical turk.  Less than 10% would need to be handled by a full AI”, Randy asked?
+“So, a bit more than half the queries could be handled by code, another third by a mechanical turk.  Less than 10% would need to be handled by a full AI”, Randy asked?
 
 “Yep, that's about right”, Andrew replied.  “I did some analysis of the 'mechanical turk' costs and the simple API redirection.  It looks like we could provide the service at maybe 40% of what our current AI costs.”
 
@@ -369,7 +369,7 @@ Randy and Andrew feign ignorance.
 
 “Come, come now.  It did not take a genius to figure it out.  The AI price drop was substantial as you asserted to Kraal and CephaloDynamics appears to have turned a corner while {shell_company_name}'s crypto assets continue to grow.  I figured I should get to know our new partner in more detail.  It turns out that Dr. Zephyr has been dead for years and Dr. Nova is in the sociological sciences.”
 
-“That doesn't means it's us,” Randy blurted out.  “Could be anyone!”
+“That doesn't mean it's us,” Randy blurted out.  “Could be anyone!”
 
 Zyn snickers, “Ask the AI to tell you a joke sometime.  'Why does a chicken coupe have four doors?' ring a bell?”
 
@@ -529,7 +529,7 @@ Zyn upturns his tablet and brings up a two dimensional frequency plot illustrati
 
 “That should be obvious gentlemen”, Zyn paused.  
 
-For a moment Randy questioned Zyn's repeated us of 'gentlemen' and reacquainted himself with the exits from the room.  
+For a moment Randy questioned Zyn's repeated use of 'gentlemen' and reacquainted himself with the exits from the room.  
 
 Zyn noticed his discomfort, “Relax.  I'm here to buy it from you.”  Eyebrows raise from Randy and Andrew as Zyn continues, “We, Greenpeace, have been at the beck and call of Teuthan imbeciles for decades.  InkStream represents a mechanism for us to turn the tables.  Some fine tuning of the micro-burst assets, but yes, we can right an historical wrong.  We are prepared to make you an offer of life-altering scale to hand us the keys and just walk away.”
 

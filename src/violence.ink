@@ -99,7 +99,7 @@ Randy entered as Andrew finished reading the AI summary, “Hey, have you ever r
 
 “Exactly”, said Randy.  “I think he may actually see this and at some level is trying to compensate.  He's sort of treating natural selection as a Silicon Valley accelerator program.  Sort of an adversarial Monte Carlo optimization algorithm.”
 
-Andrews nodded in agreement, “Someone else might be able to use this to their advantage as well.  Perhaps opening his eyes to the complexity of such approaches and potential operational shortcuts.”
+Andrew nodded in agreement, “Someone else might be able to use this to their advantage as well.  Perhaps opening his eyes to the complexity of such approaches and potential operational shortcuts.”
 
 “Ok then, let's tweak the detection agents and prepare for an opportunity to exert some influence over Kraal's thinking”, said Randy.  He pulled a pair of ice cream sandwiches from the mini fridge, tossing one to Andrew, “Time to get to work.”
 
@@ -119,7 +119,7 @@ Agent Alert: Cooter
 
 ~ newswire_message = newswire_item( -> violence.violence_stage4)
 
-Randy strode down to IT conference room Cloud, meeting Andrew at the doorway.  They powered up the projection wall and brought up Andrew's data pad display.  Andrew clicked on the agent notification, “This one is odd.  It looks like it does... nothing?”
+Randy strode down to IT conference room Data, meeting Andrew at the doorway.  They powered up the projection wall and brought up Andrew's data pad display.  Andrew clicked on the agent notification, “This one is odd.  It looks like it does... nothing?”
 
 “Yeah, it doesn't look like it does anything. It almost looks like it was crafted just...”, Randy was interrupted as Kraal floated into the room.  Randy and Andrew exchanged deer-in-the-headlights looks.
 

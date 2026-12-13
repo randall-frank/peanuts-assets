@@ -6,7 +6,7 @@
 ~ location_name = "VLearning to Fly"
 
 # CLEAR
-# AUDIOLOOP: audio/I5-WanderingDimensions.mp3
+# AUDIOLOOP: audio/UnpluggedVol3FeetUpMain.mp3
 # CLASS: head1
 Learning to Fly
 # IMAGE: locations/learning_start.png
@@ -63,6 +63,7 @@ Jessica reached over and squeezed Jason's bare knee. “See? I was right about s
 = groundcontrol
 ~ location_name = "VGround Control"
 # CLEAR
+# AUDIOLOOP: audio/HyperActionVol2HomeboundMain.mp3
 # IMAGE: locations/learning_groundcontrol.png
 # SBIMAGE:
 
@@ -76,6 +77,7 @@ Everyone at Westport knew the flights were simulations. That was the job, or the
 = inside
 ~ location_name = "VBits and Pieces"
 # CLEAR
+# AUDIOLOOP: audio/HorrorVol8AnguishMain.mp3
 # IMAGE: locations/learning_bitsnpieces.png
 # SBIMAGE:
 
@@ -210,6 +212,7 @@ Upstairs, behind the tinted glass, a scenario was marked complete. On the desk a
 = learn
 ~ location_name = "VLearning to Fly'"
 # CLEAR
+# AUDIOLOOP: audio/UnpluggedVol3FeetUpMain.mp3
 # IMAGE: locations/learning_start.png
 # SBIMAGE:
 

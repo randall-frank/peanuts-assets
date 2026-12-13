@@ -121,14 +121,18 @@ zeromyhero - ok
 david - one image - ok
 solitaire - one image (bubble) - 'end of the world'
 weight - ok
-ubermom - no pics
-learningtofly - no pics
+ubermom - ok
+learningtofly - ok
+
 
 TODO:
 
+- walking through text
+- 'digital' walk-through
+- solitaire - images
+- ubermom - image
 - individual audio levels like Heresy2
-- ubermom - no pics
-- learningtofly - no pics
+
 
 
 Story sound notes:

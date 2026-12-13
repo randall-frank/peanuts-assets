@@ -128,9 +128,7 @@ learningtofly - ok
 TODO:
 
 - walking through text
-- 'digital' walk-through
 - solitaire - images
-- ubermom - image
 - individual audio levels like Heresy2
 
 

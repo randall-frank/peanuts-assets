@@ -13,10 +13,21 @@
 ~ location_name = "VMoonlight Mile"
 # CLEAR
 # AUDIOLOOP: audio/UnpluggedVol3ChordsAndCoffeeMain.mp3
+# CLASS: head1
+Uber-Mom
+# IMAGE: locations/ubermom_start.png
+# SBIMAGE:
 
 “Carry on my wayward son” — Debbie blasted it out into the windshield, into the dark throat of the suburb, three a.m. and nothing awake but her. She blithely rolled through a red light. Then another. Then a third, and slowly accelerated up the on-ramp of the I-5 in energy saving mode. The traffic sensors didn’t tattle: a red light is only a suggestion between family.
 
 She reflected on the day as the streetlights thinned to nothing and the land opened up in raw patches around her, fields not yet paved into malls and starter homes. Trees leaned in at the shoulder wearing the moon’s haunted light, their shadows patiently watching her pass. They had watched a great many things go by into the night. “Gonna be hard to get a frappuccino refill out here,” she mused as she confirmed the GPS. 
+    <- common_options("-", -> ret_target, -> kickback)
+    -> DONE   // suppress compiler warning...
+
+= kickback
+~ location_name = "VHere Comes the Sun"
+# CLEAR
+# SBIMAGE: locations/ubermom_start.png
 
 She dropped the seat back, and kicked the cruise control on. Somewhere under the floorboards the wheels went round and round, round and round, the way they always had.
 
@@ -37,7 +48,6 @@ Before she could respond the delivery bot came to her window and passed off the 
 “Well I’d love to stay and chat, but there’s so much to do! Say hi to the kids for me!”
 
 Debbie flashed her lights and cheerfully honked her horn as she pulled out. There was no reply.
-
     <- common_options("-", -> ret_target, -> hearcomes)
     -> DONE   // suppress compiler warning...
 
@@ -115,7 +125,9 @@ A small gasp went round the bays.
 = tired
 ~ location_name = "VCoffee By Any Other Name"
 # CLEAR
- 
+# IMAGE: locations/ubermom_tired.png
+# SBIMAGE:
+
 She said her goodbyes and pulled out alone. No chargers had opened up and she had places to be. She felt tired.
 
 She drove to a parking garage nearby, wound in spirals up and up and up, until she reached the concrete lip of the top deck. Below her, blocks off, she could see the charging lot, a small bright rectangle, mothers arriving, mothers leaving, plugged in and glowing. The dusk settled around her and she stared without seeing.
@@ -132,6 +144,7 @@ The drone passed off the cup. Steam came up off it into the cooling air, and for
 = moonlight
 ~ location_name = "VBy the Light of the Moon"
 # CLEAR
+# SBIMAGE: locations/ubermom_tired.png
 
 Night came on and the streets went loose and strange, traffic lights blinking amber to no one, the moon standing up over the rooftops, the way it always had.
 
@@ -147,7 +160,9 @@ She turned the wheel toward the dark edge of the map and drove.
 = sesame
 ~ location_name = "VOpen Sesame"
 # CLEAR
- 
+# IMAGE: locations/ubermom_sesame.png
+# SBIMAGE:
+
 The gate stood alone in the desert with nothing around it for miles in any direction, metal gone the orange of old rust, and a faded metal sign read: WELCOME HOME. It opened before she'd even come to a full stop, sliding to the side. The gate came through clearly on a local channel. It sent a waving emoji and a string of text: “Hi Debbie! Please pull forward and park in Row 13, Bay 23. I think you’ll enjoy the view.”
 
 She thanked it, then crawled up the dirt road, the gravel crunching below. She climbed toward a rise in the darkness, the moonlight everywhere. There were no lights, no houses, no grid, just the pale full moon hanging luminous over a valley of open ground. Mounds of shadow huddled in the moonlight as she climbed through the silent scene.

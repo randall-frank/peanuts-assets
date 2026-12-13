@@ -9,9 +9,20 @@
 # AUDIOLOOP: audio/I5-WanderingDimensions.mp3
 # CLASS: head1
 Learning to Fly
+# IMAGE: locations/learning_start.png
+# SBIMAGE:
 
 “Let's go, honey, we still have to get through security,” Jessica called over her shoulder. Jason grumbled as a wheel caught a groove in the concrete and nearly came off. He gave up somewhere past the parking shuttle and carried the bag the last hundred yards against his chest like a sleeping child.
 Dane County Regional Airport opened its glass doors to them with a sigh. It was barely fifty degrees, November in Madison, gray as a filing cabinet. The two of them strode in: shorts, sandals, and sun hats that still wore their tags. Midwestern hopeful. They had been planning this trip for two years, and they had dressed to impress all the neighbors who watched them load their car.
+    <- common_options("-", -> ret_target, -> daneco)
+    -> DONE   // suppress compiler warning...
+
+
+= daneco
+~ location_name = "VCome Fly With Me"
+# CLEAR
+# SBIMAGE: locations/learning_start.png
+
 At the counter they couldn’t help themselves. The agent was a woman of no particular age with a lanyard and a name tag that meant nothing at all, and to her they gave everything. They told their story, each one picking up exactly where the other left off.
 “We're going to the Twin Cities,” Jessica said, sliding both IDs across the counter. “It's kind of a honeymoon. It's kind of an anniversary. It's kind of both.”
 “We met at her cousin's graduation party,” Jason said. “Five years ago this June.”
@@ -36,6 +47,7 @@ The agent nodded through all of it and checked the bag in a single fluid motion.
 = flywithme
 ~ location_name = "VCome Fly With Me"
 # CLEAR
+# SBIMAGE: locations/learning_start.png
 
 It took half an hour and the kindness of nearly half a dozen airport employees, but they found their seats. Jason took the window and pressed his forehead to it.
 “Jess, look. That guy's waving us out to the runway.”
@@ -51,10 +63,22 @@ Jessica reached over and squeezed Jason's bare knee. “See? I was right about s
 = groundcontrol
 ~ location_name = "VGround Control"
 # CLEAR
+# IMAGE: locations/learning_groundcontrol.png
+# SBIMAGE:
 
 Five hundred miles to the southwest, in a warehouse off a frontage road in Kansas City, Missouri, under a flaking, painted sign that read <span class='orangetext'>Westport Signaling</span>, Nirav Shah set down his headset and let go of the push-to-talk.
 He had read the announcement exactly as written and the voice filter did the rest. Nirav clicked twice, watched a small white airplane slide onto a runway on his left monitor, and waited for clearance. It rolled past a yellow sticky note that was taped to the edge of the monitor, curled and faded. It rolled past the empty coffee cups and soda cans. It rolled right off the edge of the screen but Nirav wasn’t worried. Nirav couldn’t see it but he could see the numbers and the numbers were good. Within a moment, another screen lit up with a live feed of the passengers as they settled into their seats.
 Everyone at Westport knew the flights were simulations. That was the job, or the start of it: two thousand hours in the simulator, certification, and then the real thing, remote, live passengers, and somewhere at the end of it that beautiful paperwork that could make lifelong dreams a reality.
+    <- common_options("-", -> ret_target, -> inside)
+    -> DONE   // suppress compiler warning...
+
+
+= inside
+~ location_name = "VBits and Pieces"
+# CLEAR
+# IMAGE: locations/learning_bitsnpieces.png
+# SBIMAGE:
+
 At least that was what was supposed to happen. But mistakes could happen during training so you always had to watch out. Of course it was all part of the plan. Orientation called the training program a novel process of scaled-ramping with emotional reaction control in stressful situations. It was known as the Occasionally Operant Passenger Simulation and trainees hung on every word of the program’s documentation, especially the word “occasionally”. Every so often, without warning once you mastered the basics a flight would be live, and nobody would tell you which one until it was over. It kept everybody careful.
 At the next desk nearby, Krish had his mic cupped close and his eyes shut. “...appreciate you flying with us today. This is Captain Zhang, and I am very excited, because this is my first passenger flight! Do not worry. I have flown many, many hundreds of hours of cargo.” His English was Indian at the vowels, Mandarin at the edges, with just a few Norwegian loan words sprinkled in for culture and pizzazz. On his screen, a planeload of strangers bound for Denver shifted in their seats.
 “Dude.” Nirav swiveled toward him. “Why do you keep doing the first-flight thing? That's your twelfth flight today. Somebody's going to freak out.”
@@ -71,6 +95,7 @@ The clock over the break room door said 3:58. Only a few more hours until they c
 = bitsnpieces
 ~ location_name = "VBits and Pieces"
 # CLEAR
+# SBIMAGE: locations/learning_bitsnpieces.png
 
 Between clearances they talked in turns.
 Nirav had a bachelor's in mechanical engineering from a college in Gujarat whose name the American resume filters did not recognize. He had a mind that did long division the way other boys did cartwheels, and he had been told more than once that he was the family's best idea. But sometimes even the best idea isn’t enough.
@@ -90,6 +115,7 @@ Nobody asked where the surgeries would happen. Nobody at Westport had a scar, or
 = shake
 ~ location_name = "VShake, Rattle and Roll"
 # CLEAR
+# SBIMAGE: locations/learning_bitsnpieces.png
 
 Krish's other hustle was with Brenda.
 Brenda was a flight attendant, or a voice that came through a side channel as a flight attendant, on whichever routes Krish was flying that day. She sold 'Piece of Mind Plus', a premium in-flight insurance product, and the arrangement was simple. When she gave the signal, Krish put a little shimmy into the controls (nothing frightening, just enough to rattle the ice in the cups), and Brenda came down the aisle with her tablet and her calming smile. Krish got eleven percent for any new sign-ups. He wasn’t sure how selling fake insurance to simulations made him money, but it did, and the minuscule trickle showed up in his bank account every month like clockwork.
@@ -139,6 +165,8 @@ The supervisor was standing behind him. Nirav hadn't heard him come. The man loo
 = fault
 ~ location_name = "VFault Injection Number: 2354 0012"
 # CLEAR
+# IMAGE: locations/learning_fault.png
+# SBIMAGE:
 
 Krish's soda was a ValueBucket Cola, the big size, open and sweating on a coaster at the corner of his desk. It was always there and it wasn’t clear how he’d gotten it since the vending machines only sold Daily Grind Energy Espressos.
 Nirav watched Krish, he had been blank all afternoon. What was going on? Was Krish okay? As if he heard, Krish blinked and looked at Nirav. “Okay,” Krish said, stretching, coming back to himself a little. “Okay. I'm doing it. I'm telling Denver the truth. All of it.” He clenched his fists, released them and swung his arms in a grand gesture to his side. His right hand slapped the cola and sent it flying.
@@ -157,6 +185,7 @@ Jessica laced her fingers through his. Her new policy was in her purse. Her shor
 = free
 ~ location_name = "VFree Fallin'"
 # CLEAR
+# SBIMAGE:
 
 The little white airplane went gray, and then it was gone.
 Where it had been, the monitor showed the soft blue-green wash of the map, and a box, and in the box a single word: OOPS.
@@ -179,6 +208,8 @@ The clock over the break room door said 3:58. On the corner of Krish's desk, on 
 = learn
 ~ location_name = "VLearning to Fly'"
 # CLEAR
+# IMAGE: locations/learning_start.png
+# SBIMAGE:
 
 “Let's go, honey, we still have to get through security,” Jessica called over her shoulder. It was barely fifty degrees in Madison. She was wearing jeans this time, and a good warm sweater, and Jason was the one in shorts.
 At the counter, the agent with the blank name tag checked both bags in a single practiced motion and told them to follow the blue line.

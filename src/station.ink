@@ -114,12 +114,12 @@ Randy took a deep breath, wanting to point out that both of the examples had pro
     }
 
     // second level panic button pressed
-    { (stock_CDYG < 250.) and not storyline.stock_drop_level2:
+    { (stock_CDYG < 270.) and not storyline.stock_drop_level2:
         -> storyline.stock_drop_level2
     }
 
     // third level panic button pressed
-    { (stock_CDYG < 125.) and not storyline.stock_drop_level3:
+    { (stock_CDYG < 170.) and not storyline.stock_drop_level3:
         ~ cdyg_bankrupt = 1
         -> storyline.stock_drop_level3
     }
@@ -172,7 +172,7 @@ Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number
     // Outsourcing storyline
     * {eg_outsourcing == 1} [Query analytics meeting with Andrew] -> storyline.outsourcing_2
     * {(eg_outsourcing == 2) and storyline.stock_drop_level2} [Make the Outsourcing pitch] -> storyline.outsourcing_3
-    * {(eg_outsourcing == 3) and (stock_CDYG > 350.)} [Zyn requests your presence in the Cephalon conference room] -> storyline.outsourcing_4
+    * {(eg_outsourcing == 3) and (stock_CDYG > 300.)} [Zyn requests your presence in the Cephalon conference room] -> storyline.outsourcing_4
 
 
     // Fishbowl storyline

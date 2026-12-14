@@ -85,7 +85,7 @@ VAR violence_stage = 0
 
 // Number of examples of "idiot" behavior in simulations
 VAR idiot_count = 0
-VAR idiot_follower_rate_m = 0.5
+VAR idiot_follower_rate_m = 0.4
 VAR idiot_follower_rate_b = 10000
 
 // player "cash" (Ͼ)

@@ -603,7 +603,6 @@ Somewhere, deep in Andrew's being, something was beginning to stir.
 
 = stock_drop_level1_pt3
     {stock_drop_level1_pt3 == 1:
-        ~ idiot_count += 1
         ~ cpu_cpus = cpu_cpus * 0.75
     }
     -> stock_drop_level1_pt3_content

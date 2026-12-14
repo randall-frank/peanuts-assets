@@ -27,6 +27,7 @@ function updateNewswire() {
             if (theStory.variablesState[vName]) {
                 theItem = conditionalNewswireList[i];
                 conditionalNewswireList.splice(i, 1);  // remove it from the list
+                break;
             }
         }
     }

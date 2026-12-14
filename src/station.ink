@@ -102,34 +102,42 @@ Randy took a deep breath, wanting to point out that both of the examples had pro
 
 
 = building
+// Isolate this stuff to avoid re-running via newswire_item()
+# CLEAR
+# IMAGE:
+# SBIMAGE: 
+    ~ ai_build_number = ai_build_number + 1
+
+    // first level panic button pressed
+    { (stock_CDYG < 400.) and not storyline.stock_drop_level1:
+        -> storyline.stock_drop_level1
+    }
+
+    // second level panic button pressed
+    { (stock_CDYG < 250.) and not storyline.stock_drop_level2:
+        -> storyline.stock_drop_level2
+    }
+
+    // third level panic button pressed
+    { (stock_CDYG < 125.) and not storyline.stock_drop_level3:
+        ~ cdyg_bankrupt = 1
+        -> storyline.stock_drop_level3
+    }
+
+    ~ update_followers()
+
+    -> building_content
+
+= building_content
 ~ location_name = "LBlue Lagoon Server Control Room"
-~ ai_build_number = ai_build_number + 1
 # CLEAR
 # IMAGE:
 # SBIMAGE: 
 # AUDIOLOOP: audio/I5-SilenceAmongtheStars.mp3
-
-// first level panic button pressed
-{ (stock_CDYG < 400.) and not storyline.stock_drop_level1:
-    -> storyline.stock_drop_level1
-}
-
-// second level panic button pressed
-{ (stock_CDYG < 250.) and not storyline.stock_drop_level2:
-    -> storyline.stock_drop_level2
-}
-
-// third level panic button pressed
-{ (stock_CDYG < 125.) and not storyline.stock_drop_level3:
-    ~ cdyg_bankrupt = 1
-    -> storyline.stock_drop_level3
-}
-
 # CLASS: head1
 The Anthropic Engine
 
-~ newswire_message = newswire_item( -> station.building)
-~ update_followers()
+~ newswire_message = newswire_item( -> station.building_content)
 
 {simulation_count>0:"{~Hmm...|Should we be proud or terrified?|What was that?|Did we learn...anything?|So, the mice were hunchback?}" sighed Randy, "That was {~interesting|disappointing|curious|confusing}.  Let's see.  I'm going to {~upgrade Python|merge in latest CVE changes|enable debug mode|review the chain of thought|install updated drivers|clear the RAG cache|nuke the site from orbit|pray to a different God|switch to a higher precision model} and fire off a rebuild."|Two weeks (and maybe 30hrs of sleep) later...}
 
@@ -207,10 +215,24 @@ Copyright (C) 2354 CephaloDynamics, Inc.<br>All rights reserved.<br>Build number
 # CLASS: head1
 A Peaceful Night's Sleep
 
-The waning station claxon signals the end of another work period.  
- {eg_project_shortink or eg_outsourcing or eg_fishbowl:
+The waning station claxon signals the end of another work period.
+{eg_fishbowl == 3: 
+    - Andrew and Randy stood up and stretched. “A good day’s work,” said Andrew. 
+    “A great day’s work!” replied Randy. They began walking towards the dining pod.
+    In the corridor, the Teuthans were glued to their screens. The latest AI-generated season of the Beverly Hillbillies flashed all-around. A lone Teuthan was curled in an alcove repeatedly pressing the play button. “I’m sorry,” the automated voice intoned, “You’ve run out of credit. Please enter a new credit account number, or click here for directions to the nearest ink donation site. Remember, your donations build your credit and support the carbon-fiber vegetable-fiber mat revolution.” The Teuthan glanced around before discreetly pressing the button.
+}
+{(eg_project_shortink == 3) or (eg_outsourcing == 4) or (eg_fishbowl == 3):
     - Andrew and Randy fist-bump discreetly in the corridor.  “How about dinner?” Andrew asks, recent events replay visibly on his brow.  “Sure!  Pod 6 cheeseburgers?” Randy suggests.  “No, I was thinking about 'real food'.  I haven't had a proper steak in quite some time...” he trails off.
-    A pair of top sirloins and a kaleidoscopic array of Old Fashioneds and Dirty Shirleys later, they wander toward the sleep pods.  “Night man” and “Dude” are the only words verbalized, but many more are exchanged in the space of a pair of conspiratorial smiles. 
+}
+{eg_outsourcing == 4:
+    - Randy raised a Dirty Shirley, “To Zyn! The only lawyer in the system who read all the fine print but signed anyway. He really understands the value of human intelligence!”
+    Andrew raised his glass and took a sip, “Who knew you could sell the output of high-school dropouts for so much money? And to Eliza version 234.2.1 - the hardest working employee that Abyssal Intelligence ever had!”
+}
+{eg_project_shortink == 3:
+    - Their conversation was interrupted by an announcement over the station intercom, “All former CDYG employees who have received the cornflower blue vacation notice are directed to proceed to the nearest stellar launch bay. You will be transported back to Europa immediately. EOD thanks you for your service and wishes you a pleasant trip.” As the Teuthans began to shuffle off, a sad human in overalls stared at his cornflower blue vacation slip, “Just a good ol’ boy,” he hummed to no one, “never meanin’ no harm...”
+}
+{(eg_project_shortink == 3) or (eg_outsourcing == 4) or (eg_fishbowl == 3):
+    - A pair of top sirloins and a kaleidoscopic array of Old Fashioneds and Dirty Shirleys later, they wander toward the sleep pods.  “Night man” and “Dude” are the only words verbalized, but many more are exchanged in the space of a pair of conspiratorial smiles. 
 }
 Randy retraces the familiar path to '14380-e328'.  Home sweet pod.  The same one he's been using for decades.  The door slides open with a soft hum.  The interior is cool and dark, the air thick with humidity from the previous night's shower.  Randy steps inside, boots clicking on the poly resin floor.  He strips off his shirt and jacket, tossing them to the waiting attendant bot.  He climbs into the pod, pulling the synthetic plastic up.  The door slides shut with a soft hum.  Lights dim, air cools, he prepares for slumber.  A series of barely audible beeps signal the start of sleep cycle 553,245.
     + [{continue}] -> epilogue_pt2
@@ -219,6 +241,7 @@ Randy retraces the familiar path to '14380-e328'.  Home sweet pod.  The same one
 = epilogue_pt2
 ~ location_name = "LBlue Lagoon Sleeping pod 14380-e328"
 # AUDIOLOOP: audio/epilogue.mp3
+# CLEAR
 
 Randy's eyes begin to close as he drifts off.  Once again, the odor of the primeval pines... The soft patter of raindrops softly falling on the leaf-covered forest floor...  A tepid step on the decomposing leaves resulted in a wet scrunch as leaves impress into the damp soil. 
 ...skipped the light fandango...

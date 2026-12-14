@@ -422,6 +422,8 @@ function post_location_change(story) {
         story.ResetState();
 
         setVisible(".header", true);
+        
+        resetNewswire();
 
         // set save point to here
         savePoint = story.state.toJson();

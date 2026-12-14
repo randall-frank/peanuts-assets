@@ -220,7 +220,7 @@ Upstairs, behind the tinted glass, a scenario was marked complete. On the desk a
 A man passed by, covered in coal dust and walked out of the airport, Kansas City bound.
 At the counter, the agent with the blank name tag held up her hand and said, “Lawn chair. Taco. Got it.” when Jessica tried to speak. The agent checked both bags in a single practiced motion and told them to follow the blue line.
 
-{start == 1:
+{learn == 1:
     ~ idiot_count += 1
 }
     + [{simcomplete}] -> ret_target

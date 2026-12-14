@@ -2,15 +2,17 @@
 
 // This is violence_count > 1
 = violence_stage1
-~ violence_update_state()
+    ~ violence_update_state()
+    -> violence_stage1_content
 
+= violence_stage1_content
 ~ location_name = "LEmployee Lounge"
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
 An Intervention?
 
-~ newswire_message = newswire_item( -> violence.violence_stage1)
+~ newswire_message = newswire_item( -> violence.violence_stage1_content)
 
 Andrew looks at Randy with concern.  “You okay?” he asks.  
 
@@ -38,15 +40,17 @@ Andrew agrees, “On it.  I'm introducing 'Cletus' as a nuisance  filter to the 
 // This is violence_count > 1 and prev stage
 // More violence, What is Kraal up to???
 = violence_stage2
-~ violence_update_state()
+    ~ violence_update_state()
+    -> violence_stage2_content
 
+= violence_stage2_content
 ~ location_name = "LIT Conference Room Pixel"
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
 Agent Alert: Cooter
 
-~ newswire_message = newswire_item( -> violence.violence_stage2)
+~ newswire_message = newswire_item( -> violence.violence_stage2_content)
 
 Andrew heads into IT conference room Pixel, finding Randy jacked into the wall display, browsing the commit logs.  He has a strained look that Andrew has seen many times before and is running some analysis on his data pad.
 
@@ -72,18 +76,21 @@ They fist-bump, spending the next half hour preparing the PR and pulling it into
 // This is storyline.stock_drop_level1 > 0 and prev stage
 // Discuss Origin of Species
 = violence_stage3
-// don't capture here... 
-// ~ violence_update_state()
-// just bump the stage 
-~ violence_stage += 1 
+    // don't capture here... 
+    // ~ violence_update_state()
+    // just bump the stage 
+    ~ violence_stage += 1 
+    -> violence_stage3_content
 
+
+= violence_stage3_content
 ~ location_name = "LIT Conference Room Cloud"
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
 Darwinism and the Evolution of Evolution
 
-~ newswire_message = newswire_item( -> violence.violence_stage3)
+~ newswire_message = newswire_item( -> violence.violence_stage3_content)
 
 Kraal's 'On the Origin of Species' digression in the Emergency Stock Alert Meeting had not escaped Randy and Andrew's attention.  They needed to discuss it further if they wanted to understand his intentions.  Andrew made it to the conference room first and sat down, reviewing the book that he only really knew as a seminal text having never actually read it.  
 
@@ -109,15 +116,17 @@ Andrew nodded in agreement, “Someone else might be able to use this to their a
 // This is violence_count > violence_prev_violence and prev stage
 // Kraal visits
 = violence_stage4
-~ violence_update_state()
+    ~ violence_update_state()
+    -> violence_stage4_content
 
+= violence_stage4_content
 ~ location_name = "LIT Conference Room Data"
 # CLEAR
 # SBIMAGE:
 # CLASS: head1
 Agent Alert: Cooter
 
-~ newswire_message = newswire_item( -> violence.violence_stage4)
+~ newswire_message = newswire_item( -> violence.violence_stage4_content)
 
 Randy strode down to IT conference room Data, meeting Andrew at the doorway.  They powered up the projection wall and brought up Andrew's data pad display.  Andrew clicked on the agent notification, “This one is odd.  It looks like it does... nothing?”
 

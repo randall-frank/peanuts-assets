@@ -195,4 +195,7 @@ VAR debug = 0
 // hardcoded two decimal places
 === function get_decimal_part(n)
     ~ temp i = (n - INT(n)) * 100
-    ~ return INT(i)
+    {i < 10:
+        ~ return "0" + INT(i)
+    }
+    ~ return "" + INT(i)

@@ -4,6 +4,10 @@
 // Most changes in the "macro" storyline happen in these stitches
 
 = make_plans
+    ~ update_cryptids(10)
+    -> make_plans_content
+
+= make_plans_content
 ~ location_name = "LPrivate Alcove, Deck 7"
 # CLEAR
 # IMAGE:
@@ -12,7 +16,7 @@
 # CLASS: head1
 Making Plans
 
-~ newswire_message = newswire_item( -> storyline.make_plans)
+~ newswire_message = newswire_item( -> storyline.make_plans_content)
 
 “Dude, grab a seat, we need to talk.  Make sure the recording systems are off.”  Randy continues, far more serious than normal, “This project is a disaster.  There is no way it can work the way they want.”  He holds his head in both hands and rubs his face in frustration.
 
@@ -38,8 +42,6 @@ They pool their funds, about 10Ͼ and issue the standard 1,000,000 shares of sto
 
 The whole process takes about ten minutes before {shell_company_name} ('ABAL') is listed on the exchange.
 
-    ~ update_cryptids(10)
-
 “So we'll have the means, but what is the way?”, Andrew ponders out loud.
 
 “I've got a couple of ideas”, Randy counters.  “They kind of pursue different directions.”
@@ -52,7 +54,6 @@ The whole process takes about ten minutes before {shell_company_name} ('ABAL') i
     ~ eg_outsourcing = 0
     ~ ABAL_running = 1
     -> station.building
-
 
 = project_shortink
 ~ location_name = "LChromatophore Conference Room, Deck 5"
@@ -155,7 +156,7 @@ Randy just smiled and the two of them started to laugh.
 “It worked, it actually worked”, exclaimed Randy.  “We should probably keep working for EOR for a bit, tonight we should celebrate.  I'm buying.”
 
 Andrew smiled deeply and followed his friend out into the corridor.
-    ~ eg_project_shortink = 2
+    ~ eg_project_shortink = 3
     + [{continue}] -> station.epilogue
 
 
@@ -601,6 +602,13 @@ Somewhere, deep in Andrew's being, something was beginning to stir.
     + [{continue}] -> stock_drop_level1_pt3
 
 = stock_drop_level1_pt3
+    {stock_drop_level1_pt3 == 1:
+        ~ idiot_count += 1
+        ~ cpu_cpus = cpu_cpus * 0.75
+    }
+    -> stock_drop_level1_pt3_content
+
+= stock_drop_level1_pt3_content
 ~ location_name = "LBlue Lagoon Radula Conference Room"
 # CLEAR
 # IMAGE:
@@ -609,7 +617,7 @@ Somewhere, deep in Andrew's being, something was beginning to stir.
 # CLASS: head1
 Emergency Stock Alert Meeting
 
-~ newswire_message = newswire_item( -> storyline.stock_drop_level1_pt3)
+~ newswire_message = newswire_item( -> storyline.stock_drop_level1_pt3_content)
 
 “'from the war of nature, from famine and death, the most exalted object which we are capable of conceiving, namely, the production of the higher animals, directly follows'”, Kraal mumbles beneath his 'spume'. 
 
@@ -624,15 +632,14 @@ Randy and Andrew strain to suppress laughter, resulting in a coughing fit for An
 Kraal takes a deep 'breath', bubbles trickle to the top of his 'fishbowl' headgear, “Ok, we'll give you two another chance to prove yourselves. Just get the job done!”
 
 The seed of a potential path out of this mess begins to form in Randy's mind.  Yes, it could work, but we'd need a little luck and need to act expeditiously.  “Andrew, meet me in the deck 7 private alcoves when you get a chance.  We need to talk about making some plans”, he whispered as they walked out of the meeting.
-
-{stock_drop_level1_pt3 == 1:
-    ~ idiot_count += 1
-    ~ cpu_cpus = cpu_cpus * 0.75
-}
     + [{continue}] -> station.building
 
 
 = stock_drop_level2
+    ~ cpu_cpus = cpu_cpus / 2
+    -> stock_drop_level2_content
+    
+= stock_drop_level2_content
 ~ location_name = "LBlue Lagoon Radula Conference Room"
 ~ set_simulation_state(0)
 # CLEAR
@@ -642,7 +649,7 @@ The seed of a potential path out of this mess begins to form in Randy's mind.  Y
 # CLASS: head1
 Emergency Level 2 Stock Alert Meeting
 
-~ newswire_message = newswire_item( -> storyline.stock_drop_level2)
+~ newswire_message = newswire_item( -> storyline.stock_drop_level2_content)
 
 Andrew and Randy are abruptly summoned into the conference room.  A “Level 2” stock alert?  CDYG had been sliding, perhaps a bit too far for someone's comfort.  They take their standard seats (after checking to make sure their seats were... 'safe'). {eg_outsourcing == 2: “Maybe we can pitch the ABAL solution if we get a chance”, noted Randy.}
 
@@ -656,7 +663,6 @@ Kraal started in a booming voice, “I can't believe it!  You two have spent... 
 His voice trailed off as he ran out of bluster.  Zyn tapped Kraal's dry tentacle on the table.  Almost like he cared.  “Look, you've both watched the ticker.  We've just come from a meeting with Chairman J'araek.  He made it very clear that he is giving this project one more chance.  If we can't turn project 'Titanic', his words not mine, around, we'll all be out of a job”, Zyn paused a second to let it sink in. “Our resources have been cut again, but we still have a chance.”
 
 Kraal's eyes narrowed, “I don't like this.  I don't like it at all.”  He turned to Andrew and Randy, “I have a new collection of simulation seeds.  I have been assured that these are the best we have.”
-    ~ cpu_cpus = cpu_cpus / 2
     + {eg_outsourcing == 2} [We might be able to reduce simulation expenses] -> storyline.outsourcing_3
     + [{continue}] -> station.building
 

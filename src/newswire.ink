@@ -18,7 +18,7 @@ VAR previous_knot = -> station.building
 // If it should display something, return "1" 
 === function newswire_item( -> ret_target) ===
     ~ newswire_count += 1
-    { (newswire_count mod 2) == 0:
+    { (newswire_count mod 3) == 0:
         ~ previous_knot = ret_target
         ~ return "1"
     } 

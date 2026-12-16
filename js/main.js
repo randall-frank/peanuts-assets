@@ -349,7 +349,20 @@ function post_location_change(story) {
 
             var choiceDiv = document.createElement('div');
             choiceDiv.classList.add("choice");
-            choiceDiv.innerHTML = `<a>${choice.text}</a>`;
+            var pfx = "";
+            var title = "";
+            if (choice.text.startsWith("Simulation seed:")) {
+                title = "Run this simulation (€)";
+                if (choice.text.includes("(")) {
+                    title = "Rerun this simulation (€)";
+                }
+                choiceDiv.classList.add("simulationchoice");
+                pfx = "▶ ";
+            }
+            if (title) {
+                choiceDiv.setAttribute("data-title", title);
+            }
+            choiceDiv.innerHTML = `<a>${pfx}${choice.text}</a>`;
             choiceDiv.addEventListener("click", (e) => {
 
                 // Stop any playing audio item.

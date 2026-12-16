@@ -128,9 +128,7 @@ learningtofly - ok
 TODO:
 
 - walking through text
-- solitaire - images
 - individual audio levels like Heresy2
-
 
 
 Story sound notes:
